@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "exams": {
+    "ssw-pengolahan-makanan:Latihan Soal 1": {
+      "url": "https://raw.githubusercontent.com/Haminahamina/learnhub-ssw-media-Beta/main/data/ssw_pengolahan_makanan_latihan_1.json",
+      "v": 1
+    }
+  }
+}
