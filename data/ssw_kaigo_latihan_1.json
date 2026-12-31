@@ -1,0 +1,906 @@
+{
+  "version": 1,
+  "exam_format": "ssw-keperawatan",
+  "session": "Latihan Soal 1",
+  "questions": [
+    {
+      "id": "kaigo1_q01",
+      "exam_format": "ssw-keperawatan",
+      "session": "Latihan Soal 1",
+      "section_id": "theory",
+      "question_order": 1,
+      "prompt": "Berikut ini adalah karakteristik penuaan yang benar, kecuali...",
+      "options": [
+        "1. Dipengaruhi oleh lingkungan sekitar",
+        "2. Menjadi lebih mudah sakit",
+        "3. Berbeda-beda pada setiap orang",
+        "4. Dipengaruhi oleh gaya hidup"
+      ],
+      "answer_idx": 0,
+      "explanation_html": "<div class=\"exp-row\">1. Dipengaruhi oleh lingkungan sekitar: Bukan karakteristik biologis utama penuaan dalam materi keperawatan lansia. ✓</div><div class=\"exp-row\">2. Menjadi lebih mudah sakit: Benar merupakan karakteristik penuaan karena daya tahan tubuh menurun.</div><div class=\"exp-row\">3. Berbeda-beda pada setiap orang: Benar merupakan karakteristik penuaan karena laju perubahan fisik tiap individu berbeda.</div><div class=\"exp-row\">4. Dipengaruhi oleh gaya hidup: Benar merupakan karakteristik penuaan karena pola makan, olahraga, dan kebiasaan sangat berpengaruh.</div><div class=\"exp-divider\"></div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Dalam konsep perawatan lansia, penuaan (aging) bersifat individual, meningkatkan kerentanan terhadap penyakit, dan dipengaruhi gaya hidup. Karena soal menanyakan 'kecuali', jawabannya adalah pilihan 1.</div>",
+      "mondai_header": "Perawatan Lansia — Pilih satu jawaban yang paling tepat.",
+      "audio_url": "",
+      "audio_label": "",
+      "image_url": ""
+    },
+    {
+      "id": "kaigo1_q02",
+      "exam_format": "ssw-keperawatan",
+      "session": "Latihan Soal 1",
+      "section_id": "theory",
+      "question_order": 2,
+      "prompt": "Berikut ini adalah pernyataan yang termasuk gejala inti demensia, kecuali...",
+      "options": [
+        "1. Kekhawatiran dan ketidaksabaran",
+        "2. Disorientasi",
+        "3. Gangguan memori",
+        "4. Disfungsi eksekutif"
+      ],
+      "answer_idx": 0,
+      "explanation_html": "<div class=\"exp-row\">1. Kekhawatiran dan ketidaksabaran: Termasuk gejala perilaku dan psikologis demensia (BPSD), bukan gejala inti. ✓</div><div class=\"exp-row\">2. Disorientasi: Termasuk gejala inti demensia (gangguan mengenali waktu, tempat, dan orang).</div><div class=\"exp-row\">3. Gangguan memori: Termasuk gejala inti demensia (mudah lupa terutama kejadian baru).</div><div class=\"exp-row\">4. Disfungsi eksekutif: Termasuk gejala inti demensia (kesulitan merencanakan dan menjalankan langkah kegiatan).</div><div class=\"exp-divider\"></div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Gejala inti demensia (中核症状) meliputi gangguan memori, disorientasi, gangguan pemahaman/penilaian, dan disfungsi eksekutif. Kekhawatiran dan ketidaksabaran merupakan gejala sekunder (BPSD).</div>",
+      "mondai_header": "",
+      "audio_url": "",
+      "audio_label": "",
+      "image_url": ""
+    },
+    {
+      "id": "kaigo1_q03",
+      "exam_format": "ssw-keperawatan",
+      "session": "Latihan Soal 1",
+      "section_id": "theory",
+      "question_order": 3,
+      "prompt": "Menjadi tidak tahu tata cara memasak termasuk gejala inti dari...",
+      "options": [
+        "1. Disorientasi",
+        "2. Gangguan memori",
+        "3. Gangguan kemampuan memahami dan menilai",
+        "4. Disfungsi eksekutif"
+      ],
+      "answer_idx": 3,
+      "explanation_html": "<div class=\"exp-row\">1. Disorientasi: Kesulitan mengenali waktu, tempat, atau orang di sekitar.</div><div class=\"exp-row\">2. Gangguan memori: Kesulitan mengingat informasi baru atau kejadian yang baru saja dialami.</div><div class=\"exp-row\">3. Gangguan kemampuan memahami dan menilai: Kesulitan memahami penjelasan atau mengambil keputusan yang tepat.</div><div class=\"exp-row\">4. Disfungsi eksekutif: Ketidakmampuan merencanakan, menyusun urutan, dan melaksanakan langkah aktivitas seperti memasak. ✓</div><div class=\"exp-divider\"></div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Memasak membutuhkan perencanaan urutan kerja dari persiapan hingga selesai. Saat kemampuan ini menurun akibat demensia, kondisi tersebut disebut disfungsi eksekutif (実行機能障害).</div>",
+      "mondai_header": "",
+      "audio_url": "",
+      "audio_label": "",
+      "image_url": ""
+    },
+    {
+      "id": "kaigo1_q04",
+      "exam_format": "ssw-keperawatan",
+      "session": "Latihan Soal 1",
+      "section_id": "theory",
+      "question_order": 4,
+      "prompt": "Hal-hal yang perlu diperhatikan dalam perawatan lansia untuk pengidap demensia adalah sebagai berikut, kecuali...",
+      "options": [
+        "1. Mengganti lingkungan di kamar dan di sekitarnya",
+        "2. Menata ritme kehidupan mulai dari bangun tidur hingga tidur kembali",
+        "3. Menyampaikan sesuatu dengan kata-kata yang mudah dipahami",
+        "4. Menerima perkataan dan tindakan pengguna tanpa membantahnya"
+      ],
+      "answer_idx": 0,
+      "explanation_html": "<div class=\"exp-row\">1. Mengganti lingkungan di kamar dan di sekitarnya: Mengubah tata letak atau lingkungan sekitar justru memicu kebingungan dan kecemasan pada pengidap demensia. ✓</div><div class=\"exp-row\">2. Menata ritme kehidupan mulai dari bangun tidur hingga tidur kembali: Benar dilakukan agar pengguna merasa tenang dan memiliki jadwal harian yang stabil.</div><div class=\"exp-row\">3. Menyampaikan sesuatu dengan kata-kata yang mudah dipahami: Benar dilakukan karena kemampuan memahami kalimat kompleks telah menurun.</div><div class=\"exp-row\">4. Menerima perkataan dan tindakan pengguna tanpa membantahnya: Benar dilakukan untuk menjaga perasaan pengguna dan mencegah penolakan atau stres.</div><div class=\"exp-divider\"></div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Pengidap demensia sangat sensitif terhadap perubahan lingkungan. Menjaga lingkungan tetap familiar dan konsisten membantu mengurangi kebingungan, sedangkan mengganti lingkungan harus dihindari.</div>",
+      "mondai_header": "",
+      "audio_url": "",
+      "audio_label": "",
+      "image_url": ""
+    },
+    {
+      "id": "kaigo1_q05",
+      "exam_format": "ssw-keperawatan",
+      "session": "Latihan Soal 1",
+      "section_id": "theory",
+      "question_order": 5,
+      "prompt": "Meyakini sesuatu yang tidak terjadi sebagai kenyataan adalah pengertian dari...",
+      "options": [
+        "1. Halusinasi",
+        "2. Disorientasi",
+        "3. Delusi",
+        "4. Depresi"
+      ],
+      "answer_idx": 2,
+      "explanation_html": "<div class=\"exp-row\">1. Halusinasi: Mengalami sensasi indrawi (seperti melihat atau mendengar) hal yang sebenarnya tidak ada.</div><div class=\"exp-row\">2. Disorientasi: Kesulitan mengenali waktu, tempat, atau orang.</div><div class=\"exp-row\">3. Delusi: Keyakinan kuat terhadap sesuatu yang tidak sesuai fakta, misalnya merasa barangnya dicuri. ✓</div><div class=\"exp-row\">4. Depresi: Gangguan suasana hati berupa rasa sedih mendalam, murung, dan kehilangan minat.</div><div class=\"exp-divider\"></div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Delusi (妄想) adalah keyakinan keliru yang tidak berdasar pada kenyataan nyata namun tetap dipercaya oleh pengguna. Berbeda dengan halusinasi yang berkaitan dengan persepsi pancaindra.</div>",
+      "mondai_header": "",
+      "audio_url": "",
+      "audio_label": "",
+      "image_url": ""
+    },
+    {
+      "id": "kaigo1_q06",
+      "exam_format": "ssw-keperawatan",
+      "session": "Latihan Soal 1",
+      "section_id": "theory",
+      "question_order": 6,
+      "prompt": "Pengidap demensia merasakan kekhawatiran dan kebingungan yang menyebabkan...",
+      "options": [
+        "1. Halusinasi dan delusi",
+        "2. Depresi",
+        "3. Disorientasi",
+        "4. Emosi"
+      ],
+      "answer_idx": 0,
+      "explanation_html": "<div class=\"exp-row\">1. Halusinasi dan delusi: Muncul sebagai bagian dari BPSD akibat rasa cemas dan kebingungan yang dirasakan pengguna. ✓</div><div class=\"exp-row\">2. Depresi: Suasana hati murung atau kehilangan semangat, tetapi pasangan spesifik pada materi demensia merujuk pada pilihan 1.</div><div class=\"exp-row\">3. Disorientasi: Merupakan gejala inti, bukan akibat psikologis dari kekhawatiran.</div><div class=\"exp-row\">4. Emosi: Istilah terlalu umum dan tidak spesifik sebagai gejala klinis demensia.</div><div class=\"exp-divider\"></div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Ketika kemampuan kognitif menurun, pengidap demensia sering merasa cemas dan bingung menghadapi lingkungan sekitarnya. Kondisi psikologis tersebut dapat memicu gejala perilaku dan mental seperti halusinasi dan delusi.</div>",
+      "mondai_header": "",
+      "audio_url": "",
+      "audio_label": "",
+      "image_url": ""
+    },
+    {
+      "id": "kaigo1_q07",
+      "exam_format": "ssw-keperawatan",
+      "session": "Latihan Soal 1",
+      "section_id": "theory",
+      "question_order": 7,
+      "prompt": "Gejala disorientasi yang benar adalah...",
+      "options": [
+        "1. Tidak bisa mengingat hal-hal atau informasi baru",
+        "2. Tidak bisa memahami prosedur dan tidak bisa bertindak",
+        "3. Sulit menghitung uang",
+        "4. Bangun di tengah malam dan ingin bepergian"
+      ],
+      "answer_idx": 3,
+      "explanation_html": "<div class=\"exp-row\">1. Tidak bisa mengingat hal-hal atau informasi baru: Merupakan gejala gangguan memori.</div><div class=\"exp-row\">2. Tidak bisa memahami prosedur dan tidak bisa bertindak: Merupakan gejala disfungsi eksekutif.</div><div class=\"exp-row\">3. Sulit menghitung uang: Merupakan gejala gangguan kemampuan memahami dan menilai.</div><div class=\"exp-row\">4. Bangun di tengah malam dan ingin bepergian: Menunjukkan kebingungan terhadap waktu (malam dianggap siang/pagi) dan tujuan tempat. ✓</div><div class=\"exp-divider\"></div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Disorientasi (見当識障害) adalah hilangnya kemampuan mengenali waktu, tempat, atau orang. Bangun di tengah malam karena mengira sudah pagi untuk berangkat bepergian adalah contoh nyata disorientasi waktu.</div>",
+      "mondai_header": "",
+      "audio_url": "",
+      "audio_label": "",
+      "image_url": ""
+    },
+    {
+      "id": "kaigo1_q08",
+      "exam_format": "ssw-keperawatan",
+      "session": "Latihan Soal 1",
+      "section_id": "theory",
+      "question_order": 8,
+      "prompt": "Yang merupakan gejala perilaku dan mental (BPSD) adalah...",
+      "options": [
+        "1. Disfungsi eksekutif",
+        "2. Gangguan memori",
+        "3. Gangguan kemampuan memahami dan menilai",
+        "4. Berkeliaran"
+      ],
+      "answer_idx": 3,
+      "explanation_html": "<div class=\"exp-row\">1. Disfungsi eksekutif: Termasuk gejala inti demensia (中核症状).</div><div class=\"exp-row\">2. Gangguan memori: Termasuk gejala inti demensia (中核症状).</div><div class=\"exp-row\">3. Gangguan kemampuan memahami dan menilai: Termasuk gejala inti demensia (中核症状).</div><div class=\"exp-row\">4. Berkeliaran: Termasuk BPSD (行動・心理症状) berupa perilaku berjalan tanpa arah/tujuan yang jelas (徘徊). ✓</div><div class=\"exp-divider\"></div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">BPSD mencakup gejala perilaku dan psikologis yang muncul sekunder akibat gejala inti dan faktor lingkungan, seperti berkeliaran (徘徊), agitasi, delusi, dan halusinasi. Pilihan 1, 2, dan 3 semuanya adalah gejala inti.</div>",
+      "mondai_header": "",
+      "audio_url": "",
+      "audio_label": "",
+      "image_url": ""
+    },
+    {
+      "id": "kaigo1_q09",
+      "exam_format": "ssw-keperawatan",
+      "session": "Latihan Soal 1",
+      "section_id": "theory",
+      "question_order": 9,
+      "prompt": "Halusinasi visual, gejala parkinson, dan gangguan perilaku tidur merupakan gejala...",
+      "options": [
+        "1. Demensia Alzheimer",
+        "2. Demensia vaskular",
+        "3. Demensia badan Lewy",
+        "4. Demensia frontotemporal"
+      ],
+      "answer_idx": 2,
+      "explanation_html": "<div class=\"exp-row\">1. Demensia Alzheimer: Ciri khas utamanya adalah gangguan memori yang berkembang perlahan.</div><div class=\"exp-row\">2. Demensia vaskular: Umumnya disebabkan stroke dan sering disertai kelumpuhan separuh tubuh (hemiplegia).</div><div class=\"exp-row\">3. Demensia badan Lewy: Memiliki tiga ciri khas: halusinasi visual yang jelas, gejala parkinson, dan gangguan perilaku tidur REM. ✓</div><div class=\"exp-row\">4. Demensia frontotemporal: Ciri khasnya adalah perubahan kepribadian dan perilaku sosial yang mencolok.</div><div class=\"exp-divider\"></div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Demensia badan Lewy (レビー小体型認知症) ditandai oleh fluktuasi kognitif, halusinasi visual yang tampak nyata, kekakuan/gemetar seperti penyakit Parkinson, serta gangguan perilaku saat tidur.</div>",
+      "mondai_header": "",
+      "audio_url": "",
+      "audio_label": "",
+      "image_url": ""
+    },
+    {
+      "id": "kaigo1_q10",
+      "exam_format": "ssw-keperawatan",
+      "session": "Latihan Soal 1",
+      "section_id": "theory",
+      "question_order": 10,
+      "prompt": "Gejala yang sering terjadi pada penderita demensia Alzheimer adalah...",
+      "options": [
+        "1. Mengalami hemiplegia dan gangguan bicara",
+        "2. Sering merasakan suasana hati yang baik",
+        "3. Halusinasi visual",
+        "4. Kepribadian berubah"
+      ],
+      "answer_idx": 1,
+      "explanation_html": "<div class=\"exp-row\">1. Mengalami hemiplegia dan gangguan bicara: Gejala khas demensia vaskular akibat gangguan pembuluh darah otak.</div><div class=\"exp-row\">2. Sering merasakan suasana hati yang baik: Pada tahap awal hingga menengah Alzheimer, sebagian pengguna sering tampak ceria atau menutupi lupanya dengan sikap ramah (toritsukuroi). ✓</div><div class=\"exp-row\">3. Halusinasi visual: Gejala khas demensia badan Lewy.</div><div class=\"exp-row\">4. Kepribadian berubah: Gejala khas demensia frontotemporal.</div><div class=\"exp-divider\"></div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Secara eliminasi dari jenis demensia lain, hemiplegia merujuk ke demensia vaskular, halusinasi visual ke badan Lewy, dan perubahan kepribadian ke frontotemporal. Penderita Alzheimer relatif lebih sering menunjukkan suasana hati yang baik di permukaan meski ingatannya menurun.</div>",
+      "mondai_header": "",
+      "audio_url": "",
+      "audio_label": "",
+      "image_url": ""
+    },
+    {
+      "id": "kaigo1_q11",
+      "exam_format": "ssw-keperawatan",
+      "session": "Latihan Soal 1",
+      "section_id": "theory",
+      "question_order": 11,
+      "prompt": "Di bawah ini merupakan perbedaan lupa pada penuaan dan demensia yang benar, kecuali...",
+      "options": [
+        "1. Lupa pada penuaan tidak berlanjut",
+        "2. Penderita demensia kesulitan menjalani aktivitas sehari-hari",
+        "3. Lupa pada penuaan melupakan sebagian pengalaman",
+        "4. Penderita demensia sadar akan lupa tersebut"
+      ],
+      "answer_idx": 3,
+      "explanation_html": "<div class=\"exp-row\">1. Lupa pada penuaan tidak berlanjut: Benar: lupa normal akibat penuaan cenderung stabil dan tidak berkembang progresif.</div><div class=\"exp-row\">2. Penderita demensia kesulitan menjalani aktivitas sehari-hari: Benar: demensia mengganggu kehidupan harian dan sosial.</div><div class=\"exp-row\">3. Lupa pada penuaan melupakan sebagian pengalaman: Benar: pada penuaan normal seseorang lupa sebagian detail (misalnya nama orang), bukan seluruh kejadian.</div><div class=\"exp-row\">4. Penderita demensia sadar akan lupa tersebut: Salah: justru lansia dengan lupa normal yang sadar dirinya lupa, sedangkan penderita demensia sering tidak menyadari bahwa dirinya lupa. ✓</div><div class=\"exp-divider\"></div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Perbedaan kunci antara lupa normal dan demensia adalah kesadaran diri (insight). Penderita demensia kerap lupa seluruh peristiwa dan tidak menyadari kondisi lupanya tersebut.</div>",
+      "mondai_header": "",
+      "audio_url": "",
+      "audio_label": "",
+      "image_url": ""
+    },
+    {
+      "id": "kaigo1_q12",
+      "exam_format": "ssw-keperawatan",
+      "session": "Latihan Soal 1",
+      "section_id": "theory",
+      "question_order": 12,
+      "prompt": "Pengertian lobus temporal yang benar adalah...",
+      "options": [
+        "1. Bagian otak besar yang berfungsi sebagai indra pengecap, penilaian, dan pemahaman",
+        "2. Bagian otak besar yang berfungsi sebagai penglihatan",
+        "3. Bagian otak besar yang berfungsi sebagai indra penciuman, emosi, gerakan, pengendalian, semangat, dan kemauan",
+        "4. Bagian otak besar yang berfungsi sebagai indra pendengaran, pemahaman, bahasa, pengetahuan, dan memori"
+      ],
+      "answer_idx": 3,
+      "explanation_html": "<div class=\"exp-row\">1. Bagian otak besar yang berfungsi sebagai indra pengecap, penilaian, dan pemahaman: Fungsi ini terutama berkaitan dengan lobus parietal.</div><div class=\"exp-row\">2. Bagian otak besar yang berfungsi sebagai penglihatan: Fungsi ini adalah peran utama lobus oksipital.</div><div class=\"exp-row\">3. Bagian otak besar yang berfungsi sebagai indra penciuman, emosi, gerakan, pengendalian, semangat, dan kemauan: Fungsi ini adalah peran utama lobus frontal.</div><div class=\"exp-row\">4. Bagian otak besar yang berfungsi sebagai indra pendengaran, pemahaman, bahasa, pengetahuan, dan memori: Benar: lobus temporal (側頭葉) mengatur pendengaran, bahasa, pemahaman kata, pengetahuan, dan memori. ✓</div><div class=\"exp-divider\"></div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Lobus temporal terletak di sisi samping otak besar (dekat telinga). Area ini memproses informasi pendengaran, kemampuan berbahasa, serta penyimpanan dan pengambilan memori.</div>",
+      "mondai_header": "",
+      "audio_url": "",
+      "audio_label": "",
+      "image_url": ""
+    },
+    {
+      "id": "kaigo1_q13",
+      "exam_format": "ssw-keperawatan",
+      "session": "Latihan Soal 1",
+      "section_id": "theory",
+      "question_order": 13,
+      "prompt": "Otak besar yang berfungsi sebagai pengendalian, penciuman, semangat, emosi, gerakan, dan kemauan adalah...",
+      "options": [
+        "1. Lobus parietal",
+        "2. Lobus frontal",
+        "3. Lobus temporal",
+        "4. Lobus oksipital"
+      ],
+      "answer_idx": 1,
+      "explanation_html": "<div class=\"exp-row\">1. Lobus parietal: Berperan dalam memproses sentuhan, nyeri, suhu, dan orientasi ruang.</div><div class=\"exp-row\">2. Lobus frontal: Berperan dalam fungsi eksekutif, pengendalian diri, emosi, gerakan motorik, semangat, dan kemauan. ✓</div><div class=\"exp-row\">3. Lobus temporal: Berperan dalam pendengaran, bahasa, dan memori.</div><div class=\"exp-row\">4. Lobus oksipital: Berperan dalam pemrosesan penglihatan.</div><div class=\"exp-divider\"></div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Lobus frontal (前頭葉) berada di bagian depan otak besar dan menjadi pusat kendali perilaku, emosi, motivasi, perencanaan, serta gerakan sadar.</div>",
+      "mondai_header": "",
+      "audio_url": "",
+      "audio_label": "",
+      "image_url": ""
+    },
+    {
+      "id": "kaigo1_q14",
+      "exam_format": "ssw-keperawatan",
+      "session": "Latihan Soal 1",
+      "section_id": "theory",
+      "question_order": 14,
+      "prompt": "Penyakit di mana fungsi kognitif otak menurun karena alasan tertentu sehingga menghambat aktivitas keseharian dan aktivitas sosial adalah...",
+      "options": [
+        "1. Depresi",
+        "2. Manik",
+        "3. Delusi",
+        "4. Demensia"
+      ],
+      "answer_idx": 3,
+      "explanation_html": "<div class=\"exp-row\">1. Depresi: Gangguan suasana hati berupa kesedihan atau hilangnya minat, bukan penurunan kognitif progresif utama.</div><div class=\"exp-row\">2. Manik: Kondisi suasana hati yang meningkat berlebihan.</div><div class=\"exp-row\">3. Delusi: Keyakinan yang tidak sesuai dengan kenyataan.</div><div class=\"exp-row\">4. Demensia: Definisi tepat demensia: penurunan fungsi kognitif otak akibat penyakit/kerusakan tertentu yang mengganggu aktivitas harian dan sosial. ✓</div><div class=\"exp-divider\"></div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Demensia (認知症) bukan sekadar lupa biasa karena usia, melainkan kondisi medis ketika fungsi kognitif otak menurun secara signifikan hingga menghambat kemandirian dalam kehidupan sehari-hari.</div>",
+      "mondai_header": "",
+      "audio_url": "",
+      "audio_label": "",
+      "image_url": ""
+    },
+    {
+      "id": "kaigo1_q15",
+      "exam_format": "ssw-keperawatan",
+      "session": "Latihan Soal 1",
+      "section_id": "theory",
+      "question_order": 15,
+      "prompt": "Kondisi di mana suasana hati menjadi sangat riang dan terbuka jika dibandingkan dengan kondisi normal disebut dengan...",
+      "options": [
+        "1. Depresi",
+        "2. Halusinasi",
+        "3. Manik",
+        "4. Delusi"
+      ],
+      "answer_idx": 2,
+      "explanation_html": "<div class=\"exp-row\">1. Depresi: Kebalikan dari manik, yakni suasana hati murung dan kehilangan semangat.</div><div class=\"exp-row\">2. Halusinasi: Persepsi indrawi terhadap sesuatu yang sebenarnya tidak ada.</div><div class=\"exp-row\">3. Manik: Keadaan suasana hati sangat gembira, bersemangat, banyak bicara, dan terbuka melampaui kondisi normal. ✓</div><div class=\"exp-row\">4. Delusi: Keyakinan keliru yang tidak berdasarkan fakta.</div><div class=\"exp-divider\"></div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Episode manik (躁状態) ditandai oleh peningkatan suasana hati yang berlebihan, energi tinggi, dan sikap terlalu terbuka atau impulsif dibandingkan kondisi normal seseorang.</div>",
+      "mondai_header": "",
+      "audio_url": "",
+      "audio_label": "",
+      "image_url": ""
+    },
+    {
+      "id": "kaigo1_q16",
+      "exam_format": "ssw-keperawatan",
+      "session": "Latihan Soal 1",
+      "section_id": "theory",
+      "question_order": 16,
+      "prompt": "Pandangan orang yang mengalami gangguan penglihatan penyempitan bidang pandang adalah...",
+      "options": [
+        "1. Gambar 1",
+        "2. Gambar 2",
+        "3. Gambar 3"
+      ],
+      "answer_idx": 1,
+      "explanation_html": "<div class=\"exp-row\">1. Gambar 1: Bagian kiri pandangan gelap separuh; ini menunjukkan gangguan hemianopia (kehilangan separuh lapang pandang).</div><div class=\"exp-row\">2. Gambar 2: Bagian tepi/keliling pandangan menyempit gelap sedangkan bagian tengah masih terlihat; ini adalah penyempitan bidang pandang (tunnel vision). ✓</div><div class=\"exp-row\">3. Gambar 3: Terdapat bayangan gelap di bagian tengah pandangan; ini menunjukkan skotoma sentral.</div><div class=\"exp-divider\"></div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Penyempitan bidang pandang (視野狭窄) menyebabkan penderita kesulitan melihat objek di sisi tepi sehingga hanya bagian tengah yang jelas, seperti melihat melalui terowongan (Gambar 2).</div>",
+      "mondai_header": "",
+      "audio_url": "",
+      "audio_label": "",
+      "image_url": "https://cdn.jsdelivr.net/gh/Haminahamina/learnhub-ssw-media-Beta@main/kaigo_latihan_1/q16.png"
+    },
+    {
+      "id": "kaigo1_q17",
+      "exam_format": "ssw-keperawatan",
+      "session": "Latihan Soal 1",
+      "section_id": "theory",
+      "question_order": 17,
+      "prompt": "Gambar berikut merupakan pandangan orang yang mengalami gangguan penglihatan...",
+      "options": [
+        "1. Penyempitan bidang pandang",
+        "2. Retinopati",
+        "3. Hemianopia",
+        "4. Skotoma sentral"
+      ],
+      "answer_idx": 3,
+      "explanation_html": "<div class=\"exp-row\">1. Penyempitan bidang pandang: Sisi tepi pandangan yang gelap, sedangkan tengah masih jelas.</div><div class=\"exp-row\">2. Retinopati: Kerusakan pembuluh darah retina yang umumnya menyebabkan pandangan buram/berbintik.</div><div class=\"exp-row\">3. Hemianopia: Separuh bidang pandang (kiri atau kanan) menjadi gelap.</div><div class=\"exp-row\">4. Skotoma sentral: Terdapat bercak gelap tepat di bagian tengah pandangan seperti pada foto. ✓</div><div class=\"exp-divider\"></div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Pada foto terlihat area hitam pekat tepat di pusat penglihatan (tengah kursi pantai dan payung) sementara sisi tepinya masih tampak. Pola ini adalah ciri khas skotoma sentral (中心暗点).</div>",
+      "mondai_header": "",
+      "audio_url": "",
+      "audio_label": "",
+      "image_url": "https://cdn.jsdelivr.net/gh/Haminahamina/learnhub-ssw-media-Beta@main/kaigo_latihan_1/q17.png"
+    },
+    {
+      "id": "kaigo1_q18",
+      "exam_format": "ssw-keperawatan",
+      "session": "Latihan Soal 1",
+      "section_id": "theory",
+      "question_order": 18,
+      "prompt": "Bagian tubuh yang sering mengalami fraktur pada lansia adalah bagian tubuh di bawah ini, kecuali...",
+      "options": [
+        "1. Tulang punggung",
+        "2. Tulang pengumpil",
+        "3. Tulang lengan atas",
+        "4. Tulang tengkorak"
+      ],
+      "answer_idx": 3,
+      "explanation_html": "<div class=\"exp-row\">1. Tulang punggung: Sering mengalami fraktur kompresi akibat osteoporosis.</div><div class=\"exp-row\">2. Tulang pengumpil: Pergelangan tangan (tulang pengumpil/radius) sering patah saat lansia jatuh menahan tubuh dengan tangan.</div><div class=\"exp-row\">3. Tulang lengan atas: Bagian pangkal lengan atas (humerus) sering patah akibat terjatuh.</div><div class=\"exp-row\">4. Tulang tengkorak: Bukan lokasi fraktur khas akibat osteoporosis atau jatuh ringan pada lansia. ✓</div><div class=\"exp-divider\"></div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Empat lokasi fraktur paling sering pada lansia dengan osteoporosis adalah tulang belakang (punggung), tulang pengumpil (pergelangan tangan), pangkal lengan atas, dan pangkal tulang paha (leher femur).</div>",
+      "mondai_header": "",
+      "audio_url": "",
+      "audio_label": "",
+      "image_url": ""
+    },
+    {
+      "id": "kaigo1_q19",
+      "exam_format": "ssw-keperawatan",
+      "session": "Latihan Soal 1",
+      "section_id": "theory",
+      "question_order": 19,
+      "prompt": "Karena osteoporosis, tulang menjadi rapuh sehingga lebih mudah mengalami...",
+      "options": [
+        "1. Kontraktur",
+        "2. Fraktur",
+        "3. Dekubitus",
+        "4. Skabies"
+      ],
+      "answer_idx": 1,
+      "explanation_html": "<div class=\"exp-row\">1. Kontraktur: Kekakuan sendi akibat lama tidak digerakkan.</div><div class=\"exp-row\">2. Fraktur: Patah tulang yang mudah terjadi bahkan akibat benturan ringan saat tulang rapuh. ✓</div><div class=\"exp-row\">3. Dekubitus: Luka tekan pada kulit akibat tekanan berkepanjangan.</div><div class=\"exp-row\">4. Skabies: Infeksi kulit akibat tungau yang menimbulkan rasa gatal hebat.</div><div class=\"exp-divider\"></div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Osteoporosis menurunkan kepadatan dan kekuatan tulang sehingga tulang menjadi keropos dan sangat rentan mengalami patah tulang (fraktur/骨折).</div>",
+      "mondai_header": "",
+      "audio_url": "",
+      "audio_label": "",
+      "image_url": ""
+    },
+    {
+      "id": "kaigo1_q20",
+      "exam_format": "ssw-keperawatan",
+      "session": "Latihan Soal 1",
+      "section_id": "theory",
+      "question_order": 20,
+      "prompt": "Yang paling rentan terhadap osteoporosis karena penurunan hormon estrogen adalah...",
+      "options": [
+        "1. Pria",
+        "2. Wanita",
+        "3. Remaja",
+        "4. Anak-anak"
+      ],
+      "answer_idx": 1,
+      "explanation_html": "<div class=\"exp-row\">1. Pria: Risiko lebih rendah dibandingkan wanita pascamenopause.</div><div class=\"exp-row\">2. Wanita: Penurunan drastis hormon estrogen setelah menopause mempercepat pengeroposan tulang pada wanita. ✓</div><div class=\"exp-row\">3. Remaja: Berada dalam masa pertumbuhan dan pembentukan massa tulang optimal.</div><div class=\"exp-row\">4. Anak-anak: Memiliki metabolisme pembentukan tulang yang masih sangat aktif.</div><div class=\"exp-divider\"></div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Hormon estrogen berperan menjaga kepadatan tulang. Setelah menopause, kadar estrogen pada wanita menurun tajam sehingga risiko osteoporosis meningkat drastis.</div>",
+      "mondai_header": "",
+      "audio_url": "",
+      "audio_label": "",
+      "image_url": ""
+    },
+    {
+      "id": "kaigo1_q21",
+      "exam_format": "ssw-keperawatan",
+      "session": "Latihan Soal 1",
+      "section_id": "theory",
+      "question_order": 21,
+      "prompt": "Penyakit rapuhnya tulang akibat massa tulang berkurang adalah definisi dari...",
+      "options": [
+        "1. Diabetes",
+        "2. Pneumonia aspirasi",
+        "3. Osteoporosis",
+        "4. Serebrovaskular"
+      ],
+      "answer_idx": 2,
+      "explanation_html": "<div class=\"exp-row\">1. Diabetes: Penyakit metabolisme yang ditandai tingginya kadar gula darah.</div><div class=\"exp-row\">2. Pneumonia aspirasi: Infeksi paru-paru akibat makanan atau cairan masuk ke saluran napas.</div><div class=\"exp-row\">3. Osteoporosis: Penurunan massa dan kepadatan tulang sehingga tulang menjadi rapuh. ✓</div><div class=\"exp-row\">4. Serebrovaskular: Gangguan pembuluh darah di otak seperti stroke.</div><div class=\"exp-divider\"></div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Osteoporosis (骨粗鬆症) didefinisikan sebagai kondisi berkurangnya massa tulang dan rusaknya struktur mikro tulang yang membuatnya rapuh dan mudah patah.</div>",
+      "mondai_header": "",
+      "audio_url": "",
+      "audio_label": "",
+      "image_url": ""
+    },
+    {
+      "id": "kaigo1_q22",
+      "exam_format": "ssw-keperawatan",
+      "session": "Latihan Soal 1",
+      "section_id": "theory",
+      "question_order": 22,
+      "prompt": "Komplikasi penyakit yang disebabkan oleh diabetes antara lain adalah sebagai berikut, kecuali...",
+      "options": [
+        "1. Hipertensi",
+        "2. Retinopati",
+        "3. Gagal ginjal",
+        "4. Neurosis (neuropati)"
+      ],
+      "answer_idx": 0,
+      "explanation_html": "<div class=\"exp-row\">1. Hipertensi: Bukan termasuk tiga komplikasi khas utama diabetes (mikrovaskular) dalam materi ujian SSW Kaigo. ✓</div><div class=\"exp-row\">2. Retinopati: Komplikasi utama diabetes pada mata (糖尿病網膜症).</div><div class=\"exp-row\">3. Gagal ginjal: Komplikasi utama diabetes pada ginjal atau nefropati (糖尿病腎症).</div><div class=\"exp-row\">4. Neurosis (neuropati): Pada materi sumber tertulis 'neurosis' yang merujuk pada neuropati atau gangguan saraf (糖尿病神経障害).</div><div class=\"exp-divider\"></div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Tiga komplikasi klasik diabetes adalah retinopati (mata), nefropati/gagal ginjal (ginjal), dan neuropati (saraf). Hipertensi merupakan faktor risiko atau penyakit penyerta terpisah, bukan salah satu dari tiga komplikasi khas tersebut.</div>",
+      "mondai_header": "",
+      "audio_url": "",
+      "audio_label": "",
+      "image_url": ""
+    },
+    {
+      "id": "kaigo1_q23",
+      "exam_format": "ssw-keperawatan",
+      "session": "Latihan Soal 1",
+      "section_id": "theory",
+      "question_order": 23,
+      "prompt": "Poin penting dalam perawatan lansia terhadap pengguna yang mengalami penyakit diabetes adalah...",
+      "options": [
+        "1. Menganjurkan pengguna mengonsumsi makanan yang mengandung kalsium",
+        "2. Asupan cairan ketika makan dikurangi",
+        "3. Asupan kalori ketika makan dikurangi",
+        "4. Mengupayakan agar rasa puas terhadap makanan menurun"
+      ],
+      "answer_idx": 2,
+      "explanation_html": "<div class=\"exp-row\">1. Menganjurkan pengguna mengonsumsi makanan yang mengandung kalsium: Lebih utama untuk pencegahan osteoporosis, bukan fokus utama manajemen gula darah.</div><div class=\"exp-row\">2. Asupan cairan ketika makan dikurangi: Tidak disarankan karena lansia berisiko tinggi mengalami dehidrasi.</div><div class=\"exp-row\">3. Asupan kalori ketika makan dikurangi: Mengontrol dan membatasi asupan kalori membantu menjaga kadar gula darah tetap stabil. ✓</div><div class=\"exp-row\">4. Mengupayakan agar rasa puas terhadap makanan menurun: Justru penting menjaga kepuasan makan pengguna agar kualitas hidup tetap baik.</div><div class=\"exp-divider\"></div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Manajemen diabetes pada lansia berfokus pada pengendalian kadar gula darah melalui pengaturan pola makan (terutama pembatasan kalori berlebih), aktivitas fisik sesuai kemampuan, dan kepatuhan pengobatan.</div>",
+      "mondai_header": "",
+      "audio_url": "",
+      "audio_label": "",
+      "image_url": ""
+    },
+    {
+      "id": "kaigo1_q24",
+      "exam_format": "ssw-keperawatan",
+      "session": "Latihan Soal 1",
+      "section_id": "theory",
+      "question_order": 24,
+      "prompt": "Penderita diabetes memiliki gejala seperti berikut ini, kecuali...",
+      "options": [
+        "1. Merasa haus",
+        "2. Penurunan berat badan",
+        "3. Punggung membulat",
+        "4. Cepat lelah"
+      ],
+      "answer_idx": 2,
+      "explanation_html": "<div class=\"exp-row\">1. Merasa haus: Gejala umum diabetes akibat meningkatnya kadar gula darah dan sering buang air kecil.</div><div class=\"exp-row\">2. Penurunan berat badan: Dapat terjadi karena tubuh kesulitan memanfaatkan glukosa sebagai energi.</div><div class=\"exp-row\">3. Punggung membulat: Gejala khas osteoporosis (kifosis akibat fraktur kompresi tulang belakang), bukan diabetes. ✓</div><div class=\"exp-row\">4. Cepat lelah: Gejala umum diabetes karena sel tubuh kekurangan energi efektif.</div><div class=\"exp-divider\"></div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Punggung membungkuk/membulat merupakan tanda khas pengeroposan tulang belakang pada osteoporosis. Sementara rasa haus berlebih, penurunan berat badan, dan mudah lelah adalah gejala diabetes.</div>",
+      "mondai_header": "",
+      "audio_url": "",
+      "audio_label": "",
+      "image_url": ""
+    },
+    {
+      "id": "kaigo1_q25",
+      "exam_format": "ssw-keperawatan",
+      "session": "Latihan Soal 1",
+      "section_id": "theory",
+      "question_order": 25,
+      "prompt": "Penyakit diabetes yang lazim ditemukan di kalangan lansia adalah...",
+      "options": [
+        "1. Diabetes tipe 1",
+        "2. Diabetes tipe 2",
+        "3. Infark miokard",
+        "4. Infark serebral"
+      ],
+      "answer_idx": 1,
+      "explanation_html": "<div class=\"exp-row\">1. Diabetes tipe 1: Umumnya muncul sejak usia anak-anak atau remaja akibat faktor autoimun.</div><div class=\"exp-row\">2. Diabetes tipe 2: Jenis diabetes paling umum pada lansia yang berkaitan dengan gaya hidup dan resistensi insulin. ✓</div><div class=\"exp-row\">3. Infark miokard: Serangan jantung akibat sumbatan pembuluh darah jantung.</div><div class=\"exp-row\">4. Infark serebral: Stroke iskemik akibat sumbatan pembuluh darah otak.</div><div class=\"exp-divider\"></div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Sebagian besar kasus diabetes pada lansia adalah diabetes tipe 2 yang dipengaruhi oleh pola makan, kurangnya aktivitas fisik, dan penurunan fungsi insulin seiring bertambahnya usia.</div>",
+      "mondai_header": "",
+      "audio_url": "",
+      "audio_label": "",
+      "image_url": ""
+    },
+    {
+      "id": "kaigo1_q26",
+      "exam_format": "ssw-keperawatan",
+      "session": "Latihan Soal 1",
+      "section_id": "theory",
+      "question_order": 26,
+      "prompt": "Penyakit kelainan metabolisme di mana kadar gula dalam darah meningkat disebut dengan...",
+      "options": [
+        "1. Osteoporosis",
+        "2. Kardiovaskular",
+        "3. Diabetes",
+        "4. Hipertensi"
+      ],
+      "answer_idx": 2,
+      "explanation_html": "<div class=\"exp-row\">1. Osteoporosis: Penyakit pengeroposan tulang.</div><div class=\"exp-row\">2. Kardiovaskular: Penyakit jantung dan pembuluh darah.</div><div class=\"exp-row\">3. Diabetes: Gangguan metabolisme akibat kurangnya produksi atau kerja insulin sehingga gula darah tinggi. ✓</div><div class=\"exp-row\">4. Hipertensi: Kondisi tekanan darah tinggi.</div><div class=\"exp-divider\"></div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Diabetes melitus (糖尿病) ditandai oleh peningkatan kadar glukosa dalam darah secara kronis akibat gangguan metabolisme insulin.</div>",
+      "mondai_header": "",
+      "audio_url": "",
+      "audio_label": "",
+      "image_url": ""
+    },
+    {
+      "id": "kaigo1_q27",
+      "exam_format": "ssw-keperawatan",
+      "session": "Latihan Soal 1",
+      "section_id": "theory",
+      "question_order": 27,
+      "prompt": "Salah satu penyebab terjadinya pneumonia aspirasi adalah...",
+      "options": [
+        "1. Makanan dan cairan masuk ke trakea, bukan esofagus",
+        "2. Infeksi virus dan bakteri",
+        "3. Perubahan arteri koroner",
+        "4. Kulit kering karena penuaan"
+      ],
+      "answer_idx": 0,
+      "explanation_html": "<div class=\"exp-row\">1. Makanan dan cairan masuk ke trakea, bukan esofagus: Mekanisme utama pneumonia aspirasi ketika fungsi menelan menurun. ✓</div><div class=\"exp-row\">2. Infeksi virus dan bakteri: Penyebab umum pneumonia biasa, bukan definisi spesifik mekanisme aspirasi.</div><div class=\"exp-row\">3. Perubahan arteri koroner: Berkaitan dengan penyakit jantung koroner/kardiovaskular.</div><div class=\"exp-row\">4. Kulit kering karena penuaan: Berkaitan dengan rasa gatal pada kulit (pruritus).</div><div class=\"exp-divider\"></div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Pneumonia aspirasi (誤嚥性肺炎) terjadi ketika makanan, minuman, atau air liur salah masuk ke saluran napas (trakea) menuju paru-paru alih-alih ke kerongkongan (esofagus).</div>",
+      "mondai_header": "",
+      "audio_url": "",
+      "audio_label": "",
+      "image_url": ""
+    },
+    {
+      "id": "kaigo1_q28",
+      "exam_format": "ssw-keperawatan",
+      "session": "Latihan Soal 1",
+      "section_id": "theory",
+      "question_order": 28,
+      "prompt": "Gejala paling lazim ditemui ketika seseorang menderita pneumonia adalah...",
+      "options": [
+        "1. Kulit terasa gatal",
+        "2. Batuk dan dahak",
+        "3. Angina pektoris",
+        "4. Pembengkakan di sekujur tubuh"
+      ],
+      "answer_idx": 1,
+      "explanation_html": "<div class=\"exp-row\">1. Kulit terasa gatal: Merupakan gejala pruritus kulit.</div><div class=\"exp-row\">2. Batuk dan dahak: Gejala klasik infeksi saluran napas bawah/paru-paru selain demam dan sesak napas. ✓</div><div class=\"exp-row\">3. Angina pektoris: Nyeri dada akibat penyempitan pembuluh darah jantung.</div><div class=\"exp-row\">4. Pembengkakan di sekujur tubuh: Merupakan gejala edema sistemik (sering terkait gagal jantung atau ginjal).</div><div class=\"exp-divider\"></div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Pneumonia menyebabkan peradangan pada jaringan paru-paru sehingga gejala paling sering muncul adalah batuk, dahak, demam, dan kesulitan bernapas. Pada lansia gejalanya terkadang samar seperti lesu atau hilang nafsu makan.</div>",
+      "mondai_header": "",
+      "audio_url": "",
+      "audio_label": "",
+      "image_url": ""
+    },
+    {
+      "id": "kaigo1_q29",
+      "exam_format": "ssw-keperawatan",
+      "session": "Latihan Soal 1",
+      "section_id": "theory",
+      "question_order": 29,
+      "prompt": "Berikut ini adalah pernyataan yang benar mengenai pneumonia...",
+      "options": [
+        "1. Pneumonia terjadi karena adanya penyumbatan pembuluh darah di otak",
+        "2. Pneumonia terjadi karena kulit kering",
+        "3. Pneumonia terjadi karena menahan keinginan defekasi",
+        "4. Pneumonia terjadi karena adanya patogen yang memasuki paru-paru"
+      ],
+      "answer_idx": 3,
+      "explanation_html": "<div class=\"exp-row\">1. Pneumonia terjadi karena adanya penyumbatan pembuluh darah di otak: Merupakan definisi infark serebral (stroke iskemik).</div><div class=\"exp-row\">2. Pneumonia terjadi karena kulit kering: Menyebabkan pruritus, bukan infeksi paru.</div><div class=\"exp-row\">3. Pneumonia terjadi karena menahan keinginan defekasi: Dapat menyebabkan konstipasi (sembelit).</div><div class=\"exp-row\">4. Pneumonia terjadi karena adanya patogen yang memasuki paru-paru: Benar: patogen seperti bakteri atau virus masuk ke paru-paru dan menimbulkan peradangan. ✓</div><div class=\"exp-divider\"></div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Pneumonia (肺炎) adalah peradangan paru-paru akibat infeksi patogen (bakteri, virus, atau jamur) yang masuk ke dalam saluran napas hingga alveoli paru.</div>",
+      "mondai_header": "",
+      "audio_url": "",
+      "audio_label": "",
+      "image_url": ""
+    },
+    {
+      "id": "kaigo1_q30",
+      "exam_format": "ssw-keperawatan",
+      "session": "Latihan Soal 1",
+      "section_id": "theory",
+      "question_order": 30,
+      "prompt": "Poin penting dalam perawatan lansia yang mengalami penyakit kardiovaskular adalah...",
+      "options": [
+        "1. Memperhatikan postur ketika makan",
+        "2. Memberikan asupan cairan dan menjadikan makanan mudah dimakan",
+        "3. Jika pengguna sulit bernapas, istirahatkan pengguna dan posisikan sedemikian rupa untuk mengurangi beban pada jantung",
+        "4. Mengamati bagian dan tingkat keparahan edema"
+      ],
+      "answer_idx": 2,
+      "explanation_html": "<div class=\"exp-row\">1. Memperhatikan postur ketika makan: Lebih khusus untuk mencegah tersedak/pneumonia aspirasi saat makan.</div><div class=\"exp-row\">2. Memberikan asupan cairan dan menjadikan makanan mudah dimakan: Lebih khusus untuk pencegahan dehidrasi dan bantuan makan.</div><div class=\"exp-row\">3. Jika pengguna sulit bernapas, istirahatkan pengguna dan posisikan sedemikian rupa untuk mengurangi beban pada jantung: Saat sesak napas akibat beban jantung, mengistirahatkan dan memberi posisi nyaman (misalnya setengah duduk) membantu meringankan kerja jantung. ✓</div><div class=\"exp-row\">4. Mengamati bagian dan tingkat keparahan edema: Termasuk observasi penting pada edema/gagal jantung, tetapi tindakan utama penanganan sesak pada kardiovaskular adalah posisi istirahat yang meringankan jantung.</div><div class=\"exp-divider\"></div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Pada lansia dengan penyakit jantung, aktivitas berlebihan atau posisi berbaring rata dapat memperberat sesak napas. Mengistirahatkan pengguna dengan posisi yang nyaman seperti duduk bersandar (semi-Fowler) mengurangi beban kerja jantung.</div>",
+      "mondai_header": "",
+      "audio_url": "",
+      "audio_label": "",
+      "image_url": ""
+    },
+    {
+      "id": "kaigo1_q31",
+      "exam_format": "ssw-keperawatan",
+      "session": "Latihan Soal 1",
+      "section_id": "theory",
+      "question_order": 31,
+      "prompt": "Di bawah ini adalah penyebab terjadinya penyakit kardiovaskular, kecuali...",
+      "options": [
+        "1. Kardiovaskular terjadi karena adanya penyempitan pembuluh darah di jantung",
+        "2. Kardiovaskular terjadi karena adanya penyumbatan pembuluh darah di jantung",
+        "3. Kardiovaskular terjadi karena adanya penurunan fungsi jantung",
+        "4. Kardiovaskular terjadi karena pecahnya pembuluh darah di otak"
+      ],
+      "answer_idx": 3,
+      "explanation_html": "<div class=\"exp-row\">1. Kardiovaskular terjadi karena adanya penyempitan pembuluh darah di jantung: Benar: penyempitan arteri koroner menyebabkan angina pektoris.</div><div class=\"exp-row\">2. Kardiovaskular terjadi karena adanya penyumbatan pembuluh darah di jantung: Benar: penyumbatan arteri koroner menyebabkan infark miokard (serangan jantung).</div><div class=\"exp-row\">3. Kardiovaskular terjadi karena adanya penurunan fungsi jantung: Benar: penurunan fungsi pompa jantung menyebabkan gagal jantung.</div><div class=\"exp-row\">4. Kardiovaskular terjadi karena pecahnya pembuluh darah di otak: Salah: pecahnya pembuluh darah di otak adalah penyebab penyakit serebrovaskular (stroke perdarahan), bukan kardiovaskular. ✓</div><div class=\"exp-divider\"></div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Istilah 'kardiovaskular' (心疾患) merujuk pada penyakit jantung seperti angina pektoris, infark miokard, dan gagal jantung. Pecahnya pembuluh darah otak termasuk kategori penyakit serebrovaskular (脳血管疾患).</div>",
+      "mondai_header": "",
+      "audio_url": "",
+      "audio_label": "",
+      "image_url": ""
+    },
+    {
+      "id": "kaigo1_q32",
+      "exam_format": "ssw-keperawatan",
+      "session": "Latihan Soal 1",
+      "section_id": "theory",
+      "question_order": 32,
+      "prompt": "Manakah pernyataan yang benar mengenai penyakit kardiovaskular...",
+      "options": [
+        "1. Penyakit yang disebabkan akibat pecah atau tersumbatnya pembuluh darah di otak",
+        "2. Penyakit yang disebabkan oleh perubahan pembuluh darah akibat penuaan",
+        "3. Penyakit yang disebabkan oleh penurunan kekuatan otot ekstremitas bawah",
+        "4. Penyakit yang disebabkan karena adanya penyumbatan pembuluh darah di jantung"
+      ],
+      "answer_idx": 3,
+      "explanation_html": "<div class=\"exp-row\">1. Penyakit yang disebabkan akibat pecah atau tersumbatnya pembuluh darah di otak: Definisi penyakit serebrovaskular (stroke).</div><div class=\"exp-row\">2. Penyakit yang disebabkan oleh perubahan pembuluh darah akibat penuaan: Terlalu umum dan tidak spesifik merujuk pada jantung.</div><div class=\"exp-row\">3. Penyakit yang disebabkan oleh penurunan kekuatan otot ekstremitas bawah: Berkaitan dengan risiko jatuh dan penurunan mobilitas.</div><div class=\"exp-row\">4. Penyakit yang disebabkan karena adanya penyumbatan pembuluh darah di jantung: Definisi paling tepat untuk penyakit jantung koroner/kardiovaskular seperti infark miokard. ✓</div><div class=\"exp-divider\"></div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Penyumbatan atau penyempitan pembuluh darah koroner yang memasok oksigen ke otot jantung merupakan penyebab utama penyakit kardiovaskular serius seperti serangan jantung.</div>",
+      "mondai_header": "",
+      "audio_url": "",
+      "audio_label": "",
+      "image_url": ""
+    },
+    {
+      "id": "kaigo1_q33",
+      "exam_format": "ssw-keperawatan",
+      "session": "Latihan Soal 1",
+      "section_id": "theory",
+      "question_order": 33,
+      "prompt": "Penyakit serebrovaskular yang terjadi karena pecahnya pembuluh darah di otak dinamakan...",
+      "options": [
+        "1. Hemoragia intrakranial",
+        "2. Infark serebral",
+        "3. Angina pektoris",
+        "4. Infark miokard"
+      ],
+      "answer_idx": 0,
+      "explanation_html": "<div class=\"exp-row\">1. Hemoragia intrakranial: Perdarahan di dalam otak akibat pecahnya pembuluh darah otak (脳出血). ✓</div><div class=\"exp-row\">2. Infark serebral: Stroke akibat tersumbatnya pembuluh darah otak (脳梗塞).</div><div class=\"exp-row\">3. Angina pektoris: Nyeri dada akibat penyempitan pembuluh darah jantung (狭心症).</div><div class=\"exp-row\">4. Infark miokard: Serangan jantung akibat penyumbatan pembuluh darah jantung (心筋梗塞).</div><div class=\"exp-divider\"></div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Penyakit serebrovaskular terbagi menjadi tipe perdarahan seperti hemoragia intrakranial (pecahnya pembuluh darah di otak) dan tipe sumbatan yaitu infark serebral.</div>",
+      "mondai_header": "",
+      "audio_url": "",
+      "audio_label": "",
+      "image_url": ""
+    },
+    {
+      "id": "kaigo1_q34",
+      "exam_format": "ssw-keperawatan",
+      "session": "Latihan Soal 1",
+      "section_id": "theory",
+      "question_order": 34,
+      "prompt": "Penyakit yang terjadi akibat pembuluh darah yang pecah atau tersumbat di otak disebut sebagai...",
+      "options": [
+        "1. Kardiovaskular",
+        "2. Serebrovaskular",
+        "3. Pneumonia",
+        "4. Demensia"
+      ],
+      "answer_idx": 1,
+      "explanation_html": "<div class=\"exp-row\">1. Kardiovaskular: Berkaitan dengan penyakit jantung.</div><div class=\"exp-row\">2. Serebrovaskular: Merujuk pada gangguan pembuluh darah otak (stroke), baik akibat sumbatan maupun perdarahan. ✓</div><div class=\"exp-row\">3. Pneumonia: Infeksi atau peradangan pada paru-paru.</div><div class=\"exp-row\">4. Demensia: Penurunan fungsi kognitif otak yang mengganggu aktivitas harian.</div><div class=\"exp-divider\"></div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Serebrovaskular (脳血管疾患) berasal dari kata 'serebro' (otak) dan 'vaskular' (pembuluh darah), mencakup stroke iskemik (tersumbat) dan stroke hemoragik (pecah).</div>",
+      "mondai_header": "",
+      "audio_url": "",
+      "audio_label": "",
+      "image_url": ""
+    },
+    {
+      "id": "kaigo1_q35",
+      "exam_format": "ssw-keperawatan",
+      "session": "Latihan Soal 1",
+      "section_id": "theory",
+      "question_order": 35,
+      "prompt": "Berikut ini merupakan penyakit yang lazim ditemui pada lansia, kecuali...",
+      "options": [
+        "1. Serebrovaskular",
+        "2. Kardiovaskular",
+        "3. Luka bakar",
+        "4. Pneumonia"
+      ],
+      "answer_idx": 2,
+      "explanation_html": "<div class=\"exp-row\">1. Serebrovaskular: Termasuk penyakit kronis/akut yang umum terjadi pada lansia.</div><div class=\"exp-row\">2. Kardiovaskular: Termasuk penyakit jantung yang sering dialami lansia.</div><div class=\"exp-row\">3. Luka bakar: Merupakan cedera akibat paparan panas/kecelakaan, bukan penyakit khas degeneratif lansia. ✓</div><div class=\"exp-row\">4. Pneumonia: Salah satu penyebab infeksi serius yang paling sering terjadi pada lansia.</div><div class=\"exp-divider\"></div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Serebrovaskular, kardiovaskular, dan pneumonia termasuk penyakit utama yang lazim ditemui pada lansia akibat penurunan fungsi tubuh. Luka bakar adalah cedera eksternal, bukan penyakit umum penuaan.</div>",
+      "mondai_header": "",
+      "audio_url": "",
+      "audio_label": "",
+      "image_url": ""
+    },
+    {
+      "id": "kaigo1_q36",
+      "exam_format": "ssw-keperawatan",
+      "session": "Latihan Soal 1",
+      "section_id": "theory",
+      "question_order": 36,
+      "prompt": "Penyakit jantung dan ginjal serta perubahan pada pembuluh darah akibat penuaan dan gaya hidup adalah penyebab terjadinya...",
+      "options": [
+        "1. Edema",
+        "2. Pruritus",
+        "3. Hipertensi",
+        "4. Konstipasi"
+      ],
+      "answer_idx": 2,
+      "explanation_html": "<div class=\"exp-row\">1. Edema: Pembengkakan akibat penumpukan cairan tubuh di jaringan.</div><div class=\"exp-row\">2. Pruritus: Rasa gatal pada kulit.</div><div class=\"exp-row\">3. Hipertensi: Tekanan darah tinggi yang dipicu oleh kekakuan pembuluh darah, gaya hidup, maupun penyakit jantung dan ginjal. ✓</div><div class=\"exp-row\">4. Konstipasi: Kesulitan buang air besar.</div><div class=\"exp-divider\"></div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Hipertensi (高血圧) sering muncul pada lansia karena elastisitas pembuluh darah berkurang akibat penuaan, konsumsi garam berlebih, gaya hidup, atau komplikasi penyakit jantung dan ginjal.</div>",
+      "mondai_header": "",
+      "audio_url": "",
+      "audio_label": "",
+      "image_url": ""
+    },
+    {
+      "id": "kaigo1_q37",
+      "exam_format": "ssw-keperawatan",
+      "session": "Latihan Soal 1",
+      "section_id": "theory",
+      "question_order": 37,
+      "prompt": "Poin penting dalam perawatan lansia yang mengalami susah tidur adalah...",
+      "options": [
+        "1. Terapi makan, terapi olahraga, terapi obat",
+        "2. Menghindari tidur lama pada siang hari",
+        "3. Melembapkan kulit",
+        "4. Mengukur suhu tubuh"
+      ],
+      "answer_idx": 1,
+      "explanation_html": "<div class=\"exp-row\">1. Terapi makan, terapi olahraga, terapi obat: Pilar umum penanganan diabetes melitus.</div><div class=\"exp-row\">2. Menghindari tidur lama pada siang hari: Membatasi tidur siang yang terlalu lama menjaga ritme sirkadian agar pengguna mudah mengantuk di malam hari. ✓</div><div class=\"exp-row\">3. Melembapkan kulit: Perawatan utama untuk kulit kering dan pruritus.</div><div class=\"exp-row\">4. Mengukur suhu tubuh: Langkah pemeriksaan saat dicurigai terjadi demam atau infeksi.</div><div class=\"exp-divider\"></div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Tidur siang berlebihan membuat kebutuhan tidur malam berkurang sehingga memicu insomnia. Mengatur rutinitas siang dan menghindari tidur siang terlalu lama membantu memperbaiki kualitas tidur lansia.</div>",
+      "mondai_header": "",
+      "audio_url": "",
+      "audio_label": "",
+      "image_url": ""
+    },
+    {
+      "id": "kaigo1_q38",
+      "exam_format": "ssw-keperawatan",
+      "session": "Latihan Soal 1",
+      "section_id": "theory",
+      "question_order": 38,
+      "prompt": "Sirkulasi darah memburuk dan cairan tubuh yang tidak perlu menumpuk di dalam tubuh akibat penurunan fungsi organ dan kekuatan otot dapat menyebabkan...",
+      "options": [
+        "1. Pruritus",
+        "2. Edema",
+        "3. Demam",
+        "4. Konstipasi"
+      ],
+      "answer_idx": 1,
+      "explanation_html": "<div class=\"exp-row\">1. Pruritus: Rasa gatal pada kulit akibat kulit kering atau iritasi.</div><div class=\"exp-row\">2. Edema: Pembengkakan jaringan (biasanya di kaki/tungkai) akibat penumpukan cairan berlebih. ✓</div><div class=\"exp-row\">3. Demam: Peningkatan suhu tubuh akibat infeksi atau peradangan.</div><div class=\"exp-row\">4. Konstipasi: Kesulitan atau jarang buang air besar.</div><div class=\"exp-divider\"></div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Edema (浮腫/むくみ) terjadi ketika cairan berlebih tidak dapat kembali dengan lancar ke pembuluh darah akibat sirkulasi yang lambat, penurunan fungsi jantung/ginjal, atau kurangnya gerakan otot.</div>",
+      "mondai_header": "",
+      "audio_url": "",
+      "audio_label": "",
+      "image_url": ""
+    },
+    {
+      "id": "kaigo1_q39",
+      "exam_format": "ssw-keperawatan",
+      "session": "Latihan Soal 1",
+      "section_id": "theory",
+      "question_order": 39,
+      "prompt": "Timbul rasa gatal pada kulit disebut juga dengan...",
+      "options": [
+        "1. Konstipasi",
+        "2. Dekubitus",
+        "3. Pruritus",
+        "4. Edema"
+      ],
+      "answer_idx": 2,
+      "explanation_html": "<div class=\"exp-row\">1. Konstipasi: Kesulitan buang air besar.</div><div class=\"exp-row\">2. Dekubitus: Luka tekan pada kulit akibat tekanan berkepanjangan.</div><div class=\"exp-row\">3. Pruritus: Istilah medis untuk rasa gatal pada kulit (掻痒感). ✓</div><div class=\"exp-row\">4. Edema: Pembengkakan akibat penumpukan cairan.</div><div class=\"exp-divider\"></div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Pruritus pada lansia sangat sering disebabkan kulit kering (xerosis) akibat berkurangnya produksi minyak dan kelembapan kulit seiring penuaan.</div>",
+      "mondai_header": "",
+      "audio_url": "",
+      "audio_label": "",
+      "image_url": ""
+    },
+    {
+      "id": "kaigo1_q40",
+      "exam_format": "ssw-keperawatan",
+      "session": "Latihan Soal 1",
+      "section_id": "theory",
+      "question_order": 40,
+      "prompt": "Menciptakan kebiasaan duduk di toilet duduk setelah makan adalah salah satu poin penting dalam perawatan lansia untuk mencegah...",
+      "options": [
+        "1. Edema",
+        "2. Konstipasi",
+        "3. Pruritus",
+        "4. Demam"
+      ],
+      "answer_idx": 1,
+      "explanation_html": "<div class=\"exp-row\">1. Edema: Pembengkakan akibat penumpukan cairan.</div><div class=\"exp-row\">2. Konstipasi: Sembelit/sulit buang air besar; refleks usus meningkat setelah makan (refleks gastrokolik). ✓</div><div class=\"exp-row\">3. Pruritus: Rasa gatal pada kulit.</div><div class=\"exp-row\">4. Demam: Peningkatan suhu tubuh.</div><div class=\"exp-divider\"></div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Setelah makan, usus besar secara alami bergerak mendorong feses (refleks gastrokolik). Membiasakan pengguna duduk di toilet setelah makan membantu melatih keteraturan buang air besar dan mencegah konstipasi.</div>",
+      "mondai_header": "",
+      "audio_url": "",
+      "audio_label": "",
+      "image_url": ""
+    },
+    {
+      "id": "kaigo1_q41",
+      "exam_format": "ssw-keperawatan",
+      "session": "Latihan Soal 1",
+      "section_id": "theory",
+      "question_order": 41,
+      "prompt": "Biasanya, apa yang dimakan oleh manusia akan dikeluarkan sebagai feses dalam kurun waktu...",
+      "options": [
+        "1. 1-3 hari",
+        "2. 1 minggu",
+        "3. 23 jam",
+        "4. 20 jam"
+      ],
+      "answer_idx": 0,
+      "explanation_html": "<div class=\"exp-row\">1. 1-3 hari: Rentang normal waktu transit makanan hingga dikeluarkan sebagai feses adalah sekitar 1 hingga 3 hari. ✓</div><div class=\"exp-row\">2. 1 minggu: Terlalu lama dan sudah tergolong sembelit/konstipasi bila tanpa BAB.</div><div class=\"exp-row\">3. 23 jam: Terlalu spesifik dan tidak sesuai rentang standar dalam buku teks keperawatan lansia.</div><div class=\"exp-row\">4. 20 jam: Terlalu cepat untuk waktu pencernaan normal rata-rata manusia.</div><div class=\"exp-divider\"></div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Secara normal makanan dicerna, diserap nutrisinya, lalu sisa ampasnya dikeluarkan sebagai feses dalam kurun waktu 1 sampai 3 hari (sekitar 24 hingga 72 jam).</div>",
+      "mondai_header": "",
+      "audio_url": "",
+      "audio_label": "",
+      "image_url": ""
+    },
+    {
+      "id": "kaigo1_q42",
+      "exam_format": "ssw-keperawatan",
+      "session": "Latihan Soal 1",
+      "section_id": "theory",
+      "question_order": 42,
+      "prompt": "Berikut ini merupakan gejala demam pada lansia, kecuali...",
+      "options": [
+        "1. Wajah memerah",
+        "2. Kehilangan nafsu makan",
+        "3. Sering buang air besar",
+        "4. Suhu tubuh meningkat"
+      ],
+      "answer_idx": 2,
+      "explanation_html": "<div class=\"exp-row\">1. Wajah memerah: Gejala yang sering tampak saat suhu tubuh meningkat.</div><div class=\"exp-row\">2. Kehilangan nafsu makan: Gejala umum yang menyertai demam atau infeksi pada lansia.</div><div class=\"exp-row\">3. Sering buang air besar: Bukan merupakan gejala khas demam (lebih terkait diare/gangguan pencernaan). ✓</div><div class=\"exp-row\">4. Suhu tubuh meningkat: Tanda utama terjadinya demam.</div><div class=\"exp-divider\"></div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Selain suhu tubuh yang naik, demam pada lansia sering ditandai oleh wajah memerah, tubuh lemas, dan menurunnya nafsu makan. Sering buang air besar bukan gejala khas demam.</div>",
+      "mondai_header": "",
+      "audio_url": "",
+      "audio_label": "",
+      "image_url": ""
+    },
+    {
+      "id": "kaigo1_q43",
+      "exam_format": "ssw-keperawatan",
+      "session": "Latihan Soal 1",
+      "section_id": "theory",
+      "question_order": 43,
+      "prompt": "Dehidrasi adalah salah satu gejala penyakit yang lazim ditemukan pada lansia. Oleh karena itu staf perawat lansia harus memperhatikan poin penting agar pengguna memiliki keseimbangan kadar air dalam tubuh. Poin penting tersebut antara lain adalah...",
+      "options": [
+        "1. Memberikan asupan makanan yang seimbang",
+        "2. Mengatur suhu di luar ruangan",
+        "3. Memastikan asupan cairan sebelum dan sesudah makan",
+        "4. Memastikan asupan cairan sebelum dan sesudah mandi dan berolahraga"
+      ],
+      "answer_idx": 3,
+      "explanation_html": "<div class=\"exp-row\">1. Memberikan asupan makanan yang seimbang: Penting untuk nutrisi umum, tetapi bukan langkah paling spesifik untuk mencegah kehilangan cairan mendadak.</div><div class=\"exp-row\">2. Mengatur suhu di luar ruangan: Staf mengatur suhu di dalam ruangan, bukan di luar ruangan.</div><div class=\"exp-row\">3. Memastikan asupan cairan sebelum dan sesudah makan: Membantu asupan harian, tetapi risiko kehilangan cairan terbesar terjadi saat berkeringat ketika mandi dan berolahraga.</div><div class=\"exp-row\">4. Memastikan asupan cairan sebelum dan sesudah mandi dan berolahraga: Mandi dan olahraga memicu keringat berlebih sehingga pemberian cairan sebelum dan sesudah aktivitas ini sangat penting untuk mencegah dehidrasi. ✓</div><div class=\"exp-divider\"></div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Lansia sering tidak merasa haus meski tubuh kekurangan cairan. Oleh karena itu, memastikan asupan cairan sebelum dan sesudah mandi maupun berolahraga adalah tindakan pencegahan dehidrasi yang krusial.</div>",
+      "mondai_header": "",
+      "audio_url": "",
+      "audio_label": "",
+      "image_url": ""
+    },
+    {
+      "id": "kaigo1_q44",
+      "exam_format": "ssw-keperawatan",
+      "session": "Latihan Soal 1",
+      "section_id": "theory",
+      "question_order": 44,
+      "prompt": "Gejala penyakit yang sering ditemukan pada lansia di antaranya adalah...",
+      "options": [
+        "1. Dehidrasi, sembelit, pusing kepala",
+        "2. Edema, insomnia, konstipasi",
+        "3. Dekubitus, sakit perut, insomnia",
+        "4. Pusing kepala, insomnia, sakit perut"
+      ],
+      "answer_idx": 1,
+      "explanation_html": "<div class=\"exp-row\">1. Dehidrasi, sembelit, pusing kepala: Pusing kepala bukan termasuk daftar gejala khas utama yang dikelompokkan dalam bab gejala umum lansia pada materi ujian.</div><div class=\"exp-row\">2. Edema, insomnia, konstipasi: Ketiganya (edema, insomnia, dan konstipasi) termasuk gejala khas yang sangat sering dialami lansia dalam buku teks SSW Kaigo. ✓</div><div class=\"exp-row\">3. Dekubitus, sakit perut, insomnia: Sakit perut bukan gejala utama kelompok lansia pada materi tersebut.</div><div class=\"exp-row\">4. Pusing kepala, insomnia, sakit perut: Pusing kepala dan sakit perut tidak termasuk pengelompokan klasik tersebut.</div><div class=\"exp-divider\"></div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Dalam buku teks perawatan lansia SSW Kaigo, gejala yang paling sering muncul akibat perubahan penuaan antara lain edema (bengkak), insomnia (susah tidur), konstipasi (sembelit), pruritus (gatal), demam, dan dehidrasi.</div>",
+      "mondai_header": "",
+      "audio_url": "",
+      "audio_label": "",
+      "image_url": ""
+    },
+    {
+      "id": "kaigo1_q45",
+      "exam_format": "ssw-keperawatan",
+      "session": "Latihan Soal 1",
+      "section_id": "theory",
+      "question_order": 45,
+      "prompt": "Salah satu perubahan fisik akibat penuaan adalah...",
+      "options": [
+        "1. Sulit untuk mendengar bunyi rendah",
+        "2. Fungsi pernapasan meningkat",
+        "3. Kekuatan mastikasi dan deglutisi menurun",
+        "4. Tekanan darah menurun"
+      ],
+      "answer_idx": 2,
+      "explanation_html": "<div class=\"exp-row\">1. Sulit untuk mendengar bunyi rendah: Sebaliknya, pada lansia suara bernada tinggi justru yang lebih dulu sulit didengar.</div><div class=\"exp-row\">2. Fungsi pernapasan meningkat: Fungsi pernapasan menurun karena elastisitas paru dan otot pernapasan melemah.</div><div class=\"exp-row\">3. Kekuatan mastikasi dan deglutisi menurun: Kemampuan mengunyah (mastikasi) dan menelan (deglutisi) menurun seiring bertambahnya usia. ✓</div><div class=\"exp-row\">4. Tekanan darah menurun: Tekanan darah cenderung meningkat karena pembuluh darah menjadi kurang elastis.</div><div class=\"exp-divider\"></div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Seiring penuaan, otot-otot mulut dan tenggorokan melemah sehingga kekuatan mengunyah (mastikasi) dan menelan (deglutisi) menurun. Hal inilah yang meningkatkan risiko tersedak dan pneumonia aspirasi.</div>",
+      "mondai_header": "",
+      "audio_url": "",
+      "audio_label": "",
+      "image_url": ""
+    }
+  ]
+}
