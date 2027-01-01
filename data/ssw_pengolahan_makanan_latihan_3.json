@@ -1,0 +1,748 @@
+{
+  "version": 1,
+  "exam_format": "ssw-pengolahan-makanan",
+  "session": "Latihan Soal 3",
+  "questions": [
+    {
+      "id": "food3_t1",
+      "exam_format": "ssw-pengolahan-makanan",
+      "session": "Latihan Soal 3",
+      "section_id": "theory",
+      "question_order": 1,
+      "prompt": "<ruby>一般衛生管理<rt>いっぱんえいせいかんり</rt></ruby>は3つに<ruby>分<rt>わ</rt></ruby>けます。<ruby>作業者<rt>さぎょうしゃ</rt></ruby>の<ruby>衛生管理<rt>えいせいかんり</rt></ruby>と<ruby>原材料<rt>げんざいりょう</rt></ruby>、<ruby>食品<rt>しょくひん</rt></ruby>の<ruby>衛生管理<rt>えいせいかんり</rt></ruby>ともう<ruby>一<rt>ひと</rt></ruby>つ<ruby>物<rt>もの</rt></ruby>はどれですか。",
+      "options": [
+        "1. <ruby>環境管理<rt>かんきょうかんり</rt></ruby>。",
+        "2. <ruby>施設<rt>しせつ</rt></ruby>、<ruby>設備<rt>せつび</rt></ruby>、<ruby>器具<rt>きぐ</rt></ruby>などの<ruby>衛生管理<rt>えいせいかんり</rt></ruby>。",
+        "3. <ruby>服作業管理<rt>ふくさぎょうかんり</rt></ruby>。"
+      ],
+      "answer_idx": 1,
+      "explanation_html": "<div class=\"exp-row\">1. <ruby>環境管理<rt>かんきょうかんり</rt></ruby>（manajemen lingkungan）: Terlalu umum dan bukan istilah baku untuk pilar ketiga manajemen kebersihan umum (<ruby>一般衛生管理<rt>いっぱんえいせいかんり</rt></ruby>).</div><div class=\"exp-row\">2. <ruby>施設<rt>しせつ</rt></ruby>、<ruby>設備<rt>せつび</rt></ruby>、<ruby>器具<rt>きぐ</rt></ruby>などの<ruby>衛生管理<rt>えいせいかんり</rt></ruby>（manajemen sanitasi fasilitas, peralatan, dan perkakas）. ✓</div><div class=\"exp-row\">3. <ruby>服作業管理<rt>ふくさぎょうかんり</rt></ruby>: Istilah yang tidak tepat untuk pilar manajemen sanitasi pabrik pangan; pengelolaan seragam termasuk ke dalam kebersihan pekerja.</div><div class=\"exp-divider\"></div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Dalam standar sanitasi pangan Jepang (<ruby>一般衛生管理<rt>いっぱんえいせいかんり</rt></ruby>), 3 pilar utamanya adalah: (1) kebersihan pekerja (<ruby>作業者<rt>さぎょうしゃ</rt></ruby>の<ruby>衛生管理<rt>えいせいかんり</rt></ruby>), (2) kebersihan bahan baku dan produk (<ruby>原材料<rt>げんざいりょう</rt></ruby>・<ruby>食品<rt>しょくひん</rt></ruby>の<ruby>衛生管理<rt>えいせいかんり</rt></ruby>), serta (3) kebersihan fasilitas, mesin, dan peralatan (<ruby>施設<rt>しせつ</rt></ruby>・<ruby>設備<rt>せつび</rt></ruby>・<ruby>器具<rt>きぐ</rt></ruby>などの<ruby>衛生管理<rt>えいせいかんり</rt></ruby>).</div>",
+      "mondai_header": "学科試験（Teori・31 soal）— Tanpa audio listening. 次の文章を読んで、①〜③の中から正しいもの（または間違っているもの）を一つ選びなさい。",
+      "audio_url": null,
+      "audio_label": null,
+      "image_url": null
+    },
+    {
+      "id": "food3_t2",
+      "exam_format": "ssw-pengolahan-makanan",
+      "session": "Latihan Soal 3",
+      "section_id": "theory",
+      "question_order": 2,
+      "prompt": "<ruby>牡蠣<rt>かき</rt></ruby>などの<ruby>二枚貝<rt>にまいがい</rt></ruby>に<ruby>存在<rt>そんざい</rt></ruby>し、<ruby>十分加熱<rt>じゅうぶんかねつ</rt></ruby>しないと<ruby>食中毒<rt>しょくちゅうどく</rt></ruby>が<ruby>発生<rt>はっせい</rt></ruby>しやすい<ruby>原因<rt>げんいん</rt></ruby>はどれか、<strong><ruby>正<rt>ただ</rt></ruby>しいもの</strong>を<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>びなさい。",
+      "options": [
+        "1. <ruby>黄色<rt>おうしょく</rt></ruby>ブドウ<ruby>球菌<rt>きゅうきん</rt></ruby>",
+        "2. ノロウイルス",
+        "3. <ruby>大腸菌<rt>だいちょうきん</rt></ruby>"
+      ],
+      "answer_idx": 1,
+      "explanation_html": "<div class=\"exp-row\">1. <ruby>黄色<rt>おうしょく</rt></ruby>ブドウ<ruby>球菌<rt>きゅうきん</rt></ruby>（Staphylococcus aureus）: Bakteri yang banyak terdapat pada luka tangan atau kulit manusia, sering mencemari makanan seperti onigiri atau bento.</div><div class=\"exp-row\">2. ノロウイルス（Norovirus）: Virus penyebab keracunan makanan yang sering ditemukan pada tiram (<ruby>牡蠣<rt>かき</rt></ruby>) dan kerang bercangkang dua (<ruby>二枚貝<rt>にまいがい</rt></ruby>). ✓</div><div class=\"exp-row\">3. <ruby>大腸菌<rt>だいちょうきん</rt></ruby>（E. coli）: Umumnya terkait dengan daging mentah yang kurang matang atau kontaminasi feses pada sayur/air, bukan ciri khas utama kerang bercangkang dua.</div><div class=\"exp-divider\"></div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Norovirus sangat mudah menular melalui tiram atau kerang bercangkang dua yang tidak dipanaskan sempurna. Untuk membunuhnya, bagian tengah (<ruby>中心部<rt>ちゅうしんぶ</rt></ruby>) makanan harus dipanaskan pada suhu 85℃〜90℃ selama minimal 90 detik.</div>",
+      "mondai_header": "",
+      "audio_url": null,
+      "audio_label": null,
+      "image_url": null
+    },
+    {
+      "id": "food3_t3",
+      "exam_format": "ssw-pengolahan-makanan",
+      "session": "Latihan Soal 3",
+      "section_id": "theory",
+      "question_order": 3,
+      "prompt": "<ruby>微生物<rt>びせいぶつ</rt></ruby>は<ruby>増殖<rt>ぞうしょく</rt></ruby>しにくい<ruby>環境<rt>かんきょう</rt></ruby>はどれか、<strong><ruby>正<rt>ただ</rt></ruby>しいもの</strong>を<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>びなさい。",
+      "options": [
+        "1. 30℃〜40℃、<ruby>水分<rt>すいぶん</rt></ruby>があり、<ruby>汚<rt>よご</rt></ruby>れがある<ruby>環境<rt>かんきょう</rt></ruby>",
+        "2. 4℃<ruby>以下<rt>いか</rt></ruby>、<ruby>乾燥<rt>かんそう</rt></ruby>、<ruby>汚<rt>よご</rt></ruby>れがない<ruby>環境<rt>かんきょう</rt></ruby>",
+        "3. <ruby>室温<rt>しつおん</rt></ruby>で、<ruby>汚<rt>よご</rt></ruby>れがある<ruby>環境<rt>かんきょう</rt></ruby>"
+      ],
+      "answer_idx": 1,
+      "explanation_html": "<div class=\"exp-row\">1. 30℃〜40℃・<ruby>水分<rt>すいぶん</rt></ruby>あり・<ruby>汚<rt>よご</rt></ruby>れあり: Justru kondisi ideal di mana mikroorganisme berkembang biak paling cepat.</div><div class=\"exp-row\">2. 4℃<ruby>以下<rt>いか</rt></ruby>・<ruby>乾燥<rt>かんそう</rt></ruby>・<ruby>汚<rt>よご</rt></ruby>れなし: Suhu dingin, kering, dan bersih menghambat pertumbuhan mikroorganisme. ✓</div><div class=\"exp-row\">3. <ruby>室温<rt>しつおん</rt></ruby>・<ruby>汚<rt>よご</rt></ruby>れあり: Suhu ruang disertai kotoran (sumber nutrisi) memicu perkembangbiakan bakteri.</div><div class=\"exp-divider\"></div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Mikroorganisme memerlukan 3 syarat utama untuk berkembang biak: <strong>suhu sesuai</strong> (paling cepat di 30℃〜40℃), <strong>air</strong> (<ruby>水分<rt>すいぶん</rt></ruby>), dan <strong>nutrisi</strong> (<ruby>栄養分<rt>えいようぶん</rt></ruby> / kotoran). Dengan menghilangkan ketiganya (suhu dingin ≤4℃, kering, bersih), pertumbuhan mikroba bisa ditekan.</div>",
+      "mondai_header": "",
+      "audio_url": null,
+      "audio_label": null,
+      "image_url": null
+    },
+    {
+      "id": "food3_t4",
+      "exam_format": "ssw-pengolahan-makanan",
+      "session": "Latihan Soal 3",
+      "section_id": "theory",
+      "question_order": 4,
+      "prompt": "<ruby>飲料製造業<rt>いんりょうせいぞうぎょう</rt></ruby>は<ruby>何<rt>なに</rt></ruby>を<ruby>製造<rt>せいぞう</rt></ruby>することですか。<strong><ruby>間違<rt>まちが</rt></ruby>っているもの</strong>を<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>びなさい。",
+      "options": [
+        "1. コーヒ。",
+        "2. <ruby>冷凍食品<rt>れいとうしょくひん</rt></ruby>。",
+        "3. ジュース。"
+      ],
+      "answer_idx": 1,
+      "explanation_html": "<div class=\"exp-row\">1. コーヒー（kopi）: Termasuk produk industri minuman (<ruby>飲料製造業<rt>いんりょうせいぞうぎょう</rt></ruby>).</div><div class=\"exp-row\">2. <ruby>冷凍食品<rt>れいとうしょくひん</rt></ruby>（makanan beku）: Bukan termasuk industri minuman, melainkan industri pengolahan makanan (<ruby>食料品製造業<rt>しょくりょうひんせいぞうぎょう</rt></ruby>). ✓</div><div class=\"exp-row\">3. ジュース（jus）: Termasuk produk industri minuman (<ruby>飲料製造業<rt>いんりょうせいぞうぎょう</rt></ruby>).</div><div class=\"exp-divider\"></div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Soal menanyakan pilihan yang <strong>salah</strong>. Industri manufaktur minuman (<ruby>飲料製造業<rt>いんりょうせいぞうぎょう</rt></ruby>) memproduksi minuman seperti kopi, teh, jus, dan air kemasan — bukan makanan beku (<ruby>冷凍食品<rt>れいとうしょくひん</rt></ruby>).</div>",
+      "mondai_header": "",
+      "audio_url": null,
+      "audio_label": null,
+      "image_url": null
+    },
+    {
+      "id": "food3_t5",
+      "exam_format": "ssw-pengolahan-makanan",
+      "session": "Latihan Soal 3",
+      "section_id": "theory",
+      "question_order": 5,
+      "prompt": "<ruby>作業場<rt>さぎょうじょう</rt></ruby>に<ruby>入<rt>はい</rt></ruby>る<ruby>前<rt>まえ</rt></ruby>に<ruby>行<rt>おこな</rt></ruby>う<ruby>流<rt>なが</rt></ruby>れとして、<strong><ruby>正<rt>ただ</rt></ruby>しいもの</strong>を<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>びなさい。",
+      "options": [
+        "1. <ruby>作業服<rt>さぎょうふく</rt></ruby>を<ruby>正<rt>ただ</rt></ruby>しく<ruby>着用<rt>ちゃくよう</rt></ruby>、<ruby>手洗<rt>てあら</rt></ruby>い、<ruby>粘着<rt>ねんちゃく</rt></ruby>ローラー、エアーシャワー",
+        "2. <ruby>手洗<rt>てあら</rt></ruby>い、<ruby>作業服<rt>さぎょうふく</rt></ruby>を<ruby>正<rt>ただ</rt></ruby>しく<ruby>着用<rt>ちゃくよう</rt></ruby>、<ruby>粘着<rt>ねんちゃく</rt></ruby>ローラー、エアーシャワー",
+        "3. <ruby>作業服<rt>さぎょうふく</rt></ruby>を<ruby>正<rt>ただ</rt></ruby>しく<ruby>着用<rt>ちゃくよう</rt></ruby>、<ruby>粘着<rt>ねんちゃく</rt></ruby>ローラー、エアーシャワー、<ruby>手洗<rt>てあら</rt></ruby>い"
+      ],
+      "answer_idx": 2,
+      "explanation_html": "<div class=\"exp-row\">1. Pakai seragam → cuci tangan → rol perekat → air shower: Urutan ini keliru karena tangan bisa kotor kembali saat memegang rol perekat.</div><div class=\"exp-row\">2. Cuci tangan → pakai seragam → rol perekat → air shower: Keliru karena tangan akan menyentuh pakaian, rambut, dan rol setelah dicuci.</div><div class=\"exp-row\">3. Pakai seragam dengan benar → rol perekat → air shower → cuci tangan. ✓</div><div class=\"exp-divider\"></div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Alur baku memasuki ruang produksi (<ruby>作業場<rt>さぎょうじょう</rt></ruby>) adalah membersihkan bagian luar terlebih dahulu sebelum mencuci tangan di tahap paling akhir: pakai seragam (<ruby>作業服着用<rt>さぎょうふくちゃくよう</rt></ruby>) → rol perekat (<ruby>粘着<rt>ねんちゃく</rt></ruby>ローラー) → <ruby>エアーシャワー<rt>えあーしゃわー</rt></ruby> → cuci tangan &amp; disinfeksi (<ruby>手洗<rt>てあら</rt></ruby>い).</div>",
+      "mondai_header": "",
+      "audio_url": null,
+      "audio_label": null,
+      "image_url": null
+    },
+    {
+      "id": "food3_t6",
+      "exam_format": "ssw-pengolahan-makanan",
+      "session": "Latihan Soal 3",
+      "section_id": "theory",
+      "question_order": 6,
+      "prompt": "<ruby>作業中<rt>さぎょうちゅう</rt></ruby>について、<strong><ruby>最<rt>もっと</rt></ruby>も<ruby>正<rt>ただ</rt></ruby>しいもの</strong>を<ruby>選<rt>えら</rt></ruby>びなさい。",
+      "options": [
+        "1. <ruby>加熱<rt>かねつ</rt></ruby>したものや<ruby>冷却<rt>れいきゃく</rt></ruby>したものを<ruby>長<rt>なが</rt></ruby>く<ruby>室温<rt>しつおん</rt></ruby>で<ruby>放置<rt>ほうち</rt></ruby>しても<ruby>大丈夫<rt>だいじょうぶ</rt></ruby>だ。",
+        "2. トイレに<ruby>行<rt>い</rt></ruby>った<ruby>後<rt>あと</rt></ruby>、<ruby>洗剤<rt>せんざい</rt></ruby>で<ruby>手洗<rt>てあら</rt></ruby>いします。<ruby>消毒液<rt>しょうどくえき</rt></ruby>しなくても<ruby>大丈夫<rt>だいじょうぶ</rt></ruby>だ。",
+        "3. ムダ<ruby>話<rt>ばなし</rt></ruby>をしない。<ruby>機械<rt>きかい</rt></ruby>や<ruby>製品<rt>せいひん</rt></ruby>の<ruby>異常<rt>いじょう</rt></ruby>が<ruby>見<rt>み</rt></ruby>つかった<ruby>時<rt>とき</rt></ruby>、<ruby>機械<rt>きかい</rt></ruby>/ラインを<ruby>止<rt>と</rt></ruby>めて、すぐに<ruby>責任者<rt>せきにんしゃ</rt></ruby>に<ruby>報告<rt>ほうこく</rt></ruby>する。"
+      ],
+      "answer_idx": 2,
+      "explanation_html": "<div class=\"exp-row\">1. Makanan panas/dingin dibiarkan lama di suhu ruang: Salah, karena membiarkan makanan di zona bahaya suhu membuat bakteri cepat berkembang biak.</div><div class=\"exp-row\">2. Setelah ke toilet cukup sabun tanpa disinfektan: Salah, karena setelah menggunakan toilet wajib mencuci tangan dengan sabun lalu memakai cairan disinfektan (<ruby>消毒液<rt>しょうどくえき</rt></ruby>).</div><div class=\"exp-row\">3. Tidak mengobrol sia-sia; bila menemukan kelainan pada mesin atau produk, hentikan mesin/lini lalu segera lapor ke penanggung jawab. ✓</div><div class=\"exp-divider\"></div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Mengobrol saat bekerja meningkatkan risiko percikan air liur (kontaminasi) dan kelalaian keselamatan. Jika ada kondisi abnormal (<ruby>異常<rt>いじょう</rt></ruby>), prinsip dasarnya adalah <strong>Stop (<ruby>止<rt>と</rt></ruby>める) → Panggil (<ruby>呼<rt>よ</rt></ruby>ぶ) → Tunggu (<ruby>待<rt>ま</rt></ruby>つ)</strong> dan segera melapor kepada atasan (<ruby>責任者<rt>せきにんしゃ</rt></ruby>).</div>",
+      "mondai_header": "",
+      "audio_url": null,
+      "audio_label": null,
+      "image_url": null
+    },
+    {
+      "id": "food3_t7",
+      "exam_format": "ssw-pengolahan-makanan",
+      "session": "Latihan Soal 3",
+      "section_id": "theory",
+      "question_order": 7,
+      "prompt": "5S<ruby>活動<rt>かつどう</rt></ruby>の<ruby>中<rt>なか</rt></ruby>の「<ruby>整頓<rt>せいとん</rt></ruby>」は、どのような<ruby>活動<rt>かつどう</rt></ruby>ですか。<strong><ruby>正<rt>ただ</rt></ruby>しいもの</strong>を<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>びなさい。",
+      "options": [
+        "1. <ruby>職場<rt>しょくば</rt></ruby>や<ruby>工場<rt>こうじょう</rt></ruby>などのゴミを<ruby>捨<rt>す</rt></ruby>てる。",
+        "2. <ruby>決<rt>き</rt></ruby>められたことを<ruby>常<rt>つね</rt></ruby>に<ruby>守<rt>まも</rt></ruby>って<ruby>実行<rt>じっこう</rt></ruby>する。",
+        "3. <ruby>作業道具<rt>さぎょうどうぐ</rt></ruby>や<ruby>材料<rt>ざいりょう</rt></ruby>の<ruby>置<rt>お</rt></ruby>き<ruby>場所<rt>ばしょ</rt></ruby>を<ruby>決<rt>き</rt></ruby>めておく。"
+      ],
+      "answer_idx": 2,
+      "explanation_html": "<div class=\"exp-row\">1. Membuang sampah di tempat kerja/pabrik: Ini merupakan bagian dari <ruby>整理<rt>せいり</rt></ruby> (Seiri / memilah &amp; membuang barang tak perlu) dan <ruby>清掃<rt>せいそう</rt></ruby> (Seiso / membersihkan).</div><div class=\"exp-row\">2. Selalu mematuhi dan menjalankan aturan yang ditetapkan: Ini adalah pengertian <ruby>躾<rt>しつけ</rt></ruby> (Shitsuke / pembiasaan disiplin).</div><div class=\"exp-row\">3. Menentukan tempat penyimpanan tetap untuk alat kerja dan bahan baku. ✓</div><div class=\"exp-divider\"></div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Dalam 5S: <ruby>整理<rt>せいり</rt></ruby> (Ringkas/buang yang tak perlu), <strong><ruby>整頓<rt>せいとん</rt></ruby> (Rapi/tentukan lokasi, jumlah, dan tata letak agar mudah diambil)</strong>, <ruby>清掃<rt>せいそう</rt></ruby> (Resik/bersihkan), <ruby>清潔<rt>せいけつ</rt></ruby> (Rawat/pertahankan kebersihan), dan <ruby>躾<rt>しつけ</rt></ruby> (Rajin/patuh aturan).</div>",
+      "mondai_header": "",
+      "audio_url": null,
+      "audio_label": null,
+      "image_url": null
+    },
+    {
+      "id": "food3_t8",
+      "exam_format": "ssw-pengolahan-makanan",
+      "session": "Latihan Soal 3",
+      "section_id": "theory",
+      "question_order": 8,
+      "prompt": "ノロウイルスによる<ruby>食中毒<rt>しょくちゅうどく</rt></ruby>の<ruby>主<rt>おも</rt></ruby>な<ruby>原因<rt>げんいん</rt></ruby>になる<ruby>食品<rt>しょくひん</rt></ruby>は<ruby>何<rt>なん</rt></ruby>ですか。<strong><ruby>正<rt>ただ</rt></ruby>しいもの</strong>を<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>びなさい。",
+      "options": [
+        "1. <ruby>卵<rt>たまご</rt></ruby>、<ruby>鶏肉<rt>とりにく</rt></ruby>",
+        "2. <ruby>米<rt>こめ</rt></ruby>、<ruby>麦<rt>むぎ</rt></ruby>、<ruby>豆<rt>まめ</rt></ruby>",
+        "3. <ruby>牡蠣<rt>かき</rt></ruby>などの<ruby>二枚貝<rt>にまいがい</rt></ruby>"
+      ],
+      "answer_idx": 2,
+      "explanation_html": "<div class=\"exp-row\">1. <ruby>卵<rt>たまご</rt></ruby>・<ruby>鶏肉<rt>とりにく</rt></ruby>（telur &amp; daging ayam）: Penyebab utama bakteri Salmonella (<ruby>サルモネラ属菌<rt>ぞくきん</rt></ruby>) dan Campylobacter.</div><div class=\"exp-row\">2. <ruby>米<rt>こめ</rt></ruby>・<ruby>麦<rt>むぎ</rt></ruby>・<ruby>豆<rt>まめ</rt></ruby>（beras, gandum, kacang）: Lebih identik dengan keracunan bakteri Bacillus cereus (<ruby>セレウス菌<rt>きん</rt></ruby>).</div><div class=\"exp-row\">3. <ruby>牡蠣<rt>かき</rt></ruby>などの<ruby>二枚貝<rt>にまいがい</rt></ruby>（tiram dan kerang bercangkang dua）. ✓</div><div class=\"exp-divider\"></div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Pasangan penyebab keracunan yang sering muncul di ujian: <strong>Norovirus → tiram/kerang bercangkang dua</strong>; Salmonella → telur &amp; ayam; Campylobacter → daging ayam; Bacillus cereus → nasi, mi, gandum.</div>",
+      "mondai_header": "",
+      "audio_url": null,
+      "audio_label": null,
+      "image_url": null
+    },
+    {
+      "id": "food3_t9",
+      "exam_format": "ssw-pengolahan-makanan",
+      "session": "Latihan Soal 3",
+      "section_id": "theory",
+      "question_order": 9,
+      "prompt": "<ruby>主<rt>おも</rt></ruby>な<ruby>原因<rt>げんいん</rt></ruby>になる<ruby>食品<rt>しょくひん</rt></ruby>は<ruby>食肉<rt>しょくにく</rt></ruby>（<ruby>鶏肉<rt>とりにく</rt></ruby>）で、<ruby>感染<rt>かんせん</rt></ruby>すると、<ruby>下痢<rt>げり</rt></ruby>、<ruby>腹痛<rt>ふくつう</rt></ruby>、<ruby>発熱<rt>はつねつ</rt></ruby>の<ruby>症状<rt>しょうじょう</rt></ruby>が<ruby>出<rt>で</rt></ruby>る<ruby>細菌<rt>さいきん</rt></ruby>はどれですか。<strong><ruby>正<rt>ただ</rt></ruby>しいもの</strong>を<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>びなさい。",
+      "options": [
+        "1. カンピロバクター<ruby>菌<rt>きん</rt></ruby>",
+        "2. <ruby>腸炎<rt>ちょうえん</rt></ruby>ビブリオ",
+        "3. ボツリヌス<ruby>菌<rt>きん</rt></ruby>"
+      ],
+      "answer_idx": 0,
+      "explanation_html": "<div class=\"exp-row\">1. カンピロバクター<ruby>菌<rt>きん</rt></ruby>（Campylobacter）: Bakteri yang banyak terdapat pada daging ayam mentah, menyebabkan diare, sakit perut, dan demam. ✓</div><div class=\"exp-row\">2. <ruby>腸炎<rt>ちょうえん</rt></ruby>ビブリオ（Vibrio parahaemolyticus）: Bakteri yang hidup di air laut dan umumnya ditemukan pada ikan/hasil laut mentah.</div><div class=\"exp-row\">3. ボツリヌス<ruby>菌<rt>きん</rt></ruby>（Clostridium botulinum）: Bakteri anaerob yang tumbuh pada makanan kaleng atau kemasan vakum tanpa oksigen.</div><div class=\"exp-divider\"></div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Campylobacter (<ruby>カンピロバクター<rt>かんぴろばくたー</rt></ruby>) dapat menginfeksi walaupun dalam jumlah bakteri sedikit. Pencegahan utamanya adalah memasak daging ayam hingga matang merata dan memisahkan talenan/pisau untuk daging mentah dan bahan siap makan.</div>",
+      "mondai_header": "",
+      "audio_url": null,
+      "audio_label": null,
+      "image_url": null
+    },
+    {
+      "id": "food3_t10",
+      "exam_format": "ssw-pengolahan-makanan",
+      "session": "Latihan Soal 3",
+      "section_id": "theory",
+      "question_order": 10,
+      "prompt": "<ruby>食品工場<rt>しょくひんこうじょう</rt></ruby>で<ruby>食中毒<rt>しょくちゅうどく</rt></ruby>を<ruby>予防<rt>よぼう</rt></ruby>するために<ruby>必要<rt>ひつよう</rt></ruby>なことは<ruby>何<rt>なん</rt></ruby>ですか。<strong><ruby>正<rt>ただ</rt></ruby>しいもの</strong>を<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>びなさい。",
+      "options": [
+        "1. <ruby>生<rt>なま</rt></ruby>の<ruby>牡蠣<rt>かき</rt></ruby>や<ruby>生肉<rt>なまにく</rt></ruby>は、<ruby>室温<rt>しつおん</rt></ruby>で<ruby>保管<rt>ほかん</rt></ruby>する。",
+        "2. <ruby>器具<rt>きぐ</rt></ruby>、<ruby>容器<rt>ようき</rt></ruby>、<ruby>装置<rt>そうち</rt></ruby>などは、<ruby>常<rt>つね</rt></ruby>に<ruby>清潔<rt>せいけつ</rt></ruby>にする。",
+        "3. <ruby>加熱<rt>かねつ</rt></ruby>した<ruby>食品<rt>しょくひん</rt></ruby>は、できるだけゆっくり<ruby>冷<rt>ひ</rt></ruby>やす。"
+      ],
+      "answer_idx": 1,
+      "explanation_html": "<div class=\"exp-row\">1. Tiram dan daging mentah disimpan di suhu ruang: Salah, wajib disimpan dingin (4℃ ke bawah) agar bakteri tidak berkembang.</div><div class=\"exp-row\">2. Perkakas, wadah, dan peralatan mesin harus selalu dijaga bersih. ✓</div><div class=\"exp-row\">3. Makanan panas didinginkan selambat mungkin: Salah, makanan yang sudah dipanaskan harus didinginkan dengan <strong>cepat</strong> melewati zona suhu berbahaya.</div><div class=\"exp-divider\"></div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Menjaga kebersihan peralatan (<ruby>器具<rt>きぐ</rt></ruby>・<ruby>容器<rt>ようき</rt></ruby>・<ruby>装置<rt>そうち</rt></ruby>) mencerminkan prinsip pertama pencegahan keracunan makanan: <strong>「つけない」</strong> (jangan sampai bakteri menempel/mencemari makanan).</div>",
+      "mondai_header": "",
+      "audio_url": null,
+      "audio_label": null,
+      "image_url": null
+    },
+    {
+      "id": "food3_t11",
+      "exam_format": "ssw-pengolahan-makanan",
+      "session": "Latihan Soal 3",
+      "section_id": "theory",
+      "question_order": 11,
+      "prompt": "<ruby>多<rt>おお</rt></ruby>くの<ruby>微生物<rt>びせいぶつ</rt></ruby>は<ruby>何度<rt>なんど</rt></ruby>で<ruby>急<rt>きゅう</rt></ruby>に<ruby>増<rt>ふ</rt></ruby>えますか。<strong><ruby>正<rt>ただ</rt></ruby>しいもの</strong>を<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>びなさい。",
+      "options": [
+        "1. 0℃〜10℃",
+        "2. 30℃〜40℃",
+        "3. 60℃〜70℃"
+      ],
+      "answer_idx": 1,
+      "explanation_html": "<div class=\"exp-row\">1. 0℃〜10℃: Suhu dingin, laju pertumbuhan bakteri sangat melambat.</div><div class=\"exp-row\">2. 30℃〜40℃: Suhu optimum di mana sebagian besar bakteri berkembang biak sangat cepat. ✓</div><div class=\"exp-row\">3. 60℃〜70℃: Suhu panas tinggi di mana banyak bakteri mulai berhenti tumbuh bahkan mati.</div><div class=\"exp-divider\"></div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Zona bahaya perkembangbiakan mikroorganisme secara umum berada di 10℃〜60℃, dan puncaknya (paling cepat berlipat ganda) berada di sekitar <strong>30℃〜40℃</strong>.</div>",
+      "mondai_header": "",
+      "audio_url": null,
+      "audio_label": null,
+      "image_url": null
+    },
+    {
+      "id": "food3_t12",
+      "exam_format": "ssw-pengolahan-makanan",
+      "session": "Latihan Soal 3",
+      "section_id": "theory",
+      "question_order": 12,
+      "prompt": "<ruby>多<rt>おお</rt></ruby>くの<ruby>微生物<rt>びせいぶつ</rt></ruby>を<ruby>殺<rt>ころ</rt></ruby>すためには、<ruby>何度<rt>なんど</rt></ruby>で<ruby>何秒<rt>なんびょう</rt></ruby>ぐらい<ruby>加熱<rt>かねつ</rt></ruby>しますか。<strong><ruby>正<rt>ただ</rt></ruby>しいもの</strong>を<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>びなさい。",
+      "options": [
+        "1. 45℃、90<ruby>秒間<rt>びょうかん</rt></ruby>",
+        "2. 55℃、70<ruby>秒間<rt>びょうかん</rt></ruby>",
+        "3. 75℃、60<ruby>秒間<rt>びょうかん</rt></ruby>"
+      ],
+      "answer_idx": 2,
+      "explanation_html": "<div class=\"exp-row\">1. 45℃, 90 detik: Suhu terlalu rendah, bakteri justru masih bisa bertahan dan berkembang.</div><div class=\"exp-row\">2. 55℃, 70 detik: Belum cukup tinggi untuk membunuh sebagian besar bakteri patogen.</div><div class=\"exp-row\">3. 75℃, 60 detik (1 menit). ✓</div><div class=\"exp-divider\"></div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Standar pemanasan baku untuk membunuh sebagian besar mikroorganisme patogen adalah suhu pusat (<ruby>中心温度<rt>ちゅうしんおんど</rt></ruby>) <strong>75℃ selama minimal 1 menit (60 detik)</strong>. Khusus Norovirus pada kerang, standarnya lebih tinggi yaitu 85℃〜90℃ selama 90 detik.</div>",
+      "mondai_header": "",
+      "audio_url": null,
+      "audio_label": null,
+      "image_url": null
+    },
+    {
+      "id": "food3_t13",
+      "exam_format": "ssw-pengolahan-makanan",
+      "session": "Latihan Soal 3",
+      "section_id": "theory",
+      "question_order": 13,
+      "prompt": "<ruby>微生物<rt>びせいぶつ</rt></ruby>を<ruby>殺<rt>ころ</rt></ruby>すために<ruby>食品<rt>しょくひん</rt></ruby>を<ruby>加熱<rt>かねつ</rt></ruby>するときに、<ruby>食品<rt>しょくひん</rt></ruby>のどこの<ruby>温度<rt>おんど</rt></ruby>を<ruby>測<rt>はか</rt></ruby>りますか。<strong><ruby>正<rt>ただ</rt></ruby>しいもの</strong>を<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>びなさい。",
+      "options": [
+        "1. <ruby>食品<rt>しょくひん</rt></ruby>の<ruby>表面<rt>ひょうめん</rt></ruby>の<ruby>温度<rt>おんど</rt></ruby>",
+        "2. <ruby>食品<rt>しょくひん</rt></ruby>の<ruby>中心<rt>ちゅうしん</rt></ruby>の<ruby>温度<rt>おんど</rt></ruby>",
+        "3. <ruby>食品<rt>しょくひん</rt></ruby>の<ruby>表面<rt>ひょうめん</rt></ruby>の<ruby>温度<rt>おんど</rt></ruby>と<ruby>中心<rt>ちゅうしん</rt></ruby>の<ruby>温度<rt>おんど</rt></ruby>の<ruby>平均値<rt>へいきんち</rt></ruby>"
+      ],
+      "answer_idx": 1,
+      "explanation_html": "<div class=\"exp-row\">1. Suhu permukaan makanan: Tidak cukup, karena panas belum tentu sudah menembus bagian dalam makanan.</div><div class=\"exp-row\">2. Suhu bagian tengah (inti) makanan (<ruby>中心温度<rt>ちゅうしんおんど</rt></ruby>). ✓</div><div class=\"exp-row\">3. Nilai rata-rata suhu permukaan dan tengah: Bukan standar pengukuran CCP pemanasan karena nilai rata-rata bisa menutupi bagian inti yang masih mentah.</div><div class=\"exp-divider\"></div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Bagian tengah makanan (<ruby>中心部<rt>ちゅうしんぶ</rt></ruby>) adalah bagian yang paling lambat panas. Jika suhu inti sudah mencapai standar (mis. 75℃ selama 60 detik), seluruh bagian makanan dipastikan sudah terpanaskan dengan aman.</div>",
+      "mondai_header": "",
+      "audio_url": null,
+      "audio_label": null,
+      "image_url": null
+    },
+    {
+      "id": "food3_t14",
+      "exam_format": "ssw-pengolahan-makanan",
+      "session": "Latihan Soal 3",
+      "section_id": "theory",
+      "question_order": 14,
+      "prompt": "<ruby>冷却方法<rt>れいきゃくほうほう</rt></ruby>ついて<strong><ruby>間違<rt>まちが</rt></ruby>っているもの</strong>を<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>びなさい。",
+      "options": [
+        "1. <ruby>風冷<rt>ふうれい</rt></ruby>。",
+        "2. <ruby>冷蔵庫<rt>れいぞうこ</rt></ruby>。",
+        "3. <ruby>水冷<rt>すいれい</rt></ruby>。"
+      ],
+      "answer_idx": 1,
+      "explanation_html": "<div class=\"exp-row\">1. <ruby>風冷<rt>ふうれい</rt></ruby>（pendinginan dengan aliran udara dingin）: Metode pendinginan cepat standar di pabrik pangan.</div><div class=\"exp-row\">2. <ruby>冷蔵庫<rt>れいぞうこ</rt></ruby>（kulkas biasa）: Bukan metode pendinginan cepat untuk makanan panas, karena menaikkan suhu dalam kulkas dan merusak bahan lain. ✓</div><div class=\"exp-row\">3. <ruby>水冷<rt>すいれい</rt></ruby>（pendinginan dengan air dingin/es）: Metode pendinginan cepat standar di pabrik pangan.</div><div class=\"exp-divider\"></div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Soal menanyakan pilihan yang <strong>salah</strong>. Dalam standar industri pangan SSW, metode pendinginan cepat meliputi <strong><ruby>風冷<rt>ふうれい</rt></ruby></strong> (udara dingin), <strong><ruby>水冷<rt>すいれい</rt></ruby></strong> (air dingin), dan <strong><ruby>真空冷却<rt>しんくうれいきゃく</rt></ruby></strong> (vakum) — makanan panas tidak boleh langsung dimasukkan ke dalam kulkas penyimpanan.</div>",
+      "mondai_header": "",
+      "audio_url": null,
+      "audio_label": null,
+      "image_url": null
+    },
+    {
+      "id": "food3_t15",
+      "exam_format": "ssw-pengolahan-makanan",
+      "session": "Latihan Soal 3",
+      "section_id": "theory",
+      "question_order": 15,
+      "prompt": "<ruby>管理基準<rt>かんりきじゅん</rt></ruby>から<ruby>逸脱<rt>いつだつ</rt></ruby>した<ruby>場合<rt>ばあい</rt></ruby>、<ruby>改善措置<rt>かいぜんそち</rt></ruby>のため、なにをしなければなりませんか。<strong><ruby>間違<rt>まちが</rt></ruby>っているもの</strong>を<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>びなさい。",
+      "options": [
+        "1. <ruby>食品<rt>しょくひん</rt></ruby>の<ruby>中<rt>なか</rt></ruby>に<ruby>危害要因<rt>きがいよういん</rt></ruby>が<ruby>残<rt>のこ</rt></ruby>らないようにしなければなりません。",
+        "2. <ruby>改善措置<rt>かいぜんそち</rt></ruby>をおこなうまでに、<ruby>作<rt>つく</rt></ruby>った<ruby>食品<rt>しょくひん</rt></ruby>を<ruby>捨<rt>す</rt></ruby>てるか<ruby>作<rt>つく</rt></ruby>り<ruby>直<rt>なお</rt></ruby>すかを<ruby>決<rt>き</rt></ruby>めなくてもいい。",
+        "3. <ruby>改善措置<rt>かいぜんそち</rt></ruby>をおこなうときは、<ruby>必<rt>かなら</rt></ruby>ず<ruby>責任者<rt>せきにんしゃ</rt></ruby>の<ruby>指示<rt>しじ</rt></ruby>に<ruby>従<rt>したが</rt></ruby>ってください。"
+      ],
+      "answer_idx": 1,
+      "explanation_html": "<div class=\"exp-row\">1. Memastikan tidak ada faktor bahaya yang tersisa di dalam produk pangan: Tindakan yang benar.</div><div class=\"exp-row\">2. Sebelum melakukan tindakan perbaikan, tidak perlu memutuskan apakah produk yang terlanjur dibuat akan dibuang atau dibuat ulang: Salah! Penanganan produk terdampak <strong>wajib</strong> diputuskan. ✓</div><div class=\"exp-row\">3. Saat menjalankan tindakan perbaikan, wajib mengikuti instruksi penanggung jawab: Tindakan yang benar.</div><div class=\"exp-divider\"></div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Soal menanyakan pilihan yang <strong>salah</strong>. Bila proses menyimpang dari batas kritis (<ruby>管理基準からの逸脱<rt>かんりきじゅんからのいつだつ</rt></ruby>), produk yang dibuat selama masa penyimpangan tidak boleh langsung dikirim — wajib dipisahkan dan diputuskan untuk diolah ulang (<ruby>再加熱<rt>さいかねつ</rt></ruby>等) atau dibuang (<ruby>廃棄<rt>はいき</rt></ruby>) sesuai arahan atasan.</div>",
+      "mondai_header": "",
+      "audio_url": null,
+      "audio_label": null,
+      "image_url": null
+    },
+    {
+      "id": "food3_t16",
+      "exam_format": "ssw-pengolahan-makanan",
+      "session": "Latihan Soal 3",
+      "section_id": "theory",
+      "question_order": 16,
+      "prompt": "<ruby>微生物<rt>びせいぶつ</rt></ruby>の<ruby>増殖<rt>ぞうしょく</rt></ruby>させないための<ruby>方法<rt>ほうほう</rt></ruby>について<strong><ruby>正<rt>ただ</rt></ruby>しいもの</strong>を<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>びなさい。",
+      "options": [
+        "1. <ruby>冷蔵庫<rt>れいぞうこ</rt></ruby>から<ruby>取<rt>と</rt></ruby>り<ruby>出<rt>だ</rt></ruby>した<ruby>食品<rt>しょくひん</rt></ruby>は<ruby>常温<rt>じょうおん</rt></ruby>で<ruby>長<rt>なが</rt></ruby>く<ruby>放置<rt>ほうち</rt></ruby>する。",
+        "2. <ruby>加熱<rt>かねつ</rt></ruby>したものを<ruby>室温<rt>しつおん</rt></ruby>で<ruby>温度<rt>おんど</rt></ruby>をゆっくりさげる。",
+        "3. <ruby>世代交代時間<rt>せだいこうたいじかん</rt></ruby>があるので、<ruby>時間<rt>じかん</rt></ruby>もコントロールするのが<ruby>必要<rt>ひつよう</rt></ruby>である。"
+      ],
+      "answer_idx": 2,
+      "explanation_html": "<div class=\"exp-row\">1. Membiarkan makanan dari kulkas terlalu lama di suhu ruang: Salah, membuat suhu naik ke zona bahaya sehingga bakteri cepat berkembang.</div><div class=\"exp-row\">2. Mendinginkan makanan panas secara perlahan di suhu ruang: Salah, makanan panas harus didinginkan dengan cepat.</div><div class=\"exp-row\">3. Karena bakteri memiliki waktu generasi (waktu untuk membelah diri), pengendalian <strong>waktu</strong> juga sangat diperlukan. ✓</div><div class=\"exp-divider\"></div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\"><ruby>世代交代時間<rt>せだいこうたいじかん</rt></ruby> (generation time) adalah waktu yang dibutuhkan bakteri untuk membelah diri menjadi dua. Semakin lama makanan berada di suhu ruang, semakin berlipat ganda jumlah bakterinya — karena itu kontrol suhu dan waktu selalu berjalan beriringan.</div>",
+      "mondai_header": "",
+      "audio_url": null,
+      "audio_label": null,
+      "image_url": null
+    },
+    {
+      "id": "food3_t17",
+      "exam_format": "ssw-pengolahan-makanan",
+      "session": "Latihan Soal 3",
+      "section_id": "theory",
+      "question_order": 17,
+      "prompt": "<ruby>作業着<rt>さぎょうぎ</rt></ruby>について、<strong><ruby>間違<rt>まちが</rt></ruby>っているもの</strong>を<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>びなさい。",
+      "options": [
+        "1. <ruby>作業着<rt>さぎょうぎ</rt></ruby>は、いつも<ruby>清潔<rt>せいけつ</rt></ruby>なものを<ruby>着<rt>き</rt></ruby>なければならない。",
+        "2. <ruby>清潔<rt>せいけつ</rt></ruby>な<ruby>服<rt>ふく</rt></ruby>なら、なにを<ruby>着<rt>き</rt></ruby>ても<ruby>良<rt>い</rt></ruby>い。",
+        "3. <ruby>作業着<rt>さぎょうぎ</rt></ruby>は、<ruby>決<rt>き</rt></ruby>められた<ruby>着<rt>き</rt></ruby>かたをしなければならない。"
+      ],
+      "answer_idx": 1,
+      "explanation_html": "<div class=\"exp-row\">1. Seragam kerja harus selalu dalam keadaan bersih: Benar.</div><div class=\"exp-row\">2. Asal pakaiannya bersih, boleh memakai pakaian apa saja: Salah! Di pabrik pangan wajib memakai seragam khusus yang ditentukan perusahaan. ✓</div><div class=\"exp-row\">3. Seragam kerja harus dikenakan sesuai aturan yang ditetapkan: Benar (mis. menutup rambut, kancing terkunci, tanpa saku luar).</div><div class=\"exp-divider\"></div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Soal menanyakan pilihan yang <strong>salah</strong>. Meskipun bersih, pakaian biasa dari rumah memiliki risiko kancing lepas, serat kain rontok, atau membawa kuman dari luar ke dalam ruang produksi.</div>",
+      "mondai_header": "",
+      "audio_url": null,
+      "audio_label": null,
+      "image_url": null
+    },
+    {
+      "id": "food3_t18",
+      "exam_format": "ssw-pengolahan-makanan",
+      "session": "Latihan Soal 3",
+      "section_id": "theory",
+      "question_order": 18,
+      "prompt": "<ruby>細菌<rt>さいきん</rt></ruby>が<ruby>原因<rt>げんいん</rt></ruby>の<ruby>食中毒<rt>しょくちゅうどく</rt></ruby>を<ruby>発生<rt>はっせい</rt></ruby>させないために<ruby>食中毒予防<rt>しょくちゅうどくよぼう</rt></ruby>がいくつありますか。",
+      "options": [
+        "1. 4<ruby>原則<rt>げんそく</rt></ruby>。",
+        "2. 3<ruby>原則<rt>げんそく</rt></ruby>。",
+        "3. 7<ruby>原則<rt>げんそく</rt></ruby>。"
+      ],
+      "answer_idx": 1,
+      "explanation_html": "<div class=\"exp-row\">1. 4<ruby>原則<rt>げんそく</rt></ruby>（4 prinsip）: Prinsip 4 (持ち込まない) ditambahkan khusus untuk pencegahan <strong>virus</strong> seperti Norovirus.</div><div class=\"exp-row\">2. 3<ruby>原則<rt>げんそく</rt></ruby>（3 prinsip）: Prinsip pencegahan keracunan makanan akibat bakteri: つけない・増やさない・やっつける. ✓</div><div class=\"exp-row\">3. 7<ruby>原則<rt>げんそく</rt></ruby>（7 prinsip）: Mengacu pada 7 prinsip sistem manajemen HACCP, bukan prinsip pencegahan bakteri.</div><div class=\"exp-divider\"></div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Untuk keracunan akibat <strong>bakteri</strong> (<ruby>細菌<rt>さいきん</rt></ruby>) ada <strong>3 prinsip</strong>: つけない (jangan menempel), <ruby>増<rt>ふ</rt></ruby>やさない (jangan memperbanyak), dan やっつける (bunuh/basmi). Sedangkan untuk <strong>virus</strong> (<ruby>ウイルス<rt>ういるす</rt></ruby>) ada 4 prinsip (ditambah <ruby>持<rt>も</rt></ruby>ち<ruby>込<rt>こ</rt></ruby>まない dan <ruby>広<rt>ひろ</rt></ruby>げない).</div>",
+      "mondai_header": "",
+      "audio_url": null,
+      "audio_label": null,
+      "image_url": null
+    },
+    {
+      "id": "food3_t19",
+      "exam_format": "ssw-pengolahan-makanan",
+      "session": "Latihan Soal 3",
+      "section_id": "theory",
+      "question_order": 19,
+      "prompt": "<ruby>手袋<rt>てぶくろ</rt></ruby>をつける<ruby>理由<rt>りゆう</rt></ruby>として、<strong><ruby>正<rt>ただ</rt></ruby>しいもの</strong>を<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>びなさい。",
+      "options": [
+        "1. <ruby>手<rt>て</rt></ruby>の<ruby>表面<rt>ひょうめん</rt></ruby>にいる<ruby>微生物<rt>びせいぶつ</rt></ruby>が、<ruby>食品<rt>しょくひん</rt></ruby>につかないようにするため。",
+        "2. <ruby>手<rt>て</rt></ruby>が<ruby>汚<rt>よご</rt></ruby>れないようにするため。",
+        "3. <ruby>手<rt>て</rt></ruby>が<ruby>冷<rt>つめ</rt></ruby>たくならないようにするため。"
+      ],
+      "answer_idx": 0,
+      "explanation_html": "<div class=\"exp-row\">1. Mencegah mikroorganisme di permukaan tangan menempel pada makanan. ✓</div><div class=\"exp-row\">2. Agar tangan tidak kotor: Bukan tujuan utama penggunaan sarung tangan sanitasi pangan.</div><div class=\"exp-row\">3. Agar tangan tidak kedinginan: Itu fungsi sarung tangan insulasi thermal, bukan aturan higienitas dasar.</div><div class=\"exp-divider\"></div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Sarung tangan dipakai untuk mencegah bakteri (terutama <ruby>黄色<rt>おうしょく</rt></ruby>ブドウ<ruby>球菌<rt>きゅうきん</rt></ruby>) pada kulit atau luka di tangan mencemari makanan. Namun tangan tetap wajib dicuci bersih sebelum memakai sarung tangan, dan sarung tangan harus diganti secara berkala.</div>",
+      "mondai_header": "",
+      "audio_url": null,
+      "audio_label": null,
+      "image_url": null
+    },
+    {
+      "id": "food3_t21",
+      "exam_format": "ssw-pengolahan-makanan",
+      "session": "Latihan Soal 3",
+      "section_id": "theory",
+      "question_order": 20,
+      "prompt": "<ruby>作業中<rt>さぎょうちゅう</rt></ruby>の<ruby>行動<rt>こうどう</rt></ruby>について、<strong><ruby>間違<rt>まちが</rt></ruby>っているもの</strong>を<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>びなさい。",
+      "options": [
+        "1. <ruby>危険<rt>きけん</rt></ruby>な<ruby>作業<rt>さぎょう</rt></ruby>をしている<ruby>人<rt>ひと</rt></ruby>を<ruby>見<rt>み</rt></ruby>たら、<ruby>声<rt>こえ</rt></ruby>をかける。",
+        "2. <ruby>危険<rt>きけん</rt></ruby>な<ruby>場所<rt>ばしょ</rt></ruby>を<ruby>見<rt>み</rt></ruby>つけたら、<ruby>責任者<rt>せきにんしゃ</rt></ruby>にすぐに<ruby>報告<rt>ほうこく</rt></ruby>する。",
+        "3. <ruby>作業場<rt>さぎょうじょう</rt></ruby>を<ruby>離<rt>はな</rt></ruby>れる<ruby>時間<rt>じかん</rt></ruby>が<ruby>短<rt>みじか</rt></ruby>いときは、<ruby>黙<rt>だま</rt></ruby>って<ruby>離<rt>はな</rt></ruby>れてもいい。"
+      ],
+      "answer_idx": 2,
+      "explanation_html": "<div class=\"exp-row\">1. Menegur/mengingatkan rekan yang melakukan tindakan berbahaya: Benar, bagian dari kepedulian keselamatan bersama.</div><div class=\"exp-row\">2. Segera melapor kepada penanggung jawab bila menemukan area berbahaya: Benar.</div><div class=\"exp-row\">3. Bila meninggalkan area kerja hanya sebentar, boleh pergi diam-diam tanpa izin: Salah! Meninggalkan pos kerja tanpa memberitahu dapat memicu kecelakaan lini produksi atau kelainan produk. ✓</div><div class=\"exp-divider\"></div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Soal menanyakan pilihan yang <strong>salah</strong>. Meski hanya sebentar (misalnya ke toilet), pekerja wajib memberi tahu rekan atau penanggung jawab (<ruby>責任者<rt>せきにんしゃ</rt></ruby>) sebelum meninggalkan pos kerja.</div>",
+      "mondai_header": "",
+      "audio_url": null,
+      "audio_label": null,
+      "image_url": null
+    },
+    {
+      "id": "food3_t22",
+      "exam_format": "ssw-pengolahan-makanan",
+      "session": "Latihan Soal 3",
+      "section_id": "theory",
+      "question_order": 21,
+      "prompt": "<ruby>労働安全<rt>ろうどうあんぜん</rt></ruby>について、<strong><ruby>正<rt>ただ</rt></ruby>しいもの</strong>を<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>びなさい。",
+      "options": [
+        "1. <ruby>製品<rt>せいひん</rt></ruby>を<ruby>食<rt>た</rt></ruby>べた<ruby>人<rt>ひと</rt></ruby>の<ruby>健康<rt>けんこう</rt></ruby>を<ruby>守<rt>まも</rt></ruby>ることです。",
+        "2. <ruby>作業者<rt>さぎょうしゃ</rt></ruby>の<ruby>安全<rt>あんぜん</rt></ruby>と<ruby>健康<rt>けんこう</rt></ruby>を<ruby>守<rt>まも</rt></ruby>ることです。",
+        "3. <ruby>作業者<rt>さぎょうしゃ</rt></ruby>の<ruby>安全<rt>あんぜん</rt></ruby>を<ruby>守<rt>まも</rt></ruby>ることです。"
+      ],
+      "answer_idx": 1,
+      "explanation_html": "<div class=\"exp-row\">1. Melindungi kesehatan konsumen yang memakan produk: Ini adalah definisi <strong>sanitasi pangan (<ruby>食品衛生<rt>しょくひんえいせい</rt></ruby>)</strong>, bukan keselamatan kerja.</div><div class=\"exp-row\">2. Melindungi <strong>keselamatan dan kesehatan</strong> pekerja (<ruby>作業者<rt>さぎょうしゃ</rt></ruby>). ✓</div><div class=\"exp-row\">3. Hanya melindungi keselamatan pekerja: Kurang lengkap karena aspek kesehatan pekerja (seperti pencegahan heatstroke dan cedera pinggang) juga tercakup.</div><div class=\"exp-divider\"></div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Bedakan dengan jelas: <ruby>食品衛生<rt>しょくひんえいせい</rt></ruby> melindungi kesehatan <strong>konsumen</strong>, sedangkan <ruby>労働安全<rt>ろうどうあんぜん</rt></ruby> (<ruby>安全衛生<rt>あんぜんえいせい</rt></ruby>) melindungi <strong>keselamatan dan kesehatan pekerja</strong> di tempat kerja.</div>",
+      "mondai_header": "",
+      "audio_url": null,
+      "audio_label": null,
+      "image_url": null
+    },
+    {
+      "id": "food3_t23",
+      "exam_format": "ssw-pengolahan-makanan",
+      "session": "Latihan Soal 3",
+      "section_id": "theory",
+      "question_order": 22,
+      "prompt": "<ruby>危害要因分析<rt>きがいよういんぶんせき</rt></ruby>について、<strong><ruby>間違<rt>まちが</rt></ruby>っているもの</strong>を<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>びなさい。",
+      "options": [
+        "1. <ruby>危害<rt>きがい</rt></ruby>の<ruby>要因<rt>よういん</rt></ruby>を、<ruby>全部書<rt>ぜんぶか</rt></ruby>いて、はっきりわかるようにする。",
+        "2. <ruby>危害要因分析<rt>きがいよういんぶんせき</rt></ruby>をするだけで、<ruby>必<rt>かなら</rt></ruby>ず<ruby>危害<rt>きがい</rt></ruby>が<ruby>起<rt>お</rt></ruby>きない。",
+        "3. <ruby>危害要因分析<rt>きがいよういんぶんせき</rt></ruby>をするときは、<ruby>今<rt>いま</rt></ruby>までの<ruby>検査記録<rt>けんさきろく</rt></ruby>や<ruby>関連<rt>かんれん</rt></ruby>のある<ruby>本<rt>ほん</rt></ruby>なども<ruby>見<rt>み</rt></ruby>ている。"
+      ],
+      "answer_idx": 1,
+      "explanation_html": "<div class=\"exp-row\">1. Menuliskan semua potensi faktor bahaya agar jelas: Benar, langkah dasar Hazard Analysis.</div><div class=\"exp-row\">2. Hanya dengan melakukan analisis bahaya saja, bahaya pasti tidak akan pernah terjadi: Salah! Analisis harus dilanjutkan dengan pengendalian nyata (CCP, monitoring, dan tindakan perbaikan). ✓</div><div class=\"exp-row\">3. Saat menganalisis bahaya, kita juga merujuk pada catatan pemeriksaan terdahulu dan literatur terkait: Benar.</div><div class=\"exp-divider\"></div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Soal menanyakan pilihan yang <strong>salah</strong>. Dalam HACCP, <ruby>危害要因分析<rt>きがいよういんぶんせき</rt></ruby> (Prinsip 1) hanyalah tahap identifikasi bahaya; keamanan pangan baru terjamin bila langkah pencegahan, pemantauan (<ruby>モニタリング<rt>もにたりんぐ</rt></ruby>), dan verifikasi dijalankan secara konsisten.</div>",
+      "mondai_header": "",
+      "audio_url": null,
+      "audio_label": null,
+      "image_url": null
+    },
+    {
+      "id": "food3_t24",
+      "exam_format": "ssw-pengolahan-makanan",
+      "session": "Latihan Soal 3",
+      "section_id": "theory",
+      "question_order": 23,
+      "prompt": "アレルギー<ruby>食品<rt>しょくひん</rt></ruby>がほかの<ruby>食品<rt>しょくひん</rt></ruby>に<ruby>混<rt>ま</rt></ruby>ざってしまうことを「<ruby>交差汚染<rt>こうさおせん</rt></ruby>」といいます。「<ruby>交差汚染<rt>こうさおせん</rt></ruby>」を<ruby>防<rt>ふせ</rt></ruby>ぐために、<ruby>何<rt>なに</rt></ruby>をしますか。<strong><ruby>間違<rt>まちが</rt></ruby>っているもの</strong>を<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>びなさい。",
+      "options": [
+        "1. <ruby>特定原材料<rt>とくていげんざいりょう</rt></ruby>を<ruby>含<rt>ふく</rt></ruby>む<ruby>製品<rt>せいひん</rt></ruby>は、<ruby>一日<rt>いちにち</rt></ruby>の<ruby>作業<rt>さぎょう</rt></ruby>の<ruby>最初<rt>さいしょ</rt></ruby>に<ruby>製造<rt>せいぞう</rt></ruby>する。",
+        "2. アレルギー<ruby>食品<rt>しょくひん</rt></ruby>を<ruby>含<rt>ふく</rt></ruby>む<ruby>原材料<rt>げんざいりょう</rt></ruby>と、<ruby>含<rt>ふく</rt></ruby>まない<ruby>原材料<rt>げんざいりょう</rt></ruby>を、<ruby>別々<rt>べつべつ</rt></ruby>に<ruby>保管<rt>ほかん</rt></ruby>する。",
+        "3. アレルギー<ruby>食品<rt>しょくひん</rt></ruby>を<ruby>含<rt>ふく</rt></ruby>む<ruby>原材料<rt>げんざいりょう</rt></ruby>と<ruby>含<rt>ふく</rt></ruby>まない<ruby>原材料<rt>げんざいりょう</rt></ruby>を<ruby>同<rt>おな</rt></ruby>じラインで<ruby>製造<rt>せいぞう</rt></ruby>する<ruby>場合<rt>ばあい</rt></ruby>、<ruby>徹底的<rt>てっていてき</rt></ruby>に<ruby>洗浄<rt>せんじょう</rt></ruby>する。"
+      ],
+      "answer_idx": 0,
+      "explanation_html": "<div class=\"exp-row\">1. Produk yang mengandung alergen dibuat di awal hari: Salah! Seharusnya produk beralergen dibuat paling <strong>akhir</strong> (<ruby>最後<rt>さいご</rt></ruby>) setelah produk tanpa alergen selesai. ✓</div><div class=\"exp-row\">2. Menyimpan bahan baku yang mengandung alergen dan yang tidak secara terpisah: Benar.</div><div class=\"exp-row\">3. Bila menggunakan lini produksi yang sama, lakukan pencucian menyeluruh: Benar.</div><div class=\"exp-divider\"></div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Soal menanyakan pilihan yang <strong>salah</strong>. Untuk mencegah kontaminasi silang alergen (<ruby>交差汚染<rt>こうさおせん</rt></ruby>), urutan produksi harus: produk <strong>tanpa alergen</strong> dulu → lalu produk <strong>dengan alergen</strong> di bagian akhir hari, diikuti pembersihan total.</div>",
+      "mondai_header": "",
+      "audio_url": null,
+      "audio_label": null,
+      "image_url": null
+    },
+    {
+      "id": "food3_t25",
+      "exam_format": "ssw-pengolahan-makanan",
+      "session": "Latihan Soal 3",
+      "section_id": "theory",
+      "question_order": 24,
+      "prompt": "HACCPの「7つ<ruby>原則<rt>げんそく</rt></ruby>」には、どんな<ruby>項目<rt>こうもく</rt></ruby>がありますか。<strong><ruby>間違<rt>まちが</rt></ruby>っているもの</strong>を<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>びなさい。",
+      "options": [
+        "1. <ruby>検証方法<rt>けんしょうほうほう</rt></ruby>の<ruby>設定<rt>せってい</rt></ruby>",
+        "2. <ruby>施設基準<rt>しせつきじゅん</rt></ruby>の<ruby>設定<rt>せってい</rt></ruby>",
+        "3. モニタリング<ruby>方法<rt>ほうほう</rt></ruby>の<ruby>設定<rt>せってい</rt></ruby>"
+      ],
+      "answer_idx": 1,
+      "explanation_html": "<div class=\"exp-row\">1. <ruby>検証方法<rt>けんしょうほうほう</rt></ruby>の<ruby>設定<rt>せってい</rt></ruby>（penetapan metode verifikasi）: Termasuk Prinsip ke-6 HACCP.</div><div class=\"exp-row\">2. <ruby>施設基準<rt>しせつきじゅん</rt></ruby>の<ruby>設定<rt>せってい</rt></ruby>（penetapan standar fasilitas）: Bukan bagian dari 7 prinsip HACCP, melainkan standar perizinan/sanitasi umum. ✓</div><div class=\"exp-row\">3. モニタリング<ruby>方法<rt>ほうほう</rt></ruby>の<ruby>設定<rt>せってい</rt></ruby>（penetapan metode monitoring）: Termasuk Prinsip ke-4 HACCP.</div><div class=\"exp-divider\"></div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Soal menanyakan yang <strong>bukan</strong> termasuk 7 Prinsip HACCP. Ketujuh prinsip HACCP adalah: (1) Analisis bahaya, (2) Penetapan CCP, (3) Penetapan batas kritis, (4) Monitoring, (5) Tindakan perbaikan, (6) Verifikasi (<ruby>検証<rt>けんしょう</rt></ruby>), dan (7) Pencatatan/dokumentasi (<ruby>記録<rt>きろく</rt></ruby>).</div>",
+      "mondai_header": "",
+      "audio_url": null,
+      "audio_label": null,
+      "image_url": null
+    },
+    {
+      "id": "food3_t26",
+      "exam_format": "ssw-pengolahan-makanan",
+      "session": "Latihan Soal 3",
+      "section_id": "theory",
+      "question_order": 25,
+      "prompt": "<ruby>異物<rt>いぶつ</rt></ruby>の<ruby>中<rt>なか</rt></ruby>で<strong><ruby>正<rt>ただ</rt></ruby>しいもの</strong>を<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>びなさい。",
+      "options": [
+        "1. ヒスタミン",
+        "2. <ruby>芽胞<rt>がほう</rt></ruby>",
+        "3. <ruby>虫<rt>むし</rt></ruby>、<ruby>髪<rt>かみ</rt></ruby>の<ruby>毛<rt>け</rt></ruby>"
+      ],
+      "answer_idx": 2,
+      "explanation_html": "<div class=\"exp-row\">1. ヒスタミン（histamin）: Zat kimia penyebab alergi/keracunan pada ikan; tergolong <strong>bahaya kimiawi (<ruby>化学的危害要因<rt>かがくてききがいよういん</rt></ruby>)</strong>.</div><div class=\"exp-row\">2. <ruby>芽胞<rt>がほう</rt></ruby>（spora bakteri）: Bentuk pertahanan bakteri tahan panas; tergolong <strong>bahaya biologis (<ruby>生物的危害要因<rt>せいぶつてききがいよういん</rt></ruby>)</strong>.</div><div class=\"exp-row\">3. <ruby>虫<rt>むし</rt></ruby>、<ruby>髪<rt>かみ</rt></ruby>の<ruby>毛<rt>け</rt></ruby>（serangga, rambut）: Benda asing yang tergolong <ruby>異物<rt>いぶつ</rt></ruby> (<ruby>物理的危害要因<rt>ぶつりてききがいよういん</rt></ruby>). ✓</div><div class=\"exp-divider\"></div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Serangga (<ruby>虫<rt>むし</rt></ruby>) dan rambut (<ruby>髪<rt>かみ</rt></ruby>の<ruby>毛<rt>け</rt></ruby>) adalah contoh nyata benda asing (<ruby>異物<rt>いぶつ</rt></ruby>) yang sering mencemari produk pangan (disebut <ruby>軟質異物<rt>なんしついぶつ</rt></ruby> / benda asing lunak). Keduanya tidak boleh tercampur ke dalam makanan.</div>",
+      "mondai_header": "",
+      "audio_url": null,
+      "audio_label": null,
+      "image_url": null
+    },
+    {
+      "id": "food3_t27",
+      "exam_format": "ssw-pengolahan-makanan",
+      "session": "Latihan Soal 3",
+      "section_id": "theory",
+      "question_order": 26,
+      "prompt": "<ruby>食品製造工場<rt>しょくひんせいぞうこうじょう</rt></ruby>で<ruby>起<rt>お</rt></ruby>きる<ruby>労働災害<rt>ろうどうさいがい</rt></ruby>が<ruby>一番多<rt>いちばんおお</rt></ruby>いのはなんですか。<strong><ruby>正<rt>ただ</rt></ruby>しいもの</strong>を<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>びなさい。",
+      "options": [
+        "1. <ruby>転倒<rt>てんとう</rt></ruby>",
+        "2. はさまれ、<ruby>巻<rt>ま</rt></ruby>き<ruby>込<rt>こ</rt></ruby>まれ",
+        "3. <ruby>切<rt>き</rt></ruby>れ、こすれ"
+      ],
+      "answer_idx": 0,
+      "explanation_html": "<div class=\"exp-row\">1. <ruby>転倒<rt>てんとう</rt></ruby>（terpeleset / terjatuh di lantai）: Jenis kecelakaan kerja nomor 1 paling sering di pabrik makanan. ✓</div><div class=\"exp-row\">2. はさまれ・<ruby>巻<rt>ま</rt></ruby>き<ruby>込<rt>こ</rt></ruby>まれ（terjepit / terlilit mesin）: Umumnya menempati urutan kedua setelah terpeleset.</div><div class=\"exp-row\">3. <ruby>切<rt>き</rt></ruby>れ・こすれ（terpotong / tergores pisau atau logam）: Umumnya menempati urutan ketiga.</div><div class=\"exp-divider\"></div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Lantai pabrik pengolahan makanan sering basah karena air, minyak, atau sisa bahan baku, sehingga <strong><ruby>転倒<rt>てんとう</rt></ruby></strong> (terpeleset/terjatuh) menjadi penyebab kecelakaan kerja paling tinggi. Pencegahannya adalah menggunakan sepatu anti-selip, segera mengelap tumpahan, dan menjaga kerapian lantai.</div>",
+      "mondai_header": "",
+      "audio_url": null,
+      "audio_label": null,
+      "image_url": null
+    },
+    {
+      "id": "food3_t28",
+      "exam_format": "ssw-pengolahan-makanan",
+      "session": "Latihan Soal 3",
+      "section_id": "theory",
+      "question_order": 27,
+      "prompt": "<ruby>手洗<rt>てあら</rt></ruby>いについて、<strong><ruby>間違<rt>まちが</rt></ruby>っているもの</strong>を<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>びなさい。",
+      "options": [
+        "1. <ruby>手<rt>て</rt></ruby>についた<ruby>汚<rt>よご</rt></ruby>れや<ruby>微生物<rt>びせいぶつ</rt></ruby>をとるために<ruby>行<rt>おこな</rt></ruby>う。",
+        "2. つめの<ruby>中<rt>なか</rt></ruby>は<ruby>洗<rt>あら</rt></ruby>わなくても<ruby>良<rt>い</rt></ruby>い。",
+        "3. <ruby>指<rt>ゆび</rt></ruby>の<ruby>間<rt>あいだ</rt></ruby>や<ruby>手首<rt>てくび</rt></ruby>までしっかり<ruby>洗<rt>あら</rt></ruby>う。"
+      ],
+      "answer_idx": 1,
+      "explanation_html": "<div class=\"exp-row\">1. Dilakukan untuk menghilangkan kotoran dan mikroorganisme di tangan: Benar.</div><div class=\"exp-row\">2. Bagian dalam kuku tidak perlu dicuci: Salah! Justru bagian sela-sela kuku mudah menimbun kotoran dan bakteri sehingga wajib disikat/dibersihkan. ✓</div><div class=\"exp-row\">3. Cuci bersih hingga sela-sela jari dan pergelangan tangan: Benar.</div><div class=\"exp-divider\"></div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Soal menanyakan pernyataan yang <strong>salah</strong>. Titik yang paling sering terlewat saat mencuci tangan adalah sela-sela kuku (<ruby>つめの中<rt>なか</rt></ruby>), ibu jari, sela-sela jari, punggung tangan, dan pergelangan tangan.</div>",
+      "mondai_header": "",
+      "audio_url": null,
+      "audio_label": null,
+      "image_url": null
+    },
+    {
+      "id": "food3_t29",
+      "exam_format": "ssw-pengolahan-makanan",
+      "session": "Latihan Soal 3",
+      "section_id": "theory",
+      "question_order": 28,
+      "prompt": "<ruby>殺菌剤<rt>さっきんざい</rt></ruby>を<ruby>使<rt>つか</rt></ruby>うときに<ruby>注意<rt>ちゅうい</rt></ruby>する<ruby>点<rt>てん</rt></ruby>について、<strong><ruby>間違<rt>まちが</rt></ruby>っているもの</strong>を<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>びなさい。",
+      "options": [
+        "1. <ruby>殺菌剤<rt>さっきんざい</rt></ruby>の<ruby>濃度<rt>のうど</rt></ruby>",
+        "2. <ruby>殺菌<rt>さっきん</rt></ruby>する<ruby>時間<rt>じかん</rt></ruby>",
+        "3. <ruby>殺菌剤<rt>さっきんざい</rt></ruby>の<ruby>温度<rt>おんど</rt></ruby>"
+      ],
+      "answer_idx": 2,
+      "explanation_html": "<div class=\"exp-row\">1. <ruby>殺菌剤<rt>さっきんざい</rt></ruby>の<ruby>濃度<rt>のうど</rt></ruby>（konsentrasi cairan）: Faktor utama; jika terlalu encer kuman tidak mati, jika terlalu pekat berbahaya bagi tubuh/alat.</div><div class=\"exp-row\">2. <ruby>殺菌<rt>さっきん</rt></ruby>する<ruby>時間<rt>じかん</rt></ruby>（waktu kontak/perendaman）: Faktor utama agar cairan efektif membunuh mikroorganisme.</div><div class=\"exp-row\">3. <ruby>殺菌剤<rt>さっきんざい</rt></ruby>の<ruby>温度<rt>おんど</rt></ruby>（suhu cairan disinfektan）: Bukan dua poin utama yang paling ditekankan dalam penggunaan cairan standar (seperti NaClO suhu ruang). ✓</div><div class=\"exp-divider\"></div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Soal menanyakan pilihan yang <strong>salah</strong>. Dalam materi dasar sanitasi pabrik pangan, dua syarat utama yang wajib dikontrol saat memakai cairan disinfektan (<ruby>殺菌剤<rt>さっきんざい</rt></ruby>) adalah <strong>konsentrasi (<ruby>濃度<rt>のうど</rt></ruby>)</strong> dan <strong>waktu kontak (<ruby>時間<rt>じかん</rt></ruby>)</strong> (selain memastikan kotoran dicuci bersih terlebih dahulu).</div>",
+      "mondai_header": "",
+      "audio_url": null,
+      "audio_label": null,
+      "image_url": null
+    },
+    {
+      "id": "food3_t30",
+      "exam_format": "ssw-pengolahan-makanan",
+      "session": "Latihan Soal 3",
+      "section_id": "theory",
+      "question_order": 29,
+      "prompt": "セレウス<ruby>菌<rt>きん</rt></ruby>による<ruby>食中毒<rt>しょくちゅうどく</rt></ruby>の<ruby>原因<rt>げんいん</rt></ruby>となる<ruby>食品<rt>しょくひん</rt></ruby>はどれですか。",
+      "options": [
+        "1. <ruby>牡蠣<rt>かき</rt></ruby>などの<ruby>二枚貝<rt>にまいがい</rt></ruby>",
+        "2. <ruby>米<rt>こめ</rt></ruby>や<ruby>小麦<rt>こむぎ</rt></ruby>などを使って<ruby>調理<rt>ちょうり</rt></ruby>された<ruby>食品<rt>しょくひん</rt></ruby>",
+        "3. <ruby>缶詰<rt>かんづめ</rt></ruby>"
+      ],
+      "answer_idx": 1,
+      "explanation_html": "<div class=\"exp-row\">1. Tiram dan kerang bercangkang dua: Penyebab utama Norovirus.</div><div class=\"exp-row\">2. Makanan olahan dari beras atau gandum (nasi goreng, bento, pasta, mi). ✓</div><div class=\"exp-row\">3. Makanan kaleng (<ruby>缶詰<rt>かんづめ</rt></ruby>): Identik dengan bakteri Clostridium botulinum (<ruby>ボツリヌス菌<rt>きん</rt></ruby>).</div><div class=\"exp-divider\"></div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Bakteri <strong>Bacillus cereus (<ruby>セレウス菌<rt>きん</rt></ruby>)</strong> membentuk spora (<ruby>芽胞<rt>がほう</rt></ruby>) yang tahan panas dan banyak ditemukan di tanah/debu serta produk biji-bijian seperti nasi dan gandum. Karena itu, nasi/mi matang tidak boleh dibiarkan terlalu lama di suhu ruang.</div>",
+      "mondai_header": "",
+      "audio_url": null,
+      "audio_label": null,
+      "image_url": null
+    },
+    {
+      "id": "food3_t31",
+      "exam_format": "ssw-pengolahan-makanan",
+      "session": "Latihan Soal 3",
+      "section_id": "theory",
+      "question_order": 30,
+      "prompt": "<ruby>食肉<rt>しょくにく</rt></ruby>、<ruby>魚介類<rt>ぎょかいるい</rt></ruby>は<ruby>何度以下<rt>なんどいか</rt></ruby>で<ruby>保管<rt>ほかん</rt></ruby>すればいいですか。",
+      "options": [
+        "1. 4℃<ruby>以下<rt>いか</rt></ruby>",
+        "2. 10℃<ruby>以下<rt>いか</rt></ruby>",
+        "3. 15℃<ruby>以下<rt>いか</rt></ruby>"
+      ],
+      "answer_idx": 0,
+      "explanation_html": "<div class=\"exp-row\">1. 4℃<ruby>以下<rt>いか</rt></ruby>（4℃ atau di bawahnya）: Standar penyimpanan dingin untuk daging segar dan hasil laut. ✓</div><div class=\"exp-row\">2. 10℃<ruby>以下<rt>いか</rt></ruby>（10℃ ke bawah）: Standar umum makanan berpendingin ringan/beberapa produk jadi, namun untuk daging/ikan mentah harus lebih dingin (≤4℃).</div><div class=\"exp-row\">3. 15℃<ruby>以下<rt>いか</rt></ruby>（15℃ ke bawah）: Terlalu hangat, bakteri akan mudah berkembang biak.</div><div class=\"exp-divider\"></div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Daging mentah (<ruby>食肉<rt>しょくにく</rt></ruby>) dan ikan/seafood (<ruby>魚介類<rt>ぎょかいるい</rt></ruby>) sangat cepat membusuk jika suhunya naik, sehingga standar penyimpanan dinginnya adalah <strong>4℃ atau lebih rendah</strong> (dan penyimpanan beku di -15℃ ke bawah).</div>",
+      "mondai_header": "",
+      "audio_url": null,
+      "audio_label": null,
+      "image_url": null
+    },
+    {
+      "id": "food3_t32",
+      "exam_format": "ssw-pengolahan-makanan",
+      "session": "Latihan Soal 3",
+      "section_id": "theory",
+      "question_order": 31,
+      "prompt": "<ruby>熱中症<rt>ねっちゅうしょう</rt></ruby>の<ruby>症状<rt>しょうじょう</rt></ruby>について、<strong><ruby>間違<rt>まちが</rt></ruby>っているもの</strong>を<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>びなさい。",
+      "options": [
+        "1. めまい、<ruby>立<rt>た</rt></ruby>ちくらみ、<ruby>手足<rt>てあし</rt></ruby>のしびれ、<ruby>気分<rt>きぶん</rt></ruby>が<ruby>悪<rt>わる</rt></ruby>い",
+        "2. <ruby>発熱<rt>はつねつ</rt></ruby>、<ruby>激<rt>はげ</rt></ruby>しい<ruby>腹痛<rt>ふくつう</rt></ruby>、<ruby>下痢<rt>げり</rt></ruby>",
+        "3. <ruby>返事<rt>へんじ</rt></ruby>がおかしい、<ruby>意識喪失<rt>いしきそうしつ</rt></ruby>、けいれん、からだが<ruby>熱<rt>あつ</rt></ruby>い"
+      ],
+      "answer_idx": 1,
+      "explanation_html": "<div class=\"exp-row\">1. Pusing, pandangan berkunang-kunang, kesemutan di tangan/kaki, merasa mual/tidak enak badan: Gejala heatstroke tingkat ringan–sedang.</div><div class=\"exp-row\">2. Demam, sakit perut hebat, dan diare: Ini merupakan gejala <strong>keracunan makanan (<ruby>食中毒<rt>しょくちゅうどく</rt></ruby>)</strong>, bukan heatstroke. ✓</div><div class=\"exp-row\">3. Jawaban melantur, pingsan (hilang kesadaran), kejang, tubuh sangat panas: Gejala heatstroke tingkat berat (harus segera panggil ambulans).</div><div class=\"exp-divider\"></div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Soal menanyakan pilihan yang <strong>salah</strong>. Pekerja pabrik makanan rentan terkena <strong>heatstroke (<ruby>熱中症<rt>ねっちゅうしょう</rt></ruby>)</strong> di area panas seperti ruang penggorengan/perebusan. Gejala pencernaan akut seperti sakit perut hebat dan diare adalah ciri keracunan makanan.</div>",
+      "mondai_header": "",
+      "audio_url": null,
+      "audio_label": null,
+      "image_url": null
+    },
+    {
+      "id": "food3_p33",
+      "exam_format": "ssw-pengolahan-makanan",
+      "session": "Latihan Soal 3",
+      "section_id": "practical",
+      "question_order": 1,
+      "prompt": "<ruby>表<rt>ひょう</rt></ruby>はソーセージ1セット(6<ruby>本<rt>ほん</rt></ruby>)の<ruby>配合例<rt>はいごうれい</rt></ruby>です。この<ruby>配合<rt>はいごう</rt></ruby>に<ruby>従<rt>したが</rt></ruby>うと<ruby>豚<rt>ぶた</rt></ruby>ひき<ruby>肉<rt>にく</rt></ruby>6kgからどれだけのソーセージを<ruby>作<rt>つく</rt></ruby>れるか？<table style=\"border-collapse:collapse; margin:10px 0; font-size:0.95em; width:100%; max-width:340px;\"><thead><tr style=\"background:rgba(27,67,50,0.08);\"><th style=\"border:1px solid #ccc; padding:6px 10px; text-align:left;\"><ruby>原材料<rt>げんざいりょう</rt></ruby></th><th style=\"border:1px solid #ccc; padding:6px 10px; text-align:right;\"><ruby>重量<rt>じゅうりょう</rt></ruby></th></tr></thead><tbody><tr><td style=\"border:1px solid #ccc; padding:6px 10px;\"><ruby>豚<rt>ぶた</rt></ruby>ひき<ruby>肉<rt>にく</rt></ruby></td><td style=\"border:1px solid #ccc; padding:6px 10px; text-align:right;\">300g</td></tr><tr><td style=\"border:1px solid #ccc; padding:6px 10px;\"><ruby>塩<rt>しお</rt></ruby></td><td style=\"border:1px solid #ccc; padding:6px 10px; text-align:right;\">6g</td></tr><tr><td style=\"border:1px solid #ccc; padding:6px 10px;\"><ruby>玉<rt>たま</rt></ruby>ねぎ</td><td style=\"border:1px solid #ccc; padding:6px 10px; text-align:right;\">20g</td></tr></tbody></table>",
+      "options": [
+        "1. 20<ruby>本<rt>ほん</rt></ruby>",
+        "2. 120<ruby>本<rt>ほん</rt></ruby>",
+        "3. 180<ruby>本<rt>ほん</rt></ruby>"
+      ],
+      "answer_idx": 1,
+      "explanation_html": "<div class=\"exp-row\">1. 20<ruby>本<rt>ほん</rt></ruby>: Itu jumlah <strong>set</strong> yang bisa dibuat (6.000g ÷ 300g = 20 set), bukan jumlah batang sosis.</div><div class=\"exp-row\">2. 120<ruby>本<rt>ほん</rt></ruby>: 20 set × 6 batang/set = <strong>120 batang</strong>. ✓</div><div class=\"exp-row\">3. 180<ruby>本<rt>ほん</rt></ruby>: Hasil perhitungan yang keliru.</div><div class=\"exp-divider\"></div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Langkah hitungan: (1) Konversi satuan: 6kg = 6.000g. (2) Cari jumlah set: 6.000g ÷ 300g = 20 set. (3) Cari jumlah batang sosis: 20 set × 6 batang = <strong>120 batang (120<ruby>本<rt>ほん</rt></ruby>)</strong>.</div>",
+      "mondai_header": "実技試験（Praktik・8 soal）— Analisis kecelakaan kerja, hitungan, dan identifikasi rambu keselamatan berdasarkan gambar.",
+      "audio_url": null,
+      "audio_label": null,
+      "image_url": null
+    },
+    {
+      "id": "food3_p34",
+      "exam_format": "ssw-pengolahan-makanan",
+      "session": "Latihan Soal 3",
+      "section_id": "practical",
+      "question_order": 2,
+      "prompt": "フォークリフトで<ruby>空箱<rt>からばこ</rt></ruby>を<ruby>作業場<rt>さぎょうじょう</rt></ruby>の<ruby>外<rt>そと</rt></ruby>の<ruby>置<rt>お</rt></ruby>き<ruby>場<rt>ば</rt></ruby>に<ruby>運<rt>はこ</rt></ruby>ぶため、<ruby>倉庫<rt>そうこ</rt></ruby>の<ruby>入口<rt>いりぐち</rt></ruby>を<ruby>一時停止<rt>いちじていし</rt></ruby>しないで<ruby>通過<rt>つうか</rt></ruby>したとき、<ruby>横<rt>よこ</rt></ruby>から<ruby>来<rt>き</rt></ruby>た<ruby>人<rt>ひと</rt></ruby>とぶつかりそうになった。この<ruby>事故<rt>じこ</rt></ruby>の<ruby>原因<rt>げんいん</rt></ruby>は<ruby>何<rt>なん</rt></ruby>ですか。",
+      "options": [
+        "1. フォークリフトが、<ruby>倉庫<rt>そうこ</rt></ruby>の<ruby>入<rt>い</rt></ruby>り<ruby>口<rt>ぐち</rt></ruby>の<ruby>前<rt>まえ</rt></ruby>で<ruby>一時停止<rt>いちじていし</rt></ruby>をしなかったため。",
+        "2. <ruby>倉庫<rt>そうこ</rt></ruby>の<ruby>入<rt>い</rt></ruby>り<ruby>口<rt>ぐち</rt></ruby>が<ruby>狭<rt>せま</rt></ruby>かったため。",
+        "3. <ruby>歩<rt>ある</rt></ruby>いている<ruby>人<rt>ひと</rt></ruby>は<ruby>帽子<rt>ぼうし</rt></ruby>をかぶっているので、フォークリフトが<ruby>見<rt>み</rt></ruby>えなかったため。"
+      ],
+      "answer_idx": 0,
+      "explanation_html": "<div class=\"exp-row\">1. Karena forklift tidak berhenti sejenak (<ruby>一時停止<rt>いちじていし</rt></ruby>) di depan pintu masuk gudang. ✓</div><div class=\"exp-row\">2. Karena pintu masuk gudang sempit: Tidak disebutkan sebagai penyebab utama pada kasus ini.</div><div class=\"exp-row\">3. Karena pejalan kaki memakai topi sehingga tidak melihat forklift: Topi/headcover seragam tidak menghalangi penglihatan.</div><div class=\"exp-divider\"></div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Di area persimpangan atau pintu gudang yang tertutup pandangan (<ruby>見通<rt>みとお</rt></ruby>しが<ruby>悪<rt>わる</rt></ruby>い<ruby>場所<rt>ばしょ</rt></ruby>), pengemudi forklift wajib melakukan <strong>berhenti sejenak (<ruby>一時停止<rt>いちじていし</rt></ruby>)</strong> dan memastikan kanan-kiri aman sebelum melintas.</div>",
+      "mondai_header": "",
+      "audio_url": null,
+      "audio_label": null,
+      "image_url": "https://cdn.jsdelivr.net/gh/Haminahamina/learnhub-ssw-media-Beta@main/pm_latihan_3/p34.png"
+    },
+    {
+      "id": "food3_p35",
+      "exam_format": "ssw-pengolahan-makanan",
+      "session": "Latihan Soal 3",
+      "section_id": "practical",
+      "question_order": 3,
+      "prompt": "<ruby>濃度<rt>のうど</rt></ruby>10%の<ruby>次亜塩素酸<rt>じあえんそさん</rt></ruby>ナトリウム（NaClO）<ruby>溶液<rt>ようえき</rt></ruby>があります。400ppmの<ruby>次亜塩素酸<rt>じあえんそさん</rt></ruby>ナトリウム（NaClO）<ruby>溶液<rt>ようえき</rt></ruby>を1L<ruby>作<rt>つく</rt></ruby>る<ruby>時<rt>とき</rt></ruby>に、この<ruby>溶液<rt>ようえき</rt></ruby>と<ruby>水<rt>みず</rt></ruby>はそれぞれ<ruby>何<rt>なん</rt></ruby>ml<ruby>必要<rt>ひつよう</rt></ruby>ですか。<strong><ruby>正<rt>ただ</rt></ruby>しいもの</strong>を<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>びなさい。（400ppm=0.04%）",
+      "options": [
+        "1. <ruby>溶液<rt>ようえき</rt></ruby>4ml、<ruby>水<rt>みず</rt></ruby>996ml",
+        "2. <ruby>溶液<rt>ようえき</rt></ruby>2ml、<ruby>水<rt>みず</rt></ruby>998ml",
+        "3. <ruby>溶液<rt>ようえき</rt></ruby>4ml、<ruby>水<rt>みず</rt></ruby>1000ml"
+      ],
+      "answer_idx": 0,
+      "explanation_html": "<div class=\"exp-row\">1. Larutan pekat 4ml + air 996ml = total 1.000ml (1L) dengan konsentrasi tepat 0,04% (400ppm). ✓</div><div class=\"exp-row\">2. Larutan pekat 2ml + air 998ml: Konsentrasinya hanya menjadi 0,02% (200ppm).</div><div class=\"exp-row\">3. Larutan pekat 4ml + air 1.000ml: Volume totalnya menjadi 1.004ml (lebih dari 1L).</div><div class=\"exp-divider\"></div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Gunakan rumus pengenceran <strong>C₁ × V₁ = C₂ × V₂</strong>: 10% × V₁ = 0,04% × 1.000ml → V₁ = 40 ÷ 10 = <strong>4ml</strong>. Karena total larutan yang diminta 1L (1.000ml), maka volume airnya adalah 1.000ml − 4ml = <strong>996ml</strong>.</div>",
+      "mondai_header": "",
+      "audio_url": null,
+      "audio_label": null,
+      "image_url": null
+    },
+    {
+      "id": "food3_p36",
+      "exam_format": "ssw-pengolahan-makanan",
+      "session": "Latihan Soal 3",
+      "section_id": "practical",
+      "question_order": 4,
+      "prompt": "<ruby>以下<rt>いか</rt></ruby>は450gのうどんの<ruby>配合<rt>はいごう</rt></ruby>です。<ruby>同<rt>おな</rt></ruby>じ<ruby>配合<rt>はいごう</rt></ruby>で<ruby>作<rt>つく</rt></ruby>る<ruby>時<rt>とき</rt></ruby>に、<ruby>小麦粉<rt>こむぎこ</rt></ruby>10kgあれば、うどんは<ruby>何<rt>なん</rt></ruby>kgできますか。<strong><ruby>正<rt>ただ</rt></ruby>しいもの</strong>を<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>びなさい。（<ruby>原料<rt>げんりょう</rt></ruby>：<ruby>量<rt>りょう</rt></ruby>）<ruby>小麦粉<rt>こむぎこ</rt></ruby>：300g、<ruby>食塩<rt>しょくえん</rt></ruby>：15g、<ruby>水<rt>みず</rt></ruby>：135g",
+      "options": [
+        "1. 15kg",
+        "2. 16kg",
+        "3. 17kg"
+      ],
+      "answer_idx": 0,
+      "explanation_html": "<div class=\"exp-row\">1. 15kg: Rasio total udon terhadap tepung terigu adalah 450g ÷ 300g = 1,5 kali, sehingga 10kg × 1,5 = <strong>15kg</strong>. ✓</div><div class=\"exp-row\">2. 16kg: Melebihi proporsi resep (seharusnya garam 0,5kg dan air 4,5kg).</div><div class=\"exp-row\">3. 17kg: Hasil perhitungan yang keliru.</div><div class=\"exp-divider\"></div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Perbandingan berat total udon dengan tepung terigu: 450g ÷ 300g = <strong>1,5</strong>. Jadi jika tepung terigu 10kg: garam = 15g/300g × 10kg = 0,5kg, air = 135g/300g × 10kg = 4,5kg. Total udon = 10 + 0,5 + 4,5 = <strong>15kg</strong>.</div>",
+      "mondai_header": "",
+      "audio_url": null,
+      "audio_label": null,
+      "image_url": null
+    },
+    {
+      "id": "food3_p37",
+      "exam_format": "ssw-pengolahan-makanan",
+      "session": "Latihan Soal 3",
+      "section_id": "practical",
+      "question_order": 5,
+      "prompt": "<ruby>包装<rt>ほうそう</rt></ruby>ラインの<ruby>機械<rt>きかい</rt></ruby>が、<ruby>製品<rt>せいひん</rt></ruby>がつまって<ruby>止<rt>と</rt></ruby>まったので、<ruby>停止<rt>ていし</rt></ruby>ボタンを押さないでカバーを<ruby>開<rt>あ</rt></ruby>けて、つまった<ruby>製品<rt>せいひん</rt></ruby>を<ruby>取<rt>と</rt></ruby>り<ruby>除<rt>のぞ</rt></ruby>こうとしたら、<ruby>突然機械<rt>とつぜんきかい</rt></ruby>が<ruby>動<rt>うご</rt></ruby>き<ruby>出<rt>だ</rt></ruby>して、<ruby>手<rt>て</rt></ruby>がはさまれそうになった。この<ruby>事故<rt>じこ</rt></ruby>を<ruby>防<rt>ふせ</rt></ruby>ぐために、どうしたらいいですか。<strong><ruby>間違<rt>まちが</rt></ruby>っているもの</strong>を<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>びなさい。",
+      "options": [
+        "1. カバーを<ruby>開<rt>あ</rt></ruby>けると<ruby>機械<rt>きかい</rt></ruby>が<ruby>自動的<rt>じどうてき</rt></ruby>に<ruby>止<rt>と</rt></ruby>まる<ruby>安全装置<rt>あんぜんそうち</rt></ruby>をつける。",
+        "2. <ruby>作業<rt>さぎょう</rt></ruby>をする<ruby>前<rt>まえ</rt></ruby>に<ruby>停止<rt>ていし</rt></ruby>ボタンを押して、<ruby>止<rt>と</rt></ruby>まるのを<ruby>確認<rt>かくにん</rt></ruby>してから<ruby>作業<rt>さぎょう</rt></ruby>を<ruby>始<rt>はじ</rt></ruby>める。",
+        "3. <ruby>停止<rt>ていし</rt></ruby>ボタンを押さないで、<ruby>製品<rt>せいひん</rt></ruby>を<ruby>取<rt>と</rt></ruby>る。"
+      ],
+      "answer_idx": 2,
+      "explanation_html": "<div class=\"exp-row\">1. Memasang perangkat pengaman (interlock) agar mesin otomatis berhenti saat penutup dibuka: Tindakan pencegahan yang benar.</div><div class=\"exp-row\">2. Menekan tombol berhenti (<ruby>停止<rt>ていし</rt></ruby>ボタン) dan memastikan mesin benar-benar berhenti sebelum bekerja: Prosedur kerja yang benar.</div><div class=\"exp-row\">3. Mengambil produk yang macet tanpa menekan tombol berhenti: Tindakan berbahaya yang bisa menyebabkan tangan terjepit. ✓</div><div class=\"exp-divider\"></div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Soal menanyakan tindakan yang <strong>salah</strong>. Saat produk tersangkut (<ruby>製品詰まり<rt>せいひんづまり</rt></ruby>) atau akan membersihkan mesin, <strong>wajib menekan tombol stop / mematikan daya</strong> terlebih dahulu dan memastikan gerakan mesin sudah berhenti total.</div>",
+      "mondai_header": "",
+      "audio_url": null,
+      "audio_label": null,
+      "image_url": "https://cdn.jsdelivr.net/gh/Haminahamina/learnhub-ssw-media-Beta@main/pm_latihan_3/p37.png"
+    },
+    {
+      "id": "food3_p38",
+      "exam_format": "ssw-pengolahan-makanan",
+      "session": "Latihan Soal 3",
+      "section_id": "practical",
+      "question_order": 6,
+      "prompt": "<ruby>安全標識<rt>あんぜんひょうしき</rt></ruby>について、<ruby>下記<rt>かき</rt></ruby>の<ruby>標識<rt>ひょうしき</rt></ruby>はどういう<ruby>意味<rt>いみ</rt></ruby>ですか。<strong><ruby>正<rt>ただ</rt></ruby>しいもの</strong>を<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>びなさい。",
+      "options": [
+        "1. <ruby>入<rt>はい</rt></ruby>ることを<ruby>禁止<rt>きんし</rt></ruby>する。",
+        "2. <ruby>走<rt>はし</rt></ruby>ることを<ruby>禁止<rt>きんし</rt></ruby>する。",
+        "3. <ruby>切断<rt>せつだん</rt></ruby>する<ruby>危険<rt>きけん</rt></ruby>を<ruby>知<rt>し</rt></ruby>らせる。"
+      ],
+      "answer_idx": 0,
+      "explanation_html": "<div class=\"exp-row\">1. <ruby>入<rt>はい</rt></ruby>ることを<ruby>禁止<rt>きんし</rt></ruby>する（dilarang masuk）. Sesuai rambu 「<ruby>立入禁止<rt>たちいりきんし</rt></ruby> / DO NOT ENTER」. ✓</div><div class=\"exp-row\">2. <ruby>走<rt>はし</rt></ruby>ることを<ruby>禁止<rt>きんし</rt></ruby>する（dilarang berlari）: Rambu larangan berlari bergambar orang berlari yang dicoret merah.</div><div class=\"exp-row\">3. <ruby>切断<rt>せつだん</rt></ruby>する<ruby>危険<rt>きけん</rt></ruby>を<ruby>知<rt>し</rt></ruby>らせる（bahaya terpotong）: Rambu peringatan bahaya umumnya berbentuk segitiga kuning, bukan lingkaran merah.</div><div class=\"exp-divider\"></div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Rambu berbentuk <strong>lingkaran merah dengan garis silang</strong> menunjukkan <strong>larangan (<ruby>禁止<rt>きんし</rt></ruby>)</strong>. Tulisan 「<ruby>立入禁止<rt>たちいりきんし</rt></ruby> (DO NOT ENTER)」 berarti area berbahaya atau terbatas yang <strong>dilarang dimasuki</strong> tanpa izin.</div>",
+      "mondai_header": "",
+      "audio_url": null,
+      "audio_label": null,
+      "image_url": "https://cdn.jsdelivr.net/gh/Haminahamina/learnhub-ssw-media-Beta@main/pm_latihan_3/p38.png"
+    },
+    {
+      "id": "food3_p39",
+      "exam_format": "ssw-pengolahan-makanan",
+      "session": "Latihan Soal 3",
+      "section_id": "practical",
+      "question_order": 7,
+      "prompt": "<ruby>安全標識<rt>あんぜんひょうしき</rt></ruby>について、はさまれる<ruby>危険<rt>きけん</rt></ruby>を<ruby>知<rt>し</rt></ruby>らせる<ruby>標識<rt>ひょうしき</rt></ruby>はどれですか。<strong><ruby>間違<rt>まちが</rt></ruby>っているもの</strong>を<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>びなさい。",
+      "options": [
+        "1. はさまれ<ruby>注意<rt>ちゅうい</rt></ruby>（WATCH YOUR HANDS）",
+        "2. <ruby>危険<rt>きけん</rt></ruby> <ruby>手<rt>て</rt></ruby>をふれるな（DANGER! DO NOT TOUCH）",
+        "3. はさまれ<ruby>注意<rt>ちゅうい</rt></ruby>（<ruby>黄色<rt>きいろ</rt></ruby>・<ruby>赤矢印<rt>あかやじるし</rt></ruby>）"
+      ],
+      "answer_idx": 1,
+      "explanation_html": "<div class=\"exp-row\">1. 「はさまれ<ruby>注意<rt>ちゅうい</rt></ruby> / WATCH YOUR HANDS」: Menunjukkan risiko tangan terjepit di antara mesin press/plat bergerak.</div><div class=\"exp-row\">2. 「<ruby>危険<rt>きけん</rt></ruby> <ruby>手<rt>て</rt></ruby>をふれるな / DANGER! DO NOT TOUCH」: Berarti <strong>dilarang menyentuh</strong>, bukan rambu bahaya terjepit. ✓</div><div class=\"exp-row\">3. 「はさまれ<ruby>注意<rt>ちゅうい</rt></ruby>」dengan panah merah: Menunjukkan risiko tangan terjepit dari dua arah.</div><div class=\"exp-divider\"></div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Soal menanyakan rambu yang <strong>bukan</strong> peringatan bahaya terjepit (<ruby>はさまれ注意<rt>ちゅうい</rt></ruby>). Gambar nomor 2 hanya memperingatkan agar tidak menyentuh (<ruby>手をふれるな<rt>てをふれるな</rt></ruby>).</div>",
+      "mondai_header": "",
+      "audio_url": null,
+      "audio_label": null,
+      "image_url": "https://cdn.jsdelivr.net/gh/Haminahamina/learnhub-ssw-media-Beta@main/pm_latihan_3/p39.png"
+    },
+    {
+      "id": "food3_p40",
+      "exam_format": "ssw-pengolahan-makanan",
+      "session": "Latihan Soal 3",
+      "section_id": "practical",
+      "question_order": 8,
+      "prompt": "<ruby>安全標識<rt>あんぜんひょうしき</rt></ruby>について、やけどをする<ruby>危険<rt>きけん</rt></ruby>を<ruby>知<rt>し</rt></ruby>らせる<ruby>標識<rt>ひょうしき</rt></ruby>はどれですか。<strong><ruby>間違<rt>まちが</rt></ruby>っているもの</strong>を<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>びなさい。",
+      "options": [
+        "1. やけど<ruby>注意<rt>ちゅうい</rt></ruby>（<ruby>黄色<rt>きいろ</rt></ruby>・<ruby>火<rt>ひ</rt></ruby>と<ruby>手<rt>て</rt></ruby>）",
+        "2. <ruby>火傷注意<rt>やけどちゅうい</rt></ruby>（ピンク・<ruby>手<rt>て</rt></ruby>）",
+        "3. <ruby>危険<rt>きけん</rt></ruby> <ruby>手<rt>て</rt></ruby>をふれるな（DANGER! DO NOT TOUCH）"
+      ],
+      "answer_idx": 2,
+      "explanation_html": "<div class=\"exp-row\">1. 「やけど<ruby>注意<rt>ちゅうい</rt></ruby>」kuning dengan simbol api &amp; tangan: Memperingatkan bahaya luka bakar.</div><div class=\"exp-row\">2. 「<ruby>火傷注意<rt>やけどちゅうい</rt></ruby>」merah muda dengan simbol tangan terbakar api: Memperingatkan bahaya luka bakar (<ruby>火傷<rt>やけど</rt></ruby>).</div><div class=\"exp-row\">3. 「<ruby>危険<rt>きけん</rt></ruby> <ruby>手<rt>て</rt></ruby>をふれるな / DANGER! DO NOT TOUCH」: Berarti dilarang menyentuh secara umum, bukan simbol khusus luka bakar. ✓</div><div class=\"exp-divider\"></div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Soal menanyakan rambu yang <strong>bukan</strong> peringatan bahaya luka bakar (<ruby>やけど注意<rt>ちゅうい</rt></ruby> / <ruby>火傷注意<rt>やけどちゅうい</rt></ruby>). Gambar nomor 3 adalah rambu peringatan jangan menyentuh (<ruby>手をふれるな<rt>てをふれるな</rt></ruby>).</div>",
+      "mondai_header": "",
+      "audio_url": null,
+      "audio_label": null,
+      "image_url": "https://cdn.jsdelivr.net/gh/Haminahamina/learnhub-ssw-media-Beta@main/pm_latihan_3/p40.png"
+    }
+  ]
+}
