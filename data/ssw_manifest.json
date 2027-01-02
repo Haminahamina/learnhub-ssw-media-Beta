@@ -20,6 +20,10 @@
     "ssw-pengolahan-makanan:Latihan Soal 4": {
       "url": "https://raw.githubusercontent.com/Haminahamina/learnhub-ssw-media-Beta/main/data/ssw_pengolahan_makanan_latihan_4.json",
       "v": 1
+    },
+    "ssw-pertanian:Latihan Soal 1": {
+      "url": "https://raw.githubusercontent.com/Haminahamina/learnhub-ssw-media-Beta/main/data/ssw_pertanian_latihan_1.json",
+      "v": 1
     }
   }
 }
