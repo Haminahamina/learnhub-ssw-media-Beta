@@ -9,7 +9,7 @@
       "session": "Latihan Soal 1",
       "section_id": "theory",
       "question_order": 1,
-      "prompt": "アジアにはどのような種類のお米がありますか？",
+      "prompt": "アジアにはどのような<ruby>種類<rt>しゅるい</rt></ruby>のお<ruby>米<rt>こめ</rt></ruby>がありますか？",
       "options": [
         "1. インディカとジャポニカ",
         "2. タイ",
@@ -17,7 +17,7 @@
       ],
       "answer_idx": 0,
       "explanation_html": "<div class=\"exp-row\">1. インディカとジャポニカ: Padi Indica (bulir panjang) dan Japonica (bulir pendek) ✓</div><div class=\"exp-row\">2. タイ: Nama negara (Thailand), bukan jenis varietas padi</div><div class=\"exp-row\">3. インドネシア: Nama negara (Indonesia), bukan jenis varietas padi</div><div class=\"exp-divider\"></div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Di Asia terdapat dua varietas utama <ruby>米<rt>こめ</rt></ruby> (beras), yaitu <strong>Indica</strong> (pulen sedang hingga pera, umum di Asia Selatan/Tenggara) dan <strong>Japonica</strong> (bulir pendek dan lengket, umum di Jepang dan Asia Timur).</div>",
-      "mondai_header": "農業全般（Pengetahuan Pertanian・48 soal）— Pilih satu jawaban yang paling tepat.",
+      "mondai_header": "<ruby>農業全般<rt>のうぎょうぜんぱん</rt></ruby>（Pengetahuan Pertanian・48 soal）— Pilih satu jawaban yang paling tepat.",
       "audio_url": "",
       "audio_label": "",
       "image_url": ""
@@ -28,9 +28,9 @@
       "session": "Latihan Soal 1",
       "section_id": "theory",
       "question_order": 2,
-      "prompt": "種子（しゅし）を植えるにはどのような道具が使われますか？",
+      "prompt": "<ruby>種子<rt>しゅし</rt></ruby>を<ruby>植える<rt>うえる</rt></ruby>にはどのような<ruby>道具<rt>どうぐ</rt></ruby>が使われますか？",
       "options": [
-        "1. 鍬（くわ）",
+        "1. <ruby>鍬<rt>くわ</rt></ruby>",
         "2. シーダー",
         "3. シャベル"
       ],
@@ -47,11 +47,11 @@
       "session": "Latihan Soal 1",
       "section_id": "theory",
       "question_order": 3,
-      "prompt": "日本で土壌（どじょう）を肥やすために使用される道具はどれですか？",
+      "prompt": "日本で<ruby>土壌<rt>どじょう</rt></ruby>を<ruby>肥やす<rt>こやす</rt></ruby>ために<ruby>使用<rt>しよう</rt></ruby>される<ruby>道具<rt>どうぐ</rt></ruby>はどれですか？",
       "options": [
-        "1. 鍬（くわ）",
+        "1. <ruby>鍬<rt>くわ</rt></ruby>",
         "2. シーダー",
-        "3. 肥料散布機（ひりょうさんぷき）"
+        "3. <ruby>肥料散布機<rt>ひりょうさんぷき</rt></ruby>"
       ],
       "answer_idx": 2,
       "explanation_html": "<div class=\"exp-row\">1. <ruby>鍬<rt>くわ</rt></ruby>: Cangkul untuk menggemburkan tanah</div><div class=\"exp-row\">2. シーダー: Alat penanam benih</div><div class=\"exp-row\">3. <ruby>肥料散布機<rt>ひりょうさんぷき</rt></ruby>: Mesin/alat penyebar pupuk (manure spreader) ✓</div><div class=\"exp-divider\"></div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Untuk menyuburkan tanah (<ruby>土壌<rt>どじょう</rt></ruby>を<ruby>肥<rt>こ</rt></ruby>やす) dengan pupuk secara merata, digunakan <strong><ruby>肥料散布機<rt>ひりょうさんぷき</rt></ruby></strong>.</div>",
@@ -66,7 +66,7 @@
       "session": "Latihan Soal 1",
       "section_id": "theory",
       "question_order": 4,
-      "prompt": "水田（すいでん）の果実の皮を取り除いたものを米（こめ）といいます。",
+      "prompt": "<ruby>水田<rt>すいでん</rt></ruby>の<ruby>果実<rt>かじつ</rt></ruby>の<ruby>皮<rt>かわ</rt></ruby>を<ruby>取り除いた<rt>とりのぞいた</rt></ruby>ものを<ruby>米<rt>こめ</rt></ruby>といいます。",
       "options": [
         "1. まる（Benar）",
         "2. ばつ（Salah）"
@@ -84,11 +84,11 @@
       "session": "Latihan Soal 1",
       "section_id": "theory",
       "question_order": 5,
-      "prompt": "米作り（こめつくり）の工程（こうてい）に含まれないものはどれですか？",
+      "prompt": "<ruby>米作り<rt>こめづくり</rt></ruby>（こめつくり）の<ruby>工程<rt>こうてい</rt></ruby>に<ruby>含まれない<rt>ふくまれない</rt></ruby>ものはどれですか？",
       "options": [
-        "1. 耕す（たがやす）、稲作（いなさく）",
-        "2. 収穫（しゅうかく）、脱穀（だっこく）、調整（ちょうせい）",
-        "3. 購入（こうにゅう）と処分（しょぶん）"
+        "1. <ruby>耕す<rt>たがやす</rt></ruby>（たがやす）、<ruby>稲作<rt>いなさく</rt></ruby>",
+        "2. <ruby>収穫<rt>しゅうかく</rt></ruby>、<ruby>脱穀<rt>だっこく</rt></ruby>、<ruby>調整<rt>ちょうせい</rt></ruby>",
+        "3. <ruby>購入<rt>こうにゅう</rt></ruby>と<ruby>処分<rt>しょぶん</rt></ruby>"
       ],
       "answer_idx": 2,
       "explanation_html": "<div class=\"exp-row\">1. <ruby>耕<rt>たがや</rt></ruby>す・<ruby>稲作<rt>いなさく</rt></ruby>: Membajak lahan dan menanam padi (termasuk proses)</div><div class=\"exp-row\">2. <ruby>収穫<rt>しゅうかく</rt></ruby>・<ruby>脱穀<rt>だっこく</rt></ruby>・<ruby>調整<rt>ちょうせい</rt></ruby>: Memanen, merontokkan, dan menyortir gabah (termasuk proses)</div><div class=\"exp-row\">3. <ruby>購入<rt>こうにゅう</rt></ruby>と<ruby>処分<rt>しょぶん</rt></ruby>: Pembelian dan pembuangan (bukan tahapan budidaya padi) ✓</div><div class=\"exp-divider\"></div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Tahapan <ruby>米作<rt>こめづく</rt></ruby>り mencakup pengolahan lahan, penanaman, perawatan, panen (<ruby>収穫<rt>しゅうかく</rt></ruby>), perontokan (<ruby>脱穀<rt>だっこく</rt></ruby>), dan penyortiran (<ruby>調整<rt>ちょうせい</rt></ruby>). Pembelian dan pembuangan bukan bagian dari proses produksi padi.</div>",
@@ -103,11 +103,11 @@
       "session": "Latihan Soal 1",
       "section_id": "theory",
       "question_order": 6,
-      "prompt": "リンゴはどの地域（ちいき）で栽培（さいばい）されていますか？",
+      "prompt": "リンゴはどの<ruby>地域<rt>ちいき</rt></ruby>で<ruby>栽培<rt>さいばい</rt></ruby>されていますか？",
       "options": [
-        "1. 寒冷地（かんれいち）",
-        "2. 暑い地域（あついちいき）",
-        "3. 湿気（しっけ）の多い場所（ばしょ）"
+        "1. <ruby>寒冷地<rt>かんれいち</rt></ruby>",
+        "2. <ruby>暑い<rt>あつい</rt></ruby><ruby>地域<rt>あついちいき</rt></ruby>",
+        "3. <ruby>湿気<rt>しっけ</rt></ruby>の<ruby>多い<rt>おおい</rt></ruby><ruby>場所<rt>ばしょ</rt></ruby>"
       ],
       "answer_idx": 0,
       "explanation_html": "<div class=\"exp-row\">1. <ruby>寒冷地<rt>かんれいち</rt></ruby>: Daerah beriklim sejuk/dingin (seperti Aomori & Nagano) ✓</div><div class=\"exp-row\">2. <ruby>暑<rt>あつ</rt></ruby>い<ruby>地域<rt>ちいき</rt></ruby>: Daerah panas</div><div class=\"exp-row\">3. <ruby>湿気<rt>しっけ</rt></ruby>の<ruby>多<rt>おお</rt></ruby>い<ruby>場所<rt>ばしょ</rt></ruby>: Tempat yang terlalu lembap (memicu penyakit jamur)</div><div class=\"exp-divider\"></div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Apel (リンゴ) membutuhkan suhu sejuk dan perbedaan suhu siang–malam yang cukup agar warnanya merah dan rasanya manis, sehingga banyak dibudidayakan di <strong><ruby>寒冷地<rt>かんれいち</rt></ruby></strong>.</div>",
@@ -122,11 +122,11 @@
       "session": "Latihan Soal 1",
       "section_id": "theory",
       "question_order": 7,
-      "prompt": "温州（うんしゅう）みかんはどの地域（ちいき）で栽培（さいばい）されていますか？",
+      "prompt": "<ruby>温州<rt>うんしゅう</rt></ruby>みかんはどの<ruby>地域<rt>ちいき</rt></ruby>で<ruby>栽培<rt>さいばい</rt></ruby>されていますか？",
       "options": [
-        "1. 暑い地域（あついちいき）",
-        "2. 寒冷地（かんれいち）",
-        "3. 気温（きおん）が暖かい（あたたかい）地域"
+        "1. <ruby>暑い<rt>あつい</rt></ruby><ruby>地域<rt>あついちいき</rt></ruby>",
+        "2. <ruby>寒冷地<rt>かんれいち</rt></ruby>",
+        "3. <ruby>気温<rt>きおん</rt></ruby>が<ruby>暖かい<rt>あたたかい</rt></ruby>（あたたかい）<ruby>地域<rt>ちいき</rt></ruby>"
       ],
       "answer_idx": 2,
       "explanation_html": "<div class=\"exp-row\">1. <ruby>暑<rt>あつ</rt></ruby>い<ruby>地域<rt>ちいき</rt></ruby>: Daerah terlalu panas (tropis)</div><div class=\"exp-row\">2. <ruby>寒冷地<rt>かんれいち</rt></ruby>: Daerah dingin (tidak cocok untuk jeruk karena rentan membeku)</div><div class=\"exp-row\">3. <ruby>気温<rt>きおん</rt></ruby>が<ruby>暖<rt>あたた</rt></ruby>かい<ruby>地域<rt>ちいき</rt></ruby>: Daerah bersuhu hangat (seperti Wakayama, Ehime, Shizuoka) ✓</div><div class=\"exp-divider\"></div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Jeruk Unshu (<ruby>温州<rt>うんしゅう</rt></ruby>みかん) tumbuh subur di wilayah beriklim <strong>hangat</strong> (<ruby>温暖<rt>おんだん</rt></ruby>/<ruby>暖<rt>あたた</rt></ruby>かい<ruby>地域<rt>ちいき</rt></ruby>) sepanjang tahun tanpa suhu musim dingin ekstrem.</div>",
@@ -141,11 +141,11 @@
       "session": "Latihan Soal 1",
       "section_id": "theory",
       "question_order": 8,
-      "prompt": "栄養器官（えいようきかん）に含まれないものはどれですか？",
+      "prompt": "<ruby>栄養器官<rt>えいようきかん</rt></ruby>に<ruby>含まれない<rt>ふくまれない</rt></ruby>ものはどれですか？",
       "options": [
-        "1. 葉（は）",
-        "2. 茎（くき）と根（ね）",
-        "3. 果物（くだもの・果実）"
+        "1. <ruby>葉<rt>は</rt></ruby>",
+        "2. <ruby>茎<rt>くき</rt></ruby>と<ruby>根<rt>ね</rt></ruby>",
+        "3. <ruby>果物<rt>くだもの</rt></ruby>（くだもの・<ruby>果実<rt>かじつ</rt></ruby>）"
       ],
       "answer_idx": 2,
       "explanation_html": "<div class=\"exp-row\">1. <ruby>葉<rt>は</rt></ruby>: Daun — organ vegetatif (berperan dalam fotosintesis)</div><div class=\"exp-row\">2. <ruby>茎<rt>くき</rt></ruby>と<ruby>根<rt>ね</rt></ruby>: Batang dan akar — organ vegetatif (penopang & penyerap nutrisi)</div><div class=\"exp-row\">3. <ruby>果物<rt>くだもの</rt></ruby>: Buah — organ generatif/reproduktif, bukan vegetatif ✓</div><div class=\"exp-divider\"></div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Organ vegetatif (<ruby>栄養器官<rt>えいようきかん</rt></ruby>) terdiri atas <strong>daun (<ruby>葉<rt>は</rt></ruby>), batang (<ruby>茎<rt>くき</rt></ruby>), dan akar (<ruby>根<rt>ね</rt></ruby>)</strong>. Buah dan bunga termasuk organ generatif (<ruby>生殖器官<rt>せいしょくきかん</rt></ruby>).</div>",
@@ -160,11 +160,11 @@
       "session": "Latihan Soal 1",
       "section_id": "theory",
       "question_order": 9,
-      "prompt": "生殖器官（せいしょくきかん）とは何ですか？",
+      "prompt": "<ruby>生殖器官<rt>せいしょくきかん</rt></ruby>とは何ですか？",
       "options": [
-        "1. 花（はな）と果実（かじつ）",
-        "2. 葉（は）と茎（くき）",
-        "3. 根（ね）"
+        "1. <ruby>花<rt>はな</rt></ruby>と<ruby>果実<rt>かじつ</rt></ruby>",
+        "2. <ruby>葉<rt>は</rt></ruby>と<ruby>茎<rt>くき</rt></ruby>",
+        "3. <ruby>根<rt>ね</rt></ruby>"
       ],
       "answer_idx": 0,
       "explanation_html": "<div class=\"exp-row\">1. <ruby>花<rt>はな</rt></ruby>と<ruby>果実<rt>かじつ</rt></ruby>: Bunga dan buah (berfungsi untuk perkembangbiakan) ✓</div><div class=\"exp-row\">2. <ruby>葉<rt>は</rt></ruby>と<ruby>茎<rt>くき</rt></ruby>: Daun dan batang (organ vegetatif)</div><div class=\"exp-row\">3. <ruby>根<rt>ね</rt></ruby>: Akar (organ vegetatif)</div><div class=\"exp-divider\"></div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Organ generatif/reproduktif (<ruby>生殖器官<rt>せいしょくきかん</rt></ruby>) adalah bagian tanaman yang berfungsi menghasilkan keturunan baru, yaitu <strong>bunga (<ruby>花<rt>はな</rt></ruby>) dan buah/biji (<ruby>果実<rt>かじつ</rt></ruby>)</strong>.</div>",
@@ -179,11 +179,11 @@
       "session": "Latihan Soal 1",
       "section_id": "theory",
       "question_order": 10,
-      "prompt": "穀物（こくもつ）に含まれるものはどれですか？",
+      "prompt": "<ruby>穀物<rt>こくもつ</rt></ruby>に<ruby>含まれる<rt>ふくまれる</rt></ruby>ものはどれですか？",
       "options": [
-        "1. からし菜（な）とトマト",
-        "2. 豆（まめ）とトウモロコシ",
-        "3. 小麦（こむぎ）とオーツ麦（むぎ）"
+        "1. からし<ruby>菜<rt>な</rt></ruby>とトマト",
+        "2. <ruby>豆<rt>まめ</rt></ruby>とトウモロコシ",
+        "3. <ruby>小麦<rt>こむぎ</rt></ruby>とオーツ<ruby>麦<rt>むぎ</rt></ruby>"
       ],
       "answer_idx": 2,
       "explanation_html": "<div class=\"exp-row\">1. からし菜とトマト: Sayuran daun dan sayuran buah</div><div class=\"exp-row\">2. <ruby>豆<rt>まめ</rt></ruby>とトウモロコシ: Kacang-kacangan (豆類) bukan serealia sejati</div><div class=\"exp-row\">3. <ruby>小麦<rt>こむぎ</rt></ruby>とオーツ<ruby>麦<rt>むぎ</rt></ruby>: Gandum dan oat — keduanya termasuk serealia/biji-bijian (<ruby>穀物<rt>こくもつ</rt></ruby>) ✓</div><div class=\"exp-divider\"></div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\"><strong><ruby>小麦<rt>こむぎ</rt></ruby> (gandum) dan オーツ<ruby>麦<rt>むぎ</rt></ruby> (oat)</strong> merupakan tanaman serealia utama yang diklasifikasikan sebagai <ruby>穀物<rt>こくもつ</rt></ruby> (biji-bijian), berbeda dari tomat (sayuran) maupun kacang-kacangan.</div>",
@@ -198,12 +198,12 @@
       "session": "Latihan Soal 1",
       "section_id": "theory",
       "question_order": 11,
-      "prompt": "光合成（こうごうせい）に必要ないものはどれですか？",
+      "prompt": "<ruby>光合成<rt>こうごうせい</rt></ruby>に必要ないものはどれですか？",
       "options": [
-        "1. 光（ライト）",
-        "2. 二酸化炭素（にさんかたんそ）",
-        "3. 空気（くうき）全体",
-        "4. 水（H2O）"
+        "1. <ruby>光<rt>ひかり</rt></ruby>（ライト）",
+        "2. <ruby>二酸化炭素<rt>にさんかたんそ</rt></ruby>",
+        "3. <ruby>空気<rt>くうき</rt></ruby>全体",
+        "4. <ruby>水<rt>みず</rt></ruby>（H2O）"
       ],
       "answer_idx": 2,
       "explanation_html": "<div class=\"exp-row\">1. 光: Cahaya diperlukan sebagai sumber energi fotosintesis</div><div class=\"exp-row\">2. <ruby>二酸化炭素<rt>にさんかたんそ</rt></ruby>: CO2 diperlukan sebagai bahan baku</div><div class=\"exp-row\">3. <ruby>空気<rt>くうき</rt></ruby>全体: Udara secara umum bukan syarat tunggal (yang dibutuhkan spesifik CO2) ✓</div><div class=\"exp-row\">4. 水: Air (H2O) diperlukan sebagai bahan baku utama</div><div class=\"exp-divider\"></div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Tiga komponen utama yang diperlukan dalam <ruby>光合成<rt>こうごうせい</rt></ruby> (fotosintesis) adalah <strong>cahaya (<ruby>光<rt>ひかり</rt></ruby>), karbon dioksida (<ruby>二酸化炭素<rt>にさんかたんそ</rt></ruby>), dan air (<ruby>水<rt>みず</rt></ruby>)</strong>.</div>",
@@ -218,7 +218,7 @@
       "session": "Latihan Soal 1",
       "section_id": "theory",
       "question_order": 12,
-      "prompt": "落葉果樹（らくようかじゅ）の例としては、リンゴの木、ブドウなどがある。",
+      "prompt": "<ruby>落葉果樹<rt>らくようかじゅ</rt></ruby>の例としては、リンゴの<ruby>木<rt>き</rt></ruby>、ブドウなどがある。",
       "options": [
         "1. まる（Benar）",
         "2. ばつ（Salah）"
@@ -236,11 +236,11 @@
       "session": "Latihan Soal 1",
       "section_id": "theory",
       "question_order": 13,
-      "prompt": "植物（しょくぶつ）の種子（しゅし）の間引き（まびき）の機能（きのう）は何ですか？",
+      "prompt": "<ruby>植物<rt>しょくぶつ</rt></ruby>の<ruby>種子<rt>しゅし</rt></ruby>の<ruby>間引き<rt>まびき</rt></ruby>（まびき）の<ruby>機能<rt>きのう</rt></ruby>は何ですか？",
       "options": [
-        "1. 苗（なえ）の間に適切な間隔（かんかく）を設ける",
-        "2. 害虫（がいちゅう）に種を食べられないようにする",
-        "3. 雑草（ざっそう）から身を守るために"
+        "1. <ruby>苗<rt>なえ</rt></ruby>の間に<ruby>適切<rt>てきせつ</rt></ruby>な<ruby>間隔<rt>かんかく</rt></ruby>を<ruby>設ける<rt>もうける</rt></ruby>",
+        "2. <ruby>害虫<rt>がいちゅう</rt></ruby>に<ruby>種<rt>たね</rt></ruby>を食べられないようにする",
+        "3. <ruby>雑草<rt>ざっそう</rt></ruby>から身を<ruby>守る<rt>まもる</rt></ruby>ために"
       ],
       "answer_idx": 0,
       "explanation_html": "<div class=\"exp-row\">1. <ruby>苗<rt>なえ</rt></ruby>の<ruby>間<rt>あいだ</rt></ruby>に<ruby>適切<rt>てきせつ</rt></ruby>な<ruby>間隔<rt>かんかく</rt></ruby>を<ruby>設<rt>もう</rt></ruby>ける: Memberikan jarak tanam yang tepat antar bibit ✓</div><div class=\"exp-row\">2. <ruby>害虫<rt>がいちゅう</rt></ruby>に種を食べられないように: Bukan fungsi penjarangan</div><div class=\"exp-row\">3. <ruby>雑草<rt>ざっそう</rt></ruby>から身を守る: Itu fungsi mulsa/penyiangan, bukan penjarangan</div><div class=\"exp-divider\"></div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Penjarangan (<ruby>間引<rt>まび</rt></ruby>き) adalah mencabut sebagian bibit yang tumbuh terlalu rapat supaya <strong>jarak antar bibit ideal</strong>, sehingga sinar matahari, air, dan nutrisi dapat diserap maksimal.</div>",
@@ -255,10 +255,10 @@
       "session": "Latihan Soal 1",
       "section_id": "theory",
       "question_order": 14,
-      "prompt": "機械（きかい）を使って植えるメリットは何ですか？",
+      "prompt": "<ruby>機械<rt>きかい</rt></ruby>を使って<ruby>植える<rt>うえる</rt></ruby>メリットは何ですか？",
       "options": [
-        "1. 広い面積（めんせき）でも短時間（たんじかん）で植栽（しょくさい）が可能",
-        "2. 植栽は確実に行え、費用（ひよう）もかからない"
+        "1. <ruby>広い<rt>ひろい</rt></ruby><ruby>面積<rt>めんせき</rt></ruby>でも<ruby>短時間<rt>たんじかん</rt></ruby>で<ruby>植栽<rt>しょくさい</rt></ruby>が可能",
+        "2. <ruby>植栽<rt>しょくさい</rt></ruby>は確実に行え、<ruby>費用<rt>ひよう</rt></ruby>もかからない"
       ],
       "answer_idx": 0,
       "explanation_html": "<div class=\"exp-row\">1. <ruby>広<rt>ひろ</rt></ruby>い<ruby>面積<rt>めんせき</rt></ruby>でも<ruby>短時間<rt>たんじかん</rt></ruby>で<ruby>植栽<rt>しょくさい</rt></ruby>が可能: Lahan luas dapat ditanami dalam waktu singkat ✓</div><div class=\"exp-row\">2. <ruby>費用<rt>ひよう</rt></ruby>もかからない: Salah karena mesin tetap membutuhkan biaya pembelian/perawatan/bahan bakar</div><div class=\"exp-divider\"></div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Keunggulan menanam dengan mesin (<ruby>機械<rt>きかい</rt></ruby>) adalah <strong>efisiensi waktu dan tenaga pada lahan luas</strong>. Kekurangannya adalah biaya investasi awal dan perawatan mesin.</div>",
@@ -273,10 +273,10 @@
       "session": "Latihan Soal 1",
       "section_id": "theory",
       "question_order": 15,
-      "prompt": "人の手を使って植えることの欠点（けってん）は何ですか？",
+      "prompt": "人の手を使って<ruby>植える<rt>うえる</rt></ruby>ことの<ruby>欠点<rt>けってん</rt></ruby>は何ですか？",
       "options": [
-        "1. 苗を均一に育てるなど高度な技術が必要",
-        "2. 長い時間がかかり、腰を曲げるなどの重労働（じゅうろうどう）が必要"
+        "1. <ruby>苗<rt>なえ</rt></ruby>を均一に<ruby>育てる<rt>そだてる</rt></ruby>など高度な技術が必要",
+        "2. <ruby>長い<rt>ながい</rt></ruby>時間がかかり、腰を曲げるなどの<ruby>重労働<rt>じゅうろうどう</rt></ruby>が必要"
       ],
       "answer_idx": 1,
       "explanation_html": "<div class=\"exp-row\">1. <ruby>高度<rt>こうど</rt></ruby>な技術が必要: Bukan kekurangan utama dibanding beban fisik & waktu</div><div class=\"exp-row\">2. <ruby>長<rt>なが</rt></ruby>い<ruby>時間<rt>じかん</rt></ruby>がかかり<ruby>重労働<rt>じゅうろうどう</rt></ruby>が必要: Memakan waktu lama dan berat secara fisik (membungkuk) ✓</div><div class=\"exp-divider\"></div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Penanaman manual dengan tangan memiliki kelemahan berupa <strong>durasi kerja yang lama dan beban kerja berat (<ruby>重労働<rt>じゅうろうどう</rt></ruby>)</strong>, terutama posisi membungkuk yang berisiko menyebabkan sakit pinggang.</div>",
@@ -291,11 +291,11 @@
       "session": "Latihan Soal 1",
       "section_id": "theory",
       "question_order": 16,
-      "prompt": "水やりをしすぎるとどうなりますか？",
+      "prompt": "<ruby>水<rt>みず</rt></ruby>やりをしすぎるとどうなりますか？",
       "options": [
-        "1. 根（ね）が腐る（くさる）可能性がある",
-        "2. 新鮮な（しんせんな）植物になる",
-        "3. 植物はよく成長する"
+        "1. <ruby>根<rt>ね</rt></ruby>が<ruby>腐る<rt>くさる</rt></ruby>（くさる）<ruby>可能性<rt>かのうせい</rt></ruby>がある",
+        "2. <ruby>新鮮<rt>しんせん</rt></ruby>な（しんせんな）<ruby>植物<rt>しょくぶつ</rt></ruby>になる",
+        "3. <ruby>植物<rt>しょくぶつ</rt></ruby>はよく<ruby>成長<rt>せいちょう</rt></ruby>する"
       ],
       "answer_idx": 0,
       "explanation_html": "<div class=\"exp-row\">1. <ruby>根<rt>ね</rt></ruby>が<ruby>腐<rt>くさ</rt></ruby>る可能性がある: Akar bisa membusuk karena kekurangan oksigen (<ruby>根腐<rt>ねぐさ</rt></ruby>れ) ✓</div><div class=\"exp-row\">2. 新鮮な植物: Salah, kelebihan air justru membuat tanaman layu/rusak</div><div class=\"exp-row\">3. よく成長する: Salah, pertumbuhan justru terhambat</div><div class=\"exp-divider\"></div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Penyiraman berlebihan membuat pori-pori tanah penuh air sehingga akar kekurangan oksigen dan mengalami <strong>busuk akar (<ruby>根腐<rt>ねぐさ</rt></ruby>れ)</strong>.</div>",
@@ -310,11 +310,11 @@
       "session": "Latihan Soal 1",
       "section_id": "theory",
       "question_order": 17,
-      "prompt": "適切な水やりはいつ行われますか？",
+      "prompt": "<ruby>適切<rt>てきせつ</rt></ruby>な<ruby>水<rt>みず</rt></ruby>やりはいつ行われますか？",
       "options": [
-        "1. 朝（あさ）",
-        "2. 午後（ごご）",
-        "3. 夜（よる）"
+        "1. <ruby>朝<rt>あさ</rt></ruby>",
+        "2. <ruby>午後<rt>ごご</rt></ruby>",
+        "3. <ruby>夜<rt>よる</rt></ruby>"
       ],
       "answer_idx": 0,
       "explanation_html": "<div class=\"exp-row\">1. <ruby>朝<rt>あさ</rt></ruby>: Pagi hari — waktu terbaik sebelum suhu panas ✓</div><div class=\"exp-row\">2. <ruby>午後<rt>ごご</rt></ruby>: Siang hari — air cepat menguap dan bisa merusak daun</div><div class=\"exp-row\">3. <ruby>夜<rt>よる</rt></ruby>: Malam hari — kelembapan bertahan terlalu lama sehingga memicu penyakit jamur</div><div class=\"exp-divider\"></div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Waktu penyiraman paling ideal adalah <strong>pagi hari (<ruby>朝<rt>あさ</rt></ruby>)</strong> agar tanaman mendapat air sebelum terik matahari dan kelembapan berlebih mengering sebelum malam.</div>",
@@ -329,12 +329,12 @@
       "session": "Latihan Soal 1",
       "section_id": "theory",
       "question_order": 18,
-      "prompt": "散水（さんすい）方法に含まれないものはどれですか？",
+      "prompt": "<ruby>散水<rt>さんすい</rt></ruby><ruby>方法<rt>ほうほう</rt></ruby>に<ruby>含まれない<rt>ふくまれない</rt></ruby>ものはどれですか？",
       "options": [
-        "1. 上から水を注ぐ",
-        "2. 植物の根元に水やりをする",
-        "3. 畝（うね）に水やりをする",
-        "4. 遠隔（えんかく）水やり"
+        "1. <ruby>上<rt>うえ</rt></ruby>から<ruby>水<rt>みず</rt></ruby>を<ruby>注ぐ<rt>そそぐ</rt></ruby>",
+        "2. <ruby>植物<rt>しょくぶつ</rt></ruby>の<ruby>根元<rt>ねもと</rt></ruby>に<ruby>水<rt>みず</rt></ruby>やりをする",
+        "3. <ruby>畝<rt>うね</rt></ruby>に<ruby>水<rt>みず</rt></ruby>やりをする",
+        "4. <ruby>遠隔<rt>えんかく</rt></ruby><ruby>水<rt>みず</rt></ruby>やり"
       ],
       "answer_idx": 3,
       "explanation_html": "<div class=\"exp-row\">1. 上から水を注ぐ: Penyiraman dari atas (overhead/sprinkler)</div><div class=\"exp-row\">2. <ruby>根元<rt>ねもと</rt></ruby>に水やりをする: Penyiraman di pangkal tanaman</div><div class=\"exp-row\">3. <ruby>畝<rt>うね</rt></ruby>に水やりをする: Penyiraman melalui alur/bedengan</div><div class=\"exp-row\">4. <ruby>遠隔<rt>えんかく</rt></ruby>水やり: Bukan istilah metode dasar penyiraman tanaman ✓</div><div class=\"exp-divider\"></div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Metode penyiraman (<ruby>散水<rt>さんすい</rt></ruby>) umum dalam pertanian meliputi penyiraman dari atas, di pangkal tanaman (<ruby>根元<rt>ねもと</rt></ruby>), dan lewat alur/parit (<ruby>溝<rt>みぞ</rt></ruby>・<ruby>畝<rt>うね</rt></ruby>).</div>",
@@ -349,9 +349,9 @@
       "session": "Latihan Soal 1",
       "section_id": "theory",
       "question_order": 19,
-      "prompt": "この絵（え）の道具は何ですか？",
+      "prompt": "この<ruby>絵<rt>え</rt></ruby>の<ruby>道具<rt>どうぐ</rt></ruby>は何ですか？",
       "options": [
-        "1. 種子散布機（しゅしさんぷき）",
+        "1. <ruby>種子散布機<rt>しゅしさんぷき</rt></ruby>",
         "2. スリングスプレー",
         "3. ハンドトラクター"
       ],
@@ -368,11 +368,11 @@
       "session": "Latihan Soal 1",
       "section_id": "theory",
       "question_order": 20,
-      "prompt": "この絵（え）は何をしていますか？",
+      "prompt": "この<ruby>絵<rt>え</rt></ruby>は何をしていますか？",
       "options": [
-        "1. 植物の施肥（せひ）",
-        "2. 手植え（てうえ）",
-        "3. 植物の間伐（かんばつ）"
+        "1. <ruby>植物<rt>しょくぶつ</rt></ruby>の<ruby>施肥<rt>せひ</rt></ruby>",
+        "2. <ruby>手植え<rt>てうえ</rt></ruby>（てうえ）",
+        "3. <ruby>植物<rt>しょくぶつ</rt></ruby>の<ruby>間伐<rt>かんばつ</rt></ruby>"
       ],
       "answer_idx": 0,
       "explanation_html": "<div class=\"exp-row\">1. <ruby>植物<rt>しょくぶつ</rt></ruby>の<ruby>施肥<rt>せひ</rt></ruby>: Memberi pupuk ke tanah di sekitar tanaman ✓</div><div class=\"exp-row\">2. <ruby>手植<rt>てう</rt></ruby>え: Menanam bibit secara manual dengan tangan</div><div class=\"exp-row\">3. <ruby>間伐<rt>かんばつ</rt></ruby>: Penjarangan tanaman/pohon</div><div class=\"exp-divider\"></div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Gambar memperlihatkan tangan yang menaburkan butiran pupuk ke dekat bibit tanaman, yang disebut <strong><ruby>施肥<rt>せひ</rt></ruby> (pemupukan)</strong>.</div>",
@@ -387,7 +387,7 @@
       "session": "Latihan Soal 1",
       "section_id": "theory",
       "question_order": 21,
-      "prompt": "褐色低地土（ちゃいろていちど・茶色い低地）は主に水田（すいでん）として利用されている。",
+      "prompt": "<ruby>褐色低地土<rt>かっしょくていちど</rt></ruby>（ちゃいろていちど・茶<ruby>色<rt>いろ</rt></ruby>い低地）は主に<ruby>水田<rt>すいでん</rt></ruby>として<ruby>利用<rt>りよう</rt></ruby>されている。",
       "options": [
         "1. まる（Benar）",
         "2. ばつ（Salah）"
@@ -405,11 +405,11 @@
       "session": "Latihan Soal 1",
       "section_id": "theory",
       "question_order": 22,
-      "prompt": "土（つち）のテクスチャ（土性）に含まれないものはどれですか？",
+      "prompt": "<ruby>土<rt>つち</rt></ruby>のテクスチャ（<ruby>土<rt>つち</rt></ruby>性）に<ruby>含まれない<rt>ふくまれない</rt></ruby>ものはどれですか？",
       "options": [
-        "1. 粘土（ねんど）、粘土ローム",
+        "1. <ruby>粘土<rt>ねんど</rt></ruby>、<ruby>粘土<rt>ねんど</rt></ruby>ローム",
         "2. ペイサー・ゲルー",
-        "3. ローム、砂質（さしつ）ローム、砂（すな）"
+        "3. ローム、<ruby>砂質<rt>さしつ</rt></ruby>ローム、<ruby>砂<rt>すな</rt></ruby>"
       ],
       "answer_idx": 1,
       "explanation_html": "<div class=\"exp-row\">1. <ruby>粘土<rt>ねんど</rt></ruby>・粘土ローム: Lempung & lempung berdeb/geluh lempung (valid)</div><div class=\"exp-row\">2. ペイサー・ゲルー: Bukan istilah tekstur tanah ✓</div><div class=\"exp-row\">3. ローム・<ruby>砂質<rt>さしつ</rt></ruby>ローム・<ruby>砂<rt>すな</rt></ruby>: Geluh, geluh berpasir, dan pasir (valid)</div><div class=\"exp-divider\"></div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Klasifikasi tekstur tanah (<ruby>土性<rt>どせい</rt></ruby>) ditentukan berdasarkan perbandingan pasir (<ruby>砂<rt>すな</rt></ruby>), debu (シルト), dan lempung (<ruby>粘土<rt>ねんど</rt></ruby>).</div>",
@@ -424,11 +424,11 @@
       "session": "Latihan Soal 1",
       "section_id": "theory",
       "question_order": 23,
-      "prompt": "ほとんどの植物の栽培に適している土（つち）はどれですか？",
+      "prompt": "ほとんどの<ruby>植物<rt>しょくぶつ</rt></ruby>の<ruby>栽培<rt>さいばい</rt></ruby>に適している<ruby>土<rt>つち</rt></ruby>はどれですか？",
       "options": [
-        "1. ローム・粘土ローム（geluh / loam）",
-        "2. 粘土（ねんど）",
-        "3. 砂（すな）"
+        "1. ローム・<ruby>粘土<rt>ねんど</rt></ruby>ローム（geluh / loam）",
+        "2. <ruby>粘土<rt>ねんど</rt></ruby>",
+        "3. <ruby>砂<rt>すな</rt></ruby>"
       ],
       "answer_idx": 0,
       "explanation_html": "<div class=\"exp-row\">1. ローム・粘土ローム: Tanah geluh/loam — seimbang antara drainase, udara, dan kemampuan simpan air/hara ✓</div><div class=\"exp-row\">2. <ruby>粘土<rt>ねんど</rt></ruby>: Tanah lempung terlalu padat & drainase kurang baik</div><div class=\"exp-row\">3. <ruby>砂<rt>すな</rt></ruby>: Tanah pasir terlalu cepat kering & kurang menyimpan unsur hara</div><div class=\"exp-divider\"></div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Tanah <strong>geluh (ローム / loam)</strong> dan geluh lempung paling ideal untuk budidaya tanaman karena keseimbangan yang baik antara penahan air (<ruby>保水性<rt>ほすいせい</rt></ruby>), drainase (<ruby>排水性<rt>はいすいせい</rt></ruby>), dan sirkulasi udara.</div>",
@@ -443,12 +443,12 @@
       "session": "Latihan Soal 1",
       "section_id": "theory",
       "question_order": 24,
-      "prompt": "日本の主要な土壌（どじょう）グループではないものはどれですか？",
+      "prompt": "日本の<ruby>主要<rt>しゅよう</rt></ruby>な<ruby>土壌<rt>どじょう</rt></ruby>グループではないものはどれですか？",
       "options": [
-        "1. アンドソル（黒ボク土）",
-        "2. 褐色低地土（茶色の低地土壌）",
-        "3. 高地（こうち）",
-        "4. グライ土"
+        "1. アンドソル（<ruby>黒ボク土<rt>くろぼくど</rt></ruby>）",
+        "2. <ruby>褐色低地土<rt>かっしょくていちど</rt></ruby>（茶<ruby>色<rt>いろ</rt></ruby>の<ruby>低地土<rt>ていちど</rt></ruby>壌）",
+        "3. <ruby>高地<rt>こうち</rt></ruby>",
+        "4. グライ<ruby>土<rt>つち</rt></ruby>"
       ],
       "answer_idx": 2,
       "explanation_html": "<div class=\"exp-row\">1. アンドソル: Tanah vulkanik Andosol (<ruby>黒ボク土<rt>くろぼくど</rt></ruby>) — kelompok utama</div><div class=\"exp-row\">2. <ruby>褐色低地土<rt>かっしょくていちど</rt></ruby>: Tanah dataran rendah coklat — kelompok utama</div><div class=\"exp-row\">3. <ruby>高地<rt>こうち</rt></ruby>: Berarti dataran tinggi (topografi), bukan nama kelompok tanah ✓</div><div class=\"exp-row\">4. グライ土: Tanah Gley (tergenang air/sawah) — kelompok utama</div><div class=\"exp-divider\"></div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Tiga kelompok tanah pertanian utama di Jepang adalah <strong>Andosol (<ruby>黒ボク土<rt>くろぼくど</rt></ruby>), tanah dataran rendah coklat/abu-abu (<ruby>低地土<rt>ていちど</rt></ruby>), dan tanah gley (グライ土)</strong>. <ruby>高地<rt>こうち</rt></ruby> adalah istilah ketinggian lahan, bukan jenis tanah.</div>",
@@ -463,7 +463,7 @@
       "session": "Latihan Soal 1",
       "section_id": "theory",
       "question_order": 25,
-      "prompt": "日本の畑（はたけ）の約半分はアンドソル（黒ボク土）土壌である。",
+      "prompt": "日本の<ruby>畑<rt>はたけ</rt></ruby>の<ruby>約半分<rt>やくはんぶん</rt></ruby>はアンドソル（<ruby>黒ボク土<rt>くろぼくど</rt></ruby>）<ruby>土壌<rt>どじょう</rt></ruby>である。",
       "options": [
         "1. まる（Benar）",
         "2. ばつ（Salah）"
@@ -481,7 +481,7 @@
       "session": "Latihan Soal 1",
       "section_id": "theory",
       "question_order": 26,
-      "prompt": "灰色低地土（はいいろていちど）は、排水の良い扇状地や平坦な土地に広がり、土の層は灰色で、田んぼ（水田）に使われる。",
+      "prompt": "<ruby>灰色低地土<rt>はいいろていちど</rt></ruby>は、<ruby>排水<rt>はいすい</rt></ruby>の<ruby>良い<rt>よい</rt></ruby><ruby>扇状地<rt>せんじょうち</rt></ruby>や<ruby>平坦<rt>へいたん</rt></ruby>な<ruby>土地<rt>とち</rt></ruby>に広がり、<ruby>土<rt>つち</rt></ruby>の<ruby>層<rt>そう</rt></ruby>は<ruby>灰<rt>はい</rt></ruby><ruby>色<rt>いろ</rt></ruby>で、<ruby>田んぼ<rt>たんぼ</rt></ruby>（<ruby>水田<rt>すいでん</rt></ruby>）に使われる。",
       "options": [
         "1. まる（Benar）",
         "2. ばつ（Salah）"
@@ -499,11 +499,11 @@
       "session": "Latihan Soal 1",
       "section_id": "theory",
       "question_order": 27,
-      "prompt": "この写真の水やり方法はどれですか？",
+      "prompt": "この<ruby>写真<rt>しゃしん</rt></ruby>の<ruby>水<rt>みず</rt></ruby>やり<ruby>方法<rt>ほうほう</rt></ruby>はどれですか？",
       "options": [
-        "1. 溝（みぞ）の中の水やり",
-        "2. 上から水やり",
-        "3. 植物の根元に水やりをする"
+        "1. <ruby>溝<rt>みぞ</rt></ruby>の中の<ruby>水<rt>みず</rt></ruby>やり",
+        "2. <ruby>上<rt>うえ</rt></ruby>から<ruby>水<rt>みず</rt></ruby>やり",
+        "3. <ruby>植物<rt>しょくぶつ</rt></ruby>の<ruby>根元<rt>ねもと</rt></ruby>に<ruby>水<rt>みず</rt></ruby>やりをする"
       ],
       "answer_idx": 0,
       "explanation_html": "<div class=\"exp-row\">1. <ruby>溝<rt>みぞ</rt></ruby>の中の水やり: Penyiraman di alur/parit di antara bedengan ✓</div><div class=\"exp-row\">2. 上から水やり: Penyiraman dari atas (seperti hujan/sprinkler)</div><div class=\"exp-row\">3. <ruby>根元<rt>ねもと</rt></ruby>に水やり: Penyiraman langsung ke pangkal tiap tanaman</div><div class=\"exp-divider\"></div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Pada gambar terlihat air dialirkan di dalam <strong>parit/alur (<ruby>溝<rt>みぞ</rt></ruby>)</strong> di antara barisan tanaman, sehingga disebut metode penyiraman alur (furrow irrigation).</div>",
@@ -518,10 +518,10 @@
       "session": "Latihan Soal 1",
       "section_id": "theory",
       "question_order": 28,
-      "prompt": "この絵（え）の装置は何ですか？",
+      "prompt": "この<ruby>絵<rt>え</rt></ruby>の装置は何ですか？",
       "options": [
-        "1. 大きな口（おおきなくち）",
-        "2. 水位計（すいけい）",
+        "1. 大きな<ruby>口<rt>おおきなくち</rt></ruby>",
+        "2. <ruby>水位計<rt>すいけい</rt></ruby>",
         "3. スプリンクラー"
       ],
       "answer_idx": 2,
@@ -537,7 +537,7 @@
       "session": "Latihan Soal 1",
       "section_id": "theory",
       "question_order": 29,
-      "prompt": "お茶（おちゃ）とブルーベリーはどのくらいの pH に適していますか？",
+      "prompt": "お<ruby>茶<rt>おちゃ</rt></ruby>とブルーベリーはどのくらいの pH に適していますか？",
       "options": [
         "1. 5,0 から 6,5",
         "2. 4,5 から 5,5",
@@ -556,11 +556,11 @@
       "session": "Latihan Soal 1",
       "section_id": "theory",
       "question_order": 30,
-      "prompt": "この絵（え）の道具は何ですか？",
+      "prompt": "この<ruby>絵<rt>え</rt></ruby>の<ruby>道具<rt>どうぐ</rt></ruby>は何ですか？",
       "options": [
         "1. シャベル",
         "2. フォークホー",
-        "3. 鍬（くわ）"
+        "3. <ruby>鍬<rt>くわ</rt></ruby>"
       ],
       "answer_idx": 1,
       "explanation_html": "<div class=\"exp-row\">1. シャベル: Sekop dengan bilah pipih lebar</div><div class=\"exp-row\">2. フォークホー: Garpu tanah / cangkul garpu bergigi ✓</div><div class=\"exp-row\">3. <ruby>鍬<rt>くわ</rt></ruby>: Cangkul dengan bilah datar</div><div class=\"exp-divider\"></div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Alat pada gambar memiliki beberapa gigi logam lurus memanjang yang disebut <strong>フォークホー (garpu tanah / fork hoe)</strong>, digunakan untuk menggemburkan tanah keras atau menggali umbi.</div>",
@@ -575,7 +575,7 @@
       "session": "Latihan Soal 1",
       "section_id": "theory",
       "question_order": 31,
-      "prompt": "耕耘作業だけでなく、収穫、害虫駆除、種子の散布、運搬などにも使用できる多用途の機械はトラクターである。",
+      "prompt": "<ruby>耕耘作業<rt>こううんさぎょう</rt></ruby>だけでなく、<ruby>収穫<rt>しゅうかく</rt></ruby>、<ruby>害虫駆除<rt>がいちゅうくじょ</rt></ruby>、<ruby>種<rt>たね</rt></ruby>子の<ruby>散布<rt>さんぷ</rt></ruby>、<ruby>運搬<rt>うんぱん</rt></ruby>などにも<ruby>使用<rt>しよう</rt></ruby>できる<ruby>多用途<rt>たようと</rt></ruby>の<ruby>機械<rt>きかい</rt></ruby>はトラクターである。",
       "options": [
         "1. まる（Benar）",
         "2. ばつ（Salah）"
@@ -593,7 +593,7 @@
       "session": "Latihan Soal 1",
       "section_id": "theory",
       "question_order": 32,
-      "prompt": "トラクターはロータリーとプラウを備えた耕起用（こうきよう）に装備されています。",
+      "prompt": "トラクターはロータリーとプラウを<ruby>備えた<rt>そなえた</rt></ruby><ruby>耕起用<rt>こうきよう</rt></ruby>に<ruby>装備<rt>そうび</rt></ruby>されています。",
       "options": [
         "1. まる（Benar）",
         "2. ばつ（Salah）"
@@ -611,11 +611,11 @@
       "session": "Latihan Soal 1",
       "section_id": "theory",
       "question_order": 33,
-      "prompt": "この絵（え）の機械は何ですか？",
+      "prompt": "この<ruby>絵<rt>え</rt></ruby>の<ruby>機械<rt>きかい</rt></ruby>は何ですか？",
       "options": [
         "1. ロータリーフォーク",
         "2. ハンドトラクター",
-        "3. 人間（にんげん）が運転（うんてん）するトラクター"
+        "3. <ruby>人間<rt>にんげん</rt></ruby>が<ruby>運転<rt>うんてん</rt></ruby>するトラクター"
       ],
       "answer_idx": 2,
       "explanation_html": "<div class=\"exp-row\">1. ロータリーフォーク: Garpu putar (implemen tambahan)</div><div class=\"exp-row\">2. ハンドトラクター: Traktor tangan (operator berjalan di belakang)</div><div class=\"exp-row\">3. <ruby>人間<rt>にんげん</rt></ruby>が<ruby>運転<rt>うんてん</rt></ruby>するトラクター: Traktor roda empat yang dikendarai operator ✓</div><div class=\"exp-divider\"></div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Gambar menunjukkan <strong>traktor roda empat yang dikendarai operator (<ruby>乗用<rt>じょうよう</rt></ruby>トラクター / <ruby>人間<rt>にんげん</rt></ruby>が<ruby>運転<rt>うんてん</rt></ruby>するトラクター)</strong>, bukan traktor tangan.</div>",
@@ -630,11 +630,11 @@
       "session": "Latihan Soal 1",
       "section_id": "theory",
       "question_order": 34,
-      "prompt": "肥料（ひりょう）の3要素（窒素・リン酸・カリウム）に含まれないものはどれですか？",
+      "prompt": "<ruby>肥料<rt>ひりょう</rt></ruby>の3<ruby>要素<rt>ようそ</rt></ruby>（<ruby>窒素<rt>ちっそ</rt></ruby>・<ruby>リン酸<rt>りんさん</rt></ruby>・カリウム）に<ruby>含まれない<rt>ふくまれない</rt></ruby>ものはどれですか？",
       "options": [
-        "1. 窒素（ちっそ）",
-        "2. リン酸（りんさん・fosfor）",
-        "3. 炭水化物（たんすいかぶつ）",
+        "1. <ruby>窒素<rt>ちっそ</rt></ruby>",
+        "2. <ruby>リン酸<rt>りんさん</rt></ruby>（りんさん・fosfor）",
+        "3. <ruby>炭水化物<rt>たんすいかぶつ</rt></ruby>",
         "4. カリウム"
       ],
       "answer_idx": 2,
@@ -650,7 +650,7 @@
       "session": "Latihan Soal 1",
       "section_id": "theory",
       "question_order": 35,
-      "prompt": "窒素（ちっそ）が多すぎると、植物はたるんだ状態（軟弱）に成長します。",
+      "prompt": "<ruby>窒素<rt>ちっそ</rt></ruby>が多すぎると、<ruby>植物<rt>しょくぶつ</rt></ruby>はたるんだ<ruby>状態<rt>じょうたい</rt></ruby>（<ruby>軟弱<rt>なんじゃく</rt></ruby>）に<ruby>成長<rt>せいちょう</rt></ruby>します。",
       "options": [
         "1. まる（Benar）",
         "2. ばつ（Salah）"
@@ -668,11 +668,11 @@
       "session": "Latihan Soal 1",
       "section_id": "theory",
       "question_order": 36,
-      "prompt": "ベッドメイキング（畝作り・うねづくり）の目的は何ですか？",
+      "prompt": "ベッドメイキング（<ruby>畝<rt>うね</rt></ruby>作り・うねづくり）の<ruby>目的<rt>もくてき</rt></ruby>は何ですか？",
       "options": [
-        "1. 排水（はいすい）機能と換気（かんき）機能を向上させます",
-        "2. 地面（じめん）を高くするだけ",
-        "3. 土地（とち）が自然に肥沃になるように"
+        "1. <ruby>排水<rt>はいすい</rt></ruby><ruby>機能<rt>きのう</rt></ruby>と<ruby>換気<rt>かんき</rt></ruby><ruby>機能<rt>きのう</rt></ruby>を<ruby>向上<rt>こうじょう</rt></ruby>させます",
+        "2. <ruby>地面<rt>じめん</rt></ruby>を高くするだけ",
+        "3. <ruby>土地<rt>とち</rt></ruby>が自然に<ruby>肥沃<rt>ひよく</rt></ruby>になるように"
       ],
       "answer_idx": 0,
       "explanation_html": "<div class=\"exp-row\">1. <ruby>排水<rt>はいすい</rt></ruby>と<ruby>換気<rt>かんき</rt></ruby>を<ruby>向上<rt>こうじょう</rt></ruby>: Memperbaiki drainase air dan sirkulasi udara di area akar ✓</div><div class=\"exp-row\">2. 地面を高くするだけ: Meninggikan tanah adalah caranya, bukan tujuan utamanya</div><div class=\"exp-row\">3. 肥沃になるように: Kesuburan berasal dari pupuk/kompos, bukan semata bentuk bedengan</div><div class=\"exp-divider\"></div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Tujuan utama pembuatan bedengan (<ruby>畝作<rt>うねづく</rt></ruby>り / bed making) adalah meningkatkan <strong>drainase air (<ruby>排水<rt>はいすい</rt></ruby>) dan sirkulasi udara/ventilasi tanah (<ruby>換気<rt>かんき</rt></ruby>)</strong> agar akar tidak tergenang dan bebas bernapas.</div>",
@@ -687,9 +687,9 @@
       "session": "Latihan Soal 1",
       "section_id": "theory",
       "question_order": 37,
-      "prompt": "温室内（おんしつない）での受粉用（じゅふんよう）に使用できる昆虫は何ですか？",
+      "prompt": "<ruby>温室内<rt>おんしつない</rt></ruby>での<ruby>受粉用<rt>じゅふんよう</rt></ruby>に<ruby>使用<rt>しよう</rt></ruby>できる<ruby>昆虫<rt>こんちゅう</rt></ruby>は何ですか？",
       "options": [
-        "1. 蟻（あり）",
+        "1. <ruby>蟻<rt>あり</rt></ruby>",
         "2. マルハナバチ（たわわなハチ・lebah kumbang）",
         "3. ゴキブリ"
       ],
@@ -706,11 +706,11 @@
       "session": "Latihan Soal 1",
       "section_id": "theory",
       "question_order": 38,
-      "prompt": "小枝（こえだ）バインダー（誘引・結束）の機能は何ですか？",
+      "prompt": "<ruby>小枝<rt>こえだ</rt></ruby>バインダー（誘引・結束）の<ruby>機能<rt>きのう</rt></ruby>は何ですか？",
       "options": [
-        "1. 植物が丈夫（じょうぶ）になり倒れないようにする",
-        "2. 植物は倒れず、枝もしっかりしない",
-        "3. 風をまったく受けないようにする"
+        "1. <ruby>植物<rt>しょくぶつ</rt></ruby>が<ruby>丈夫<rt>じょうぶ</rt></ruby>になり<ruby>倒れない<rt>たおれない</rt></ruby>ようにする",
+        "2. <ruby>植物<rt>しょくぶつ</rt></ruby>は<ruby>倒れず<rt>たおれず</rt></ruby>、<ruby>枝<rt>えだ</rt></ruby>もしっかりしない",
+        "3. <ruby>風<rt>かぜ</rt></ruby>をまったく受けないようにする"
       ],
       "answer_idx": 0,
       "explanation_html": "<div class=\"exp-row\">1. <ruby>植物<rt>しょくぶつ</rt></ruby>が<ruby>丈夫<rt>じょうぶ</rt></ruby>になり倒れないように: Menopang cabang agar kuat dan tidak rebah ✓</div><div class=\"exp-row\">2. 枝もしっかりしない: Bertentangan dengan fungsi pengikat ranting</div><div class=\"exp-row\">3. 風を受けないように: Tidak bisa menghalangi angin sepenuhnya</div><div class=\"exp-divider\"></div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Pengikat ranting (<ruby>誘引<rt>ゆういん</rt></ruby> / biner cabang) berfungsi mengikat batang atau cabang ke ajir/tali supaya <strong>tanaman tumbuh kuat, rapi, dan tidak mudah patah/roboh</strong>.</div>",
@@ -725,11 +725,11 @@
       "session": "Latihan Soal 1",
       "section_id": "theory",
       "question_order": 39,
-      "prompt": "トマトの収穫（しゅうかく）の目安（めやす）は何ですか？",
+      "prompt": "トマトの<ruby>収穫<rt>しゅうかく</rt></ruby>の<ruby>目安<rt>めやす</rt></ruby>は何ですか？",
       "options": [
-        "1. 色（いろ）",
-        "2. 高さ（たかさ）",
-        "3. 果実の長さ（ながさ）"
+        "1. <ruby>色<rt>いろ</rt></ruby>",
+        "2. <ruby>高さ<rt>たかさ</rt></ruby>（たかさ）",
+        "3. <ruby>果実<rt>かじつ</rt></ruby>の<ruby>長さ<rt>ながさ</rt></ruby>（ながさ）"
       ],
       "answer_idx": 0,
       "explanation_html": "<div class=\"exp-row\">1. <ruby>色<rt>いろ</rt></ruby>: Warna merah pada buah tomat adalah indikator utama panen ✓</div><div class=\"exp-row\">2. <ruby>高<rt>たか</rt></ruby>さ: Tinggi dipakai untuk sayuran daun seperti bayam</div><div class=\"exp-row\">3. <ruby>果実<rt>かじつ</rt></ruby>の長さ: Panjang buah dipakai untuk mentimun</div><div class=\"exp-divider\"></div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Indikator panen (<ruby>収穫<rt>しゅうかく</rt></ruby>の<ruby>目安<rt>めやす</rt></ruby>) untuk <strong>tomat</strong> adalah perubahan <strong>warna (<ruby>色<rt>いろ</rt></ruby>)</strong> buah menjadi merah merata (biasanya merah muda/kemerahan sesuai kebutuhan pasar).</div>",
@@ -744,11 +744,11 @@
       "session": "Latihan Soal 1",
       "section_id": "theory",
       "question_order": 40,
-      "prompt": "キュウリの収穫（しゅうかく）の目安（めやす）は何ですか？",
+      "prompt": "キュウリの<ruby>収穫<rt>しゅうかく</rt></ruby>の<ruby>目安<rt>めやす</rt></ruby>は何ですか？",
       "options": [
-        "1. 色（いろ）",
-        "2. 高さ（たかさ）",
-        "3. 果実（かじつ）の長さ（ながさ）"
+        "1. <ruby>色<rt>いろ</rt></ruby>",
+        "2. <ruby>高さ<rt>たかさ</rt></ruby>（たかさ）",
+        "3. <ruby>果実<rt>かじつ</rt></ruby>の<ruby>長さ<rt>ながさ</rt></ruby>（ながさ）"
       ],
       "answer_idx": 2,
       "explanation_html": "<div class=\"exp-row\">1. <ruby>色<rt>いろ</rt></ruby>: Dipakai untuk tomat/buah yang berubah warna</div><div class=\"exp-row\">2. <ruby>高<rt>たか</rt></ruby>さ: Dipakai untuk sayuran daun seperti bayam</div><div class=\"exp-row\">3. <ruby>果実<rt>かじつ</rt></ruby>の<ruby>長<rt>なが</rt></ruby>さ: Panjang buah (sekitar 20–22 cm di Jepang) adalah indikator panen timun ✓</div><div class=\"exp-divider\"></div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Indikator panen <strong>mentimun (キュウリ)</strong> adalah <strong>panjang buah (<ruby>果実<rt>かじつ</rt></ruby>の<ruby>長<rt>なが</rt></ruby>さ)</strong>, agar buah dipetik saat masih renyah dan belum terlalu tua/berbiji keras.</div>",
@@ -763,11 +763,11 @@
       "session": "Latihan Soal 1",
       "section_id": "theory",
       "question_order": 41,
-      "prompt": "果物（くだもの）の剪定・摘果（せんてい・てきか）の機能ではないものはどれですか？",
+      "prompt": "<ruby>果物<rt>くだもの</rt></ruby>の<ruby>剪定<rt>せんてい</rt></ruby>・<ruby>摘果<rt>てきか</rt></ruby>（せんてい・てきか）の<ruby>機能<rt>きのう</rt></ruby>ではないものはどれですか？",
       "options": [
-        "1. 残った果実に栄養分（えいようぶん）と水分（すいぶん）を濃縮する",
-        "2. 果物の数をどんどん多く成長させる",
-        "3. 高品質（こうひんしつ）の果物を育てる"
+        "1. <ruby>残った<rt>のこった</rt></ruby><ruby>果実<rt>かじつ</rt></ruby>に<ruby>栄養分<rt>えいようぶん</rt></ruby>と<ruby>水分<rt>すいぶん</rt></ruby>を<ruby>濃縮<rt>のうしゅく</rt></ruby>する",
+        "2. <ruby>果物<rt>くだもの</rt></ruby>の数をどんどん多く<ruby>成長<rt>せいちょう</rt></ruby>させる",
+        "3. <ruby>高品質<rt>こうひんしつ</rt></ruby>の<ruby>果物<rt>くだもの</rt></ruby>を<ruby>育てる<rt>そだてる</rt></ruby>"
       ],
       "answer_idx": 1,
       "explanation_html": "<div class=\"exp-row\">1. <ruby>栄養分<rt>えいようぶん</rt></ruby>と<ruby>水分<rt>すいぶん</rt></ruby>を濃縮: Benar fungsi pemangkasan/penjarangan buah</div><div class=\"exp-row\">2. 数をどんどん多く成長させる: Salah — tujuannya justru mengurangi jumlah buah agar sisa buah besar & manis ✓</div><div class=\"exp-row\">3. <ruby>高品質<rt>こうひんしつ</rt></ruby>の果物を育てる: Benar fungsi utama untuk mutu panen tinggi</div><div class=\"exp-divider\"></div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Pemangkasan dan penjarangan buah (<ruby>剪定<rt>せんてい</rt></ruby>・<ruby>摘果<rt>てきか</rt></ruby>) dilakukan untuk <strong>mengurangi jumlah buah</strong> supaya air dan nutrisi terkonsentrasi pada buah terpilih, menghasilkan ukuran besar dan kualitas tinggi.</div>",
@@ -782,11 +782,11 @@
       "session": "Latihan Soal 1",
       "section_id": "theory",
       "question_order": 42,
-      "prompt": "ほうれん草（そう）の収穫（しゅうかく）の目安（めやす）は何ですか？",
+      "prompt": "ほうれん<ruby>草<rt>そう</rt></ruby>の<ruby>収穫<rt>しゅうかく</rt></ruby>の<ruby>目安<rt>めやす</rt></ruby>は何ですか？",
       "options": [
-        "1. 色（いろ）",
-        "2. 高さ（たかさ）",
-        "3. 果実の長さ（ながさ）"
+        "1. <ruby>色<rt>いろ</rt></ruby>",
+        "2. <ruby>高さ<rt>たかさ</rt></ruby>（たかさ）",
+        "3. <ruby>果実<rt>かじつ</rt></ruby>の<ruby>長さ<rt>ながさ</rt></ruby>（ながさ）"
       ],
       "answer_idx": 1,
       "explanation_html": "<div class=\"exp-row\">1. <ruby>色<rt>いろ</rt></ruby>: Bukan indikator utama bayam</div><div class=\"exp-row\">2. <ruby>高<rt>たか</rt></ruby>さ: Tinggi tanaman (sekitar 20–25 cm) adalah patokan panen bayam ✓</div><div class=\"exp-row\">3. <ruby>果実<rt>かじつ</rt></ruby>の長さ: Bayam dipanen daunnya, bukan buahnya</div><div class=\"exp-divider\"></div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Indikator panen sayuran daun seperti <strong>bayam (ほうれん<ruby>草<rt>そう</rt></ruby>)</strong> adalah <strong>tinggi tanaman (<ruby>高<rt>たか</rt></ruby>さ / 草丈)</strong>, biasanya sekitar 20–25 cm agar daun masih lembut dan segar.</div>",
@@ -801,10 +801,10 @@
       "session": "Latihan Soal 1",
       "section_id": "theory",
       "question_order": 43,
-      "prompt": "この絵（え）の道具は何ですか？",
+      "prompt": "この<ruby>絵<rt>え</rt></ruby>の<ruby>道具<rt>どうぐ</rt></ruby>は何ですか？",
       "options": [
-        "1. 草刈り機（くさかりき）",
-        "2. 収穫用ハサミ（しゅうかくようハサミ）",
+        "1. 草刈り<ruby>機<rt>くさかりき</rt></ruby>",
+        "2. <ruby>収穫用<rt>しゅうかくよう</rt></ruby>ハサミ（しゅうかくようハサミ）",
         "3. アイロンはさみ"
       ],
       "answer_idx": 1,
@@ -820,9 +820,9 @@
       "session": "Latihan Soal 1",
       "section_id": "theory",
       "question_order": 44,
-      "prompt": "この絵（え）は何ですか？",
+      "prompt": "この<ruby>絵<rt>え</rt></ruby>は何ですか？",
       "options": [
-        "1. 箱・コンテナ（はこ）",
+        "1. <ruby>箱<rt>はこ</rt></ruby>・コンテナ（はこ）",
         "2. レセプタクル",
         "3. カート"
       ],
@@ -839,10 +839,10 @@
       "session": "Latihan Soal 1",
       "section_id": "theory",
       "question_order": 45,
-      "prompt": "この絵（え）は何ですか？",
+      "prompt": "この<ruby>絵<rt>え</rt></ruby>は何ですか？",
       "options": [
-        "1. 収穫（しゅうかく）バッグ",
-        "2. ビニール袋（ふくろ）"
+        "1. <ruby>収穫<rt>しゅうかく</rt></ruby>バッグ",
+        "2. ビニール<ruby>袋<rt>ふくろ</rt></ruby>"
       ],
       "answer_idx": 0,
       "explanation_html": "<div class=\"exp-row\">1. <ruby>収穫<rt>しゅうかく</rt></ruby>バッグ: Tas panen berbahan kain/kanvas kuat yang disandang di bahu atau pinggang ✓</div><div class=\"exp-row\">2. ビニール<ruby>袋<rt>ぶくろ</rt></ruby>: Kantong plastik tipis</div><div class=\"exp-divider\"></div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Gambar adalah <strong>tas panen (<ruby>収穫<rt>しゅうかく</rt></ruby>バッグ)</strong> berbahan kanvas tebal agar kedua tangan pekerja tetap bebas saat memetik buah atau sayur.</div>",
@@ -857,11 +857,11 @@
       "session": "Latihan Soal 1",
       "section_id": "theory",
       "question_order": 46,
-      "prompt": "この絵（え）の機械は何ですか？",
+      "prompt": "この<ruby>絵<rt>え</rt></ruby>の<ruby>機械<rt>きかい</rt></ruby>は何ですか？",
       "options": [
-        "1. 稲刈り機（いねかりき）と脱穀機（だっこっき）",
-        "2. 野菜収穫機（やさいしゅうかくき）",
-        "3. 米乾燥機（こめかんそうき）"
+        "1. 稲刈り<ruby>機<rt>いねかりき</rt></ruby>と<ruby>脱穀機<rt>だっこっき</rt></ruby>",
+        "2. <ruby>野菜収穫機<rt>やさいしゅうかくき</rt></ruby>",
+        "3. <ruby>米乾燥機<rt>こめかんそうき</rt></ruby>"
       ],
       "answer_idx": 2,
       "explanation_html": "<div class=\"exp-row\">1. <ruby>稲刈<rt>いねか</rt></ruby>り<ruby>機<rt>き</rt></ruby>と<ruby>脱穀機<rt>だっこっき</rt></ruby>: Mesin pemanen dan perontok padi (combine harvester)</div><div class=\"exp-row\">2. <ruby>野菜収穫機<rt>やさいしゅうかくき</rt></ruby>: Mesin pemanen sayuran</div><div class=\"exp-row\">3. <ruby>米乾燥機<rt>こめかんそうき</rt></ruby>: Mesin pengering gabah/padi (dryer box) ✓</div><div class=\"exp-divider\"></div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Gambar adalah mesin bak persegi dengan corong pemasukan untuk mengeringkan gabah setelah panen, yaitu <strong>mesin pengering beras/padi (<ruby>米乾燥機<rt>こめかんそうき</rt></ruby>)</strong>.</div>",
@@ -876,11 +876,11 @@
       "session": "Latihan Soal 1",
       "section_id": "theory",
       "question_order": 47,
-      "prompt": "この絵（え）の機械は何ですか？",
+      "prompt": "この<ruby>絵<rt>え</rt></ruby>の<ruby>機械<rt>きかい</rt></ruby>は何ですか？",
       "options": [
-        "1. 稲刈り機（いねかりき）と脱穀機（だっこっき）",
-        "2. タマネギ収穫機（しゅうかくき）",
-        "3. 米乾燥機（こめかんそうき）"
+        "1. 稲刈り<ruby>機<rt>いねかりき</rt></ruby>と<ruby>脱穀機<rt>だっこっき</rt></ruby>",
+        "2. タマネギ<ruby>収穫機<rt>しゅうかくき</rt></ruby>",
+        "3. <ruby>米乾燥機<rt>こめかんそうき</rt></ruby>"
       ],
       "answer_idx": 0,
       "explanation_html": "<div class=\"exp-row\">1. <ruby>稲刈<rt>いねか</rt></ruby>り<ruby>機<rt>き</rt></ruby>と<ruby>脱穀機<rt>だっこっき</rt></ruby>: Combine harvester — memotong & merontokkan padi sekaligus di sawah ✓</div><div class=\"exp-row\">2. タマネギ<ruby>収穫機<rt>しゅうかくき</rt></ruby>: Mesin pemanen bawang bombay</div><div class=\"exp-row\">3. <ruby>米乾燥機<rt>こめかんそうき</rt></ruby>: Mesin pengering gabah (dalam ruangan)</div><div class=\"exp-divider\"></div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Gambar memperlihatkan <strong>combine harvester (<ruby>稲刈<rt>いねか</rt></ruby>り<ruby>機<rt>き</rt></ruby>・<ruby>脱穀機<rt>だっこっき</rt></ruby> / コンバイン)</strong> yang bekerja langsung di sawah untuk memanen sekaligus merontokkan butiran padi.</div>",
@@ -895,11 +895,11 @@
       "session": "Latihan Soal 1",
       "section_id": "theory",
       "question_order": 48,
-      "prompt": "こんにゃくは植物のどの部分（どこ）から作られますか？",
+      "prompt": "こんにゃくは<ruby>植物<rt>しょくぶつ</rt></ruby>のどの<ruby>部分<rt>どこ</rt></ruby>から<ruby>作られます<rt>つくられます</rt></ruby>か？",
       "options": [
-        "1. 茹（ゆ）でたヤムイモ",
-        "2. 塊茎（かいけい・umbi batang）",
-        "3. グリルした塊茎（かいけい）"
+        "1. <ruby>茹<rt>ゆ</rt></ruby>でたヤムイモ",
+        "2. <ruby>塊茎<rt>かいけい</rt></ruby>（かいけい・umbi batang）",
+        "3. グリルした<ruby>塊茎<rt>かいけい</rt></ruby>"
       ],
       "answer_idx": 1,
       "explanation_html": "<div class=\"exp-row\">1. <ruby>茹<rt>ゆ</rt></ruby>でたヤムイモ: Bukan bahan baku utama konnyaku</div><div class=\"exp-row\">2. <ruby>塊茎<rt>かいけい</rt></ruby>: Umbi batang/corm dari tanaman konnyaku-imo ✓</div><div class=\"exp-row\">3. グリルした<ruby>塊茎<rt>かいけい</rt></ruby>: Konnyaku tidak dibuat dengan cara dipanggang/dibakar</div><div class=\"exp-divider\"></div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\"><strong>Konnyaku (こんにゃく)</strong> dibuat dari tepung <strong>umbi batang (<ruby>塊茎<rt>かいけい</rt></ruby>)</strong> tanaman konnyaku-imo (コンニャクイモ), bukan dari umbi bakar.</div>",
@@ -914,16 +914,16 @@
       "session": "Latihan Soal 1",
       "section_id": "practical",
       "question_order": 1,
-      "prompt": "A: 何を作りますか？　B: 野菜（やさい）を作ります。",
+      "prompt": "A: 何を作りますか？　B: <ruby>野菜<rt>やさい</rt></ruby>を作ります。",
       "options": [
         "1. バナナ、リンゴ、ぶどう",
-        "2. 卵（たまご）",
-        "3. 肉（にく）、ソーセージ",
+        "2. <ruby>卵<rt>たまご</rt></ruby>",
+        "3. <ruby>肉<rt>にく</rt></ruby>、ソーセージ",
         "4. トマト、ナス、にんじん"
       ],
       "answer_idx": 3,
       "explanation_html": "<div class=\"exp-row\">1. バナナ・リンゴ・ぶどう: Buah-buahan (果物)</div><div class=\"exp-row\">2. <ruby>卵<rt>たまご</rt></ruby>: Telur</div><div class=\"exp-row\">3. <ruby>肉<rt>にく</rt></ruby>・ソーセージ: Daging dan sosis</div><div class=\"exp-row\">4. トマト・ナス・にんじん: Sayuran (tomat, terong, wortel) ✓</div><div class=\"exp-divider\"></div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\">Kata <strong><ruby>野菜<rt>やさい</rt></ruby></strong> berarti <strong>sayuran</strong>. Tomat, terong (ナス), dan wortel (にんじん) semuanya termasuk sayuran.</div>",
-      "mondai_header": "現場の日本語（Bahasa Jepang & Instruksi Kerja Pertanian・22 soal）— Pilih gambar atau jawaban yang sesuai dengan instruksi.",
+      "mondai_header": "<ruby>現場の日本語<rt>げんばのにほんご</rt></ruby>（Bahasa Jepang & Instruksi Kerja Pertanian・22 soal）— Pilih gambar atau jawaban yang sesuai dengan instruksi.",
       "audio_url": "",
       "audio_label": "",
       "image_url": ""
@@ -934,7 +934,7 @@
       "session": "Latihan Soal 1",
       "section_id": "practical",
       "question_order": 2,
-      "prompt": "A: あのぼうしを取ってください。　B: このぼうしですか？　A: はい、ありがとうございます。",
+      "prompt": "A: あのぼうしを<ruby>取ってください<rt>とってください</rt></ruby>。　B: このぼうしですか？　A: はい、ありがとうございます。",
       "options": [
         "1. A",
         "2. B",
@@ -954,7 +954,7 @@
       "session": "Latihan Soal 1",
       "section_id": "practical",
       "question_order": 3,
-      "prompt": "A: どこに置きますか？　B: …　A: 椅子（いす）の上ですね、わかりました。",
+      "prompt": "A: どこに<ruby>置きます<rt>おきます</rt></ruby>か？　B: …　A: <ruby>椅子<rt>いす</rt></ruby>の<ruby>上<rt>うえ</rt></ruby>ですね、わかりました。",
       "options": [
         "1. A",
         "2. B",
@@ -974,7 +974,7 @@
       "session": "Latihan Soal 1",
       "section_id": "practical",
       "question_order": 4,
-      "prompt": "A: これ、長いですか？　B: うん、ちょっと長い（ながい）ですね。",
+      "prompt": "A: これ、<ruby>長い<rt>ながい</rt></ruby>ですか？　B: うん、ちょっと<ruby>長い<rt>ながい</rt></ruby>（ながい）ですね。",
       "options": [
         "1. A",
         "2. B",
@@ -994,12 +994,12 @@
       "session": "Latihan Soal 1",
       "section_id": "practical",
       "question_order": 5,
-      "prompt": "A: 明日（あした）忙しい（いそがしい）ですか？　B: はい、忙しいです。",
+      "prompt": "A: <ruby>明日<rt>あした</rt></ruby><ruby>忙しい<rt>いそがしい</rt></ruby>（いそがしい）ですか？　B: はい、<ruby>忙しい<rt>いそがしい</rt></ruby>です。",
       "options": [
-        "1. 楽しい（たのしい）",
-        "2. 危ない（あぶない）",
-        "3. 忙しい（いそがしい）",
-        "4. 痛い（いたい）"
+        "1. <ruby>楽しい<rt>たのしい</rt></ruby>（たのしい）",
+        "2. <ruby>危ない<rt>あぶない</rt></ruby>（あぶない）",
+        "3. <ruby>忙しい<rt>いそがしい</rt></ruby>（いそがしい）",
+        "4. <ruby>痛い<rt>いたい</rt></ruby>（いたい）"
       ],
       "answer_idx": 2,
       "explanation_html": "<div class=\"exp-row\">1. <ruby>楽<rt>たの</rt></ruby>しい: Menyenangkan</div><div class=\"exp-row\">2. <ruby>危<rt>あぶ</rt></ruby>ない: Berbahaya</div><div class=\"exp-row\">3. <ruby>忙<rt>いそが</rt></ruby>しい: Sibuk ✓</div><div class=\"exp-row\">4. <ruby>痛<rt>いた</rt></ruby>い: Sakit</div><div class=\"exp-divider\"></div><div class=\"exp-row\" style=\"color:var(--text-muted); font-style:italic;\"><strong><ruby>忙<rt>いそが</rt></ruby>しい (isogashii)</strong> berarti <strong>sibuk</strong>, sering dipakai saat menanyakan jadwal pekerjaan di lahan/gudang.</div>",
@@ -1014,7 +1014,7 @@
       "session": "Latihan Soal 1",
       "section_id": "practical",
       "question_order": 6,
-      "prompt": "A: これ洗って（あらって）ください。　B: わかりました、洗います。",
+      "prompt": "A: これ<ruby>洗って<rt>あらって</rt></ruby>（あらって）ください。　B: わかりました、<ruby>洗います<rt>あらいます</rt></ruby>。",
       "options": [
         "1. A",
         "2. B",
@@ -1034,7 +1034,7 @@
       "session": "Latihan Soal 1",
       "section_id": "practical",
       "question_order": 7,
-      "prompt": "A: かいさん、触（さわ）りましたか？　B: いいえ、触りませんでした。",
+      "prompt": "A: かいさん、<ruby>触<rt>さわ</rt></ruby>りましたか？　B: いいえ、<ruby>触りませんでした<rt>さわりませんでした</rt></ruby>。",
       "options": [
         "1. A",
         "2. B",
@@ -1074,7 +1074,7 @@
       "session": "Latihan Soal 1",
       "section_id": "practical",
       "question_order": 9,
-      "prompt": "A: これも入れられますか？　B: はい、入れてください。",
+      "prompt": "A: これも入れられますか？　B: はい、<ruby>入れてください<rt>いれてください</rt></ruby>。",
       "options": [
         "1. A",
         "2. B",
@@ -1094,7 +1094,7 @@
       "session": "Latihan Soal 1",
       "section_id": "practical",
       "question_order": 10,
-      "prompt": "（下の写真を見て答えなさい）一番（いちばん）上（うえ）のまんなかの箱（はこ）はどれですか？",
+      "prompt": "（<ruby>下<rt>した</rt></ruby>の<ruby>写真<rt>しゃしん</rt></ruby>を<ruby>見て<rt>みて</rt></ruby><ruby>答えなさい<rt>こたえなさい</rt></ruby>）<ruby>一番<rt>いちばん</rt></ruby><ruby>上<rt>うえ</rt></ruby>のまんなかの<ruby>箱<rt>はこ</rt></ruby>はどれですか？",
       "options": [
         "1. A",
         "2. B",
@@ -1114,7 +1114,7 @@
       "session": "Latihan Soal 1",
       "section_id": "practical",
       "question_order": 11,
-      "prompt": "（下の写真を見て答えなさい）一番（いちばん）下（した）の左（ひだり）の箱（はこ）はどれですか？",
+      "prompt": "（<ruby>下<rt>した</rt></ruby>の<ruby>写真<rt>しゃしん</rt></ruby>を<ruby>見て<rt>みて</rt></ruby><ruby>答えなさい<rt>こたえなさい</rt></ruby>）<ruby>一番<rt>いちばん</rt></ruby><ruby>下<rt>した</rt></ruby>の<ruby>左<rt>ひだり</rt></ruby>の<ruby>箱<rt>はこ</rt></ruby>はどれですか？",
       "options": [
         "1. A",
         "2. D",
@@ -1134,7 +1134,7 @@
       "session": "Latihan Soal 1",
       "section_id": "practical",
       "question_order": 12,
-      "prompt": "（下の写真を見て答えなさい）一番（いちばん）下（した）の赤い（あかい）の箱（はこ）はどれですか？",
+      "prompt": "（<ruby>下<rt>した</rt></ruby>の<ruby>写真<rt>しゃしん</rt></ruby>を<ruby>見て<rt>みて</rt></ruby><ruby>答えなさい<rt>こたえなさい</rt></ruby>）<ruby>一番<rt>いちばん</rt></ruby><ruby>下<rt>した</rt></ruby>の<ruby>赤い<rt>あかい</rt></ruby>（あかい）の<ruby>箱<rt>はこ</rt></ruby>はどれですか？",
       "options": [
         "1. A",
         "2. G",
@@ -1154,7 +1154,7 @@
       "session": "Latihan Soal 1",
       "section_id": "practical",
       "question_order": 13,
-      "prompt": "（下の写真を見て答えなさい）一番（いちばん）上（うえ）の右（みぎ）の箱（はこ）はどれですか？",
+      "prompt": "（<ruby>下<rt>した</rt></ruby>の<ruby>写真<rt>しゃしん</rt></ruby>を<ruby>見て<rt>みて</rt></ruby><ruby>答えなさい<rt>こたえなさい</rt></ruby>）<ruby>一番<rt>いちばん</rt></ruby><ruby>上<rt>うえ</rt></ruby>の<ruby>右<rt>みぎ</rt></ruby>の<ruby>箱<rt>はこ</rt></ruby>はどれですか？",
       "options": [
         "1. A",
         "2. B",
@@ -1174,7 +1174,7 @@
       "session": "Latihan Soal 1",
       "section_id": "practical",
       "question_order": 14,
-      "prompt": "三つ（みっつ）箱（はこ）に入れて（いれて）。",
+      "prompt": "<ruby>三つ<rt>みっつ</rt></ruby>（みっつ）<ruby>箱<rt>はこ</rt></ruby>に<ruby>入れて<rt>いれて</rt></ruby>（いれて）。",
       "options": [
         "1. A",
         "2. B",
@@ -1194,7 +1194,7 @@
       "session": "Latihan Soal 1",
       "section_id": "practical",
       "question_order": 15,
-      "prompt": "一つ（ひとつ）ずつ皿（さら）に載せて（のせて）。",
+      "prompt": "<ruby>一つ<rt>ひとつ</rt></ruby>（ひとつ）ずつ<ruby>皿<rt>さら</rt></ruby>に載せて（のせて）。",
       "options": [
         "1. A",
         "2. B",
@@ -1214,7 +1214,7 @@
       "session": "Latihan Soal 1",
       "section_id": "practical",
       "question_order": 16,
-      "prompt": "二百グラムずつ袋（ふくろ）に入れて。",
+      "prompt": "<ruby>二百<rt>にひゃく</rt></ruby>グラムずつ<ruby>袋<rt>ふくろ</rt></ruby>に<ruby>入れて<rt>いれて</rt></ruby>。",
       "options": [
         "1. A",
         "2. B",
@@ -1234,7 +1234,7 @@
       "session": "Latihan Soal 1",
       "section_id": "practical",
       "question_order": 17,
-      "prompt": "一番（いちばん）左（ひだり）においてください。",
+      "prompt": "<ruby>一番<rt>いちばん</rt></ruby><ruby>左<rt>ひだり</rt></ruby>においてください。",
       "options": [
         "1. A",
         "2. B",
@@ -1253,7 +1253,7 @@
       "session": "Latihan Soal 1",
       "section_id": "practical",
       "question_order": 18,
-      "prompt": "真ん中（まんなか）の左（ひだり）に入れてください。",
+      "prompt": "真ん<ruby>中<rt>まんなか</rt></ruby>の<ruby>左<rt>ひだり</rt></ruby>に<ruby>入れてください<rt>いれてください</rt></ruby>。",
       "options": [
         "1. A",
         "2. B",
@@ -1272,7 +1272,7 @@
       "session": "Latihan Soal 1",
       "section_id": "practical",
       "question_order": 19,
-      "prompt": "重い（おもい）箱（はこ）は二人（ふたり）ではこびましょう。",
+      "prompt": "<ruby>重い<rt>おもい</rt></ruby>（おもい）<ruby>箱<rt>はこ</rt></ruby>は<ruby>二人<rt>ふたり</rt></ruby>ではこびましょう。",
       "options": [
         "1. A",
         "2. B",
@@ -1292,7 +1292,7 @@
       "session": "Latihan Soal 1",
       "section_id": "practical",
       "question_order": 20,
-      "prompt": "（下の絵から選びなさい）鼻（はな）はどれですか？",
+      "prompt": "（<ruby>下<rt>した</rt></ruby>の<ruby>絵<rt>え</rt></ruby>から<ruby>選びなさい<rt>えらびなさい</rt></ruby>）<ruby>鼻<rt>はな</rt></ruby>はどれですか？",
       "options": [
         "1. A",
         "2. B",
@@ -1312,7 +1312,7 @@
       "session": "Latihan Soal 1",
       "section_id": "practical",
       "question_order": 21,
-      "prompt": "（下の絵から選びなさい）足（あし）はどれですか？",
+      "prompt": "（<ruby>下<rt>した</rt></ruby>の<ruby>絵<rt>え</rt></ruby>から<ruby>選びなさい<rt>えらびなさい</rt></ruby>）<ruby>足<rt>あし</rt></ruby>はどれですか？",
       "options": [
         "1. E",
         "2. F",
@@ -1332,7 +1332,7 @@
       "session": "Latihan Soal 1",
       "section_id": "practical",
       "question_order": 22,
-      "prompt": "野菜（やさい）の絵はどれですか？",
+      "prompt": "<ruby>野菜<rt>やさい</rt></ruby>の<ruby>絵<rt>え</rt></ruby>はどれですか？",
       "options": [
         "1. A",
         "2. B",
